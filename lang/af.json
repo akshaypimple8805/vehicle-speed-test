@@ -1,0 +1,144 @@
+{
+  "code": "af",
+  "hreflang": "af",
+  "name": "Afrikaans",
+  "nativeName": "Afrikaans",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Gratis Lewe GPS-Spoedometer (Geen App)",
+  "metaDescription": "Kyk lewende spoed vir kar, motor, trein & siklus—100% gratis, geen app. Inclusief Analogue & Digitaal modus, HUD-modus, 0–100-timer, km/h & mph & off-line GPS.",
+  "kicker": "100% Gratis • Geen App • Nul Tracking",
+  "h1": "Vry Online Voertuig Spoedtoets & Lewe GPS-Spoedometer",
+  "subtitle": "Meet werkelike grondsped vir jou kar, motorfiets, trein of siklus direkte in jou browser met Analog & Digitaal modus, drif-filtering, voorruit HUD, en 0–100-timing.",
+  "ui": {
+    "navHome": "Home",
+    "navTools": " Ander Hulpmiddels",
+    "navBlog": "Blog",
+    "navContact": "Kontak",
+    "analogMode": "Analogue",
+    "digitalMode": "Digitaal",
+    "gpsReady": "GPS Klaar",
+    "gpsSearching": "GPS Soek...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Swak ±{m}m",
+    "gpsStale": "Tunnel / Swak Signaal",
+    "gpsDenied": "GPS Toestemming Verwyder",
+    "gpsUnsupported": "GPS Nie Ondersteun Nie",
+    "demoMode": "Demo Simulering",
+    "startGps": "Start Lewe GPS",
+    "runningGps": "Spore Lewe",
+    "pause": "Pause",
+    "resume": "Herneem",
+    "stopSave": "Stop & Kaart",
+    "hudMode": "HUD Modus",
+    "demoDrive": "Demo Rij",
+    "topSpeed": "Top Spoed",
+    "avgSpeed": "Gemiddelde Spoed (Beweeg)",
+    "distance": "Afstand",
+    "duration": "Duur",
+    "gpsAccuracy": "GPS Akkuraatheid",
+    "speedAlert": "Spoed Begrensings Waarskuwing",
+    "recentTrips": "Laaste Toertjies (Op hierdie Toestel)",
+    "clearAll": "Almal Wis",
+    "hudBanner": "HUD Modus Aktief — Plaats toestel plat onder die voorruit",
+    "flipVertical": "Omkeer: Vertikaal",
+    "flipHorizontal": "Omkeer: Horisontaal",
+    "exitHud": "Verlaat HUD",
+    "tripCardTitle": "Toer Oorsig Kaart",
+    "shareImg": "Deel Afbeelding",
+    "downloadPng": "Download PNG",
+    "newTrip": "Nuwe Toer Begin",
+    "errDenied": "Toestemming vir posisie is verwyder. Aktiewe Posisie in browser-instellings of probeer Demo Drive.",
+    "errUnavailable": "GPS-signaal nie beskikbaar binne. Move by 'n raam of buite, of probeer Demo Drive.",
+    "errTimeout": "GPS sateliet blokering tydsduur verbygelopen. Probeer automatisch herstel...",
+    "errUnsupported": "Jou browser ondersteun Geolokasie-API nie. Gebruik Demo Drive om die gereedskap te voorbeeld.",
+    "noTripsYet": "Geen echte GPS-toertjies opgeslaan nie. Start Lewe GPS en tik Stop & Kaart om ryd-staistieke lokaal op te slaan."
+  },
+  "shortIntro": "Vehicle Speed Test is 'n 100% gratis, privaatsheids-vooropgestelde online GPS-snelheidsmeter wat vir bestuurders, motorfietsryders, siklus en treinpendelgangers gebou is wat onmiddellike grondspesleesings wil sonder om sware apps te installeer of 'n rekening te maak nie. Met behulp van die ingebouwde GPS-silika van jou toestel en die HTML5 Geolokasie-API, spoor dit werklike snelheid in km/h, mph, m/s of knooptes na terwyl dit stationêre GPS trillinge filter. Switsoor tussen Analogue Dial en skoon Digitaal Modus, aktiveer Voorruit HUD vir nag-rij, tyd jou 0–60 of 0–100 km/h akselerasie, en exporteer 'n deelbare PNG oorsigskaart—alles lokaal verwerking binne jou browser.",
+  "guideHeading": "Volledige Gids vir Online Voertuig Spoedtoets & GPS Akkuraatheid",
+  "guideSections": [
+    {
+      "heading": "1. Hoe Browser GPS Spoed Meting & Drift Filtering Werk",
+      "paragraphs": [
+        "Moderne slimtelefone bevat multi-constellatie GNSS silikas (GPS, GLONASS, Galileo, BeiDou). Wanneer jy Start Live GPS aantik, gebruik Vehicle Speed Test hoë-akkurate Geolokasie silikas eerder as rawe toren-geskatte.",
+        "Om valse 4–8 km/h sprunge terwyl geparkeer is 'n roligheids-gate Haversine valfall, 'n stationère drift deadband onder 0,45 m/s, en glatte interpolasie slegs terwyl beweeg."
+      ]
+    },
+    {
+      "heading": "2. Waarom GPS Spoed 3%–7% Lager Le as Jou Kar Dashboard",
+      "paragraphs": [
+        "Rykke wat 'n kar spoedometer online kontroleer merk dikwels dat die dashboard 105 km/h toon terwyl GPS 100 km/h toon. Onder UN ECE Regulasie 39, word fabriek spoedmeters doelbewus 3% tot 7% hoër gekalibreer om rekening te hou met bandverskuring en druk veranderinge.",
+        "Met 'n helder skykyk sien, meet GPS ware grondspesnelheid meer akkuraat as die meeste mekaniese of wiel-sensor klusters."
+      ]
+    },
+    {
+      "heading": "3. Analogue Modus, Pure Digitaal Modus & Duiweks Voorruit HUD",
+      "paragraphs": [
+        "Switsoor tussen die klassieke Analog + Digitaal klok en hoë-sigbaarheid Pure Digitaal Modus vir oombliklik oogvattelikheid op highway rykke. By nag, maak HUD Modus die skerm puur OLED swart met beide Vertikale (voorruit plat) en Horisontale spieël omkeerso die voorruitspiegels regopstandig lees."
+      ]
+    },
+    {
+      "heading": "4. Trein Spoed Kontrole, Motorfiets Ryd & 0–100 Akselerasie",
+      "paragraphs": [
+        "Op express treine, sit by 'n raam gee skoon silika blokkade bo 130 km/h, en offline PWA caching hou die gereedskap draai as mobiele data val. Ingeboude 0–60 en 0–100 km/h timer armeers automatisch onder 2 km/h vir gesluit track toetsing."
+      ]
+    }
+  ],
+  "featuresTitle": "Sleutelfunksies Gestel vir Werklike Rye",
+  "features": [
+    {
+      "title": "Analogue & Digitaal Modus",
+      "desc": "Switsoor na 'n klassieke naald klok en 'n vet, afleidingsvry Digitaal Modus spoedbalk."
+    },
+    {
+      "title": "Stationère Drift Filter",
+      "desc": "Akkuraatheids-gate Haversine valfall en nul-klamp logika elimineer valse sprunge as geparkeer."
+    },
+    {
+      "title": "Duiweks Voorruit HUD",
+      "desc": "Pure OLED swart skerm met Vertikale (voorruit plat) en Horisontale spieël omkeerso nag-rij."
+    },
+    {
+      "title": "0–60 & 0–100 Start Timer + Offline PWA",
+      "desc": "Armeers automatisch as stilstand, werk offline na gecached, en exporteer 'n 1080×1200 PNG toer kaart."
+    }
+  ],
+  "howTitle": "Hoe die Online GPS Spoedtoets Werk",
+  "howSteps": [
+    "Tap Start Live GPS terwyl geparkeer en toelaat Precise Location toegang wanneer gevraag word.",
+    "Jou toestel blokkeer op GPS silikas en stream timestamp grondsped en Haversine afstand.",
+    "Kies Analog of Digitaal Modus, monitor top spoed en gemiddelde beweg, en kry waarskuwings as jy jou spoed grens oorskry."
+  ],
+  "benefitsTitle": "Waarom Rykke & Pendlers Vehicle Speed Test Verkies",
+  "benefits": [
+    "Nul app-downlaod, nul rekeningmuur, en nul server-seïnte posisietracking.",
+    "Onmiddellike switsoor tussen km/h, mph, m/s, en knooptes vir weg, spoor, siklus en marinse toertjies.",
+    "Ingeboude Demo Drive simulasie laat desktop en binne-bezoekers elke klokmodus veilig voorproewe.",
+    "Hoë-kontraste Dagmodes bly leesbaar in helder sonterwyl Nag en HUD modes glans verwyder."
+  ],
+  "whyTitle": "Waarom Vehicle Speed Test Kies?",
+  "whyPoints": [
+    "Ultralegte pure HTML5, CSS3, en JavaScript—laai onder 2 sekondes met nul leeg CPU verbruik.",
+    "Eerlike ingenieurswese wat ECE R39 dashboard kalibrasie tolerances deurdringend verduidelik.",
+    "100% op-toestel privaatskap met plaaslike toerhistorie wat jy in 'n enkele tik kan wis."
+  ],
+  "faqTitle": "Vraelyste Vraelyste",
+  "faqs": [
+    {
+      "q": "Waarom is GPS spoed lanklik laer as my kar of siklus spoedometer?",
+      "a": "Fabrikante kalibreer dashboard gauges 3% tot 7% hoër as ware spoed om te voldoen aan regulasies soos UN ECE R39 en band tolerances. GPS meet ware grondspesnelheid."
+    },
+    {
+      "q": "Kan ek lewe trein spoed online kontroleer sonder om 'n app te installeer?",
+      "a": "Ja. Open Vehicle Speed Test in jou mobiele browser by 'n trein raam en tik Start Live GPS om lewe spoed in km/h of mph te monitor."
+    },
+    {
+      "q": "Waarom bly dit op 0 op 'n desktop rekenaar of laptop?",
+      "a": "Desktop PC's en die meeste laptops het geen GPS-hardware en beweeg nie. Klik Demo Drive om Analog, Digitaal en HUD modus binne te toets."
+    },
+    {
+      "q": "Upload Vehicle Speed Test my posisie na enige server?",
+      "a": "Nee. Elke GPS koördinaat, spoedlees en opgespaarde toer bly strikt binne jou browser se lokale geheue."
+    }
+  ],
+  "safetyNotice": "Rads Veiligheids Kennisgewing: Slegs vir inligting gebruik. Gehoor plaaslike verkeerswette, bevestig jou toestel sekur voordat jy ry of bestuur, en bedien die skerm nie terwyl in beweging is nie."
+}

@@ -1,0 +1,144 @@
+{
+  "code": "ro",
+  "hreflang": "ro",
+  "name": "Romanian",
+  "nativeName": "Română",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test - Speedometer GPS Online Gratuit (Fără Aplicație)",
+  "metaDescription": "Verifică viteza live pentru mașină, bicicletă, tren & bicicletă - 100% gratuit, fără aplicație. Mode Analog & Digital, HUD, timer 0-100, km/h & mph & GPS offline.",
+  "kicker": "100% Gratuit • Fără Aplicație • Zero Rastrează",
+  "h1": "Test gratuit Viteză Vehicul & Speedometer GPS Live",
+  "subtitle": "Măsura vitezei reale pe teren pentru mașina, motocicletă, trenul sau bicicletă direct în browser cu Mode Analog & Digital, filtrul de drift, HUD pe panta de viteză și timer 0-100.",
+  "ui": {
+    "navHome": "Acasă",
+    "navTools": "Alte Instrumente",
+    "navBlog": "Blog",
+    "navContact": "Contact",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "GPS Gata",
+    "gpsSearching": "Cautare GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Semnal Slab ±{m}m",
+    "gpsStale": "Tunel / Semnal Slab",
+    "gpsDenied": "Acces GPS Refuzat",
+    "gpsUnsupported": "GPS Nu Este Suportat",
+    "demoMode": "Simulare Demo",
+    "startGps": "Pornește GPS Live",
+    "runningGps": "Urmează GPS Live",
+    "pause": "Pause",
+    "resume": "Reia",
+    "stopSave": "Oprește & Card",
+    "hudMode": "Mod HUD",
+    "demoDrive": "Mers Demo",
+    "topSpeed": "Viteză Maximală",
+    "avgSpeed": "Viteză Medie (Miscare)",
+    "distance": "Distanță",
+    "duration": "Durata",
+    "gpsAccuracy": "Acuratețea GPS",
+    "speedAlert": "Alerta Limită de Viteză",
+    "recentTrips": "Trips Recente (Pe Acest Dispositiv)",
+    "clearAll": "Goleste Toate",
+    "hudBanner": "Mod HUD Activ - Plasă telefonul drept sub panta de viteză",
+    "flipVertical": "Rotație: Verticală",
+    "flipHorizontal": "Rotație: Horizontală",
+    "exitHud": "Ieși din HUD",
+    "tripCardTitle": "Cardul de Sumați a Trip-ului",
+    "shareImg": "Imagine pentru Partajare",
+    "downloadPng": "Descarcă PNG",
+    "newTrip": "Trip Nou",
+    "errDenied": "Accesul la localizare a fost refuzat. Activează Localizarea Preciză în setările browser-ului sau încearcă Demo Drive.",
+    "errUnavailable": "Semnal GPS indisponibil în interior. Mută-te lângă o fereastră sau în afara, sau încearcă Demo Drive.",
+    "errTimeout": "Blocajul satelit GPS a timpout-uit. Reîncearcă automat...",
+    "errUnsupported": "Browser-ul tău nu suporta API Geolocation. Folosește Demo Drive pentru a prevei instrumentul.",
+    "noTripsYet": "Încă nu există trips GPS reale salvate. Pornește GPS Live și apasă Stop & Card pentru a salva statistici de calătorie local."
+  },
+  "shortIntro": "Vehicle Speed Test este un speedometer GPS online 100% gratuit și prioritar în privacitate, conceput pentru mașinistsii, motociclistii, ciclistii și comutatorii trenurilor care doresc lectii instantanee de viteză pe teren fără să instaleze aplicații grele sau să creeze un cont. Folosind chipul GPS integrat al dispozitivului și API-ul HTML5 Geolocation, urmăresc viteza reală în km/h, mph, m/s sau knots, filtrând jitter-ul GPS stacionar. Schimbă instantențial dintre Mode Analog și Mod Digital curat, activează HUD-ul pe panta de viteză pentru noaptea, timing 0–100 km/h și exportă o cardă PNG partajabilă - toate procesate local în browser.",
+  "guideHeading": "Ghidul Completest pentru Testarea Vitezei GPS Online & Acuratețea GPS",
+  "guideSections": [
+    {
+      "heading": "1. Cum funcționează măsura vitezei GPS pe browser & Filtrul de Drift",
+      "paragraphs": [
+        "Smartphone-urile moderne conțin chipuri GNSS multi-constelație (GPS, GLONASS, Galileo, BeiDou). Când apăsai Start Live GPS, Vehicle Speed Test folosește satelitele de alta acuratețe Geolocation în loc de estimele approximate pe bază de antene de celulare.",
+        "Pentru a prelungi saltul de 4-8 km/h pe timp ce ești oprit la un semafor, aplicăm un fallback Haversine-gatit pe acuratețe, o deadband stationary sub 0.45 m/s și o interpolare suavă doar în timpul mișcării."
+      ]
+    },
+    {
+      "heading": "2. De ce GPS arată 3%-7% mai mic decât Dashboard-ul mașinii?",
+      "paragraphs": [
+        "Conducătorii care verific speedometer-ul online adesea observă că dashboard-ul arată 105 km/h pe când GPS arată 100 km/h. Sub Regulamentul UN ECE R39, speedometer-urile fabrice sunt calibrate intenționat cu 3% la 7% mai înalte pentru a acorda pentru usura pneilor și schimbările de presiune.",
+        "Cu o vizibilitate clară a cerului, GPS măsoară viteza reală a terenului cu mai mare acurateț decât majoritatea clusterelor mecanice sau senzorile pe roți."
+      ]
+    },
+    {
+      "heading": "3. Mode Analog, Mod Digital Pur & HUD Vântesc frontal Dual-Axis",
+      "paragraphs": [
+        "Schimbă dintre dialul classic + Digital și Mod Digital Pure vizibil pentru instantaneitate pe drumuri pe autostradă. La noapte, Mod HUD transformă ecranul în black OLED pur cu flips Vertical (dashboard drept) și Horizontal pentru a citi reflexele pe panta de viteză drepte."
+      ]
+    },
+    {
+      "heading": "4. Verificarea vitezei trenurilor, calătoriele cu bicicletă & Timer 0-100",
+      "paragraphs": [
+        "Pe trenuri expres, sediați lângă o fereastră oferă blocaj clar al satelitelor peste 130 km/h, iar caching-ul PWA offline permite ca instrumentul să funcționeze când datele mobile scad. Timerul integrat 0-60 și 0-100 km/h se armează automat sub 2 km/h pentru testare pe pista închisă."
+      ]
+    }
+  ],
+  "featuresTitle": "Funcționalități Cheie Proiectate pentru Drumuri Reale",
+  "features": [
+    {
+      "title": "Mode Analog & Digital",
+      "desc": "Schimbă seamlessly între un dial cu acțiune și un Mod Digital neagră, distracție minim."
+    },
+    {
+      "title": "Filtrul de Drift Stationar",
+      "desc": "Logică fallback Haversine-gatit pe acuratețe și zero-clamp eliminate salturi fake când ești oprit."
+    },
+    {
+      "title": "HUD Vântesc frontal Dual-Axis Pure OLED",
+      "desc": "Ecran black OLED pur cu Vertical (dashboard drept) și Horizontal flips pentru noapte."
+    },
+    {
+      "title": "Timer de Start 0-60 & 0-100 + PWA Offline",
+      "desc": "Se armează automat la oprire, funcționează offline după cache și exportă o cardă PNG 1080×1200 a trip-ului."
+    }
+  ],
+  "howTitle": "Cum funcționează Testul GPS Online al Vitezei",
+  "howSteps": [
+    "Apasă Start Live GPS pe lângă oprire și permite accesul Localizare Preciză când este cerut.",
+    "Telefonul se blochează pe satelite GPS și streamază viteza pe teren timestampată și distanța Haversine.",
+    "Alege Mode Analog sau Digital, monitorizează viteza maximă și media de mișcare, și primește alerte dacă depășești limita ta de viteză."
+  ],
+  "benefitsTitle": "De ce Comutatorii și Conducătorii Preferă Vehicle Speed Test",
+  "benefits": [
+    "Zero download-uri de aplicație, zero ziduri de cont și zero rastreare a locației pe servere.",
+    "Schimb instantaneu între km/h, mph, m/s și knots pentru trips pe cale, tren, ciclu și marine.",
+    "Demo Drive integrat permite vizualizării preview-ului fiecăruia modalitate de gauge în siguranță pe desktop și în interior.",
+    "Mod Day cu contrast ridicat rămâne legibil în soare directă, în timp ce Modurile Noapte și HUD previne glare-ul."
+  ],
+  "whyTitle": "De ce Alegeți Vehicle Speed Test?",
+  "whyPoints": [
+    "HTML5 pur, CSS3 și JavaScript Vanilă lightweight - încarcă sub 2 secunde cu zero consum CPU idle.",
+    "Inginerie transparente care explică toleranțele de calibrare a dashboard-urilor ECE R39 transparent.",
+    "100% privacitate pe dispozitiv cu istorie de trips local pe care o poți șterge cu un singur tap."
+  ],
+  "faqTitle": "Întrebări Frecvente",
+  "faqs": [
+    {
+      "q": "De ce GPS arată o viteză puțin mai mică decât speedometer-ul mașinii sau bicicletei mele?",
+      "a": "Producătorii calibreză gauge-urile dashboard-ului cu 3% la 7% mai înalte decât viteza reală pentru a se conforma regulilor precum UN ECE R39 și toleranțele pneilor. GPS măsoară viteza reală a terenului."
+    },
+    {
+      "q": "Pot să verific viteza live a trenului online fără să instalez o aplicație?",
+      "a": "Da. Deschide Vehicle Speed Test în browser-ul mobil lângă fereastra trenului și apasă Start Live GPS pentru a monitoriza viteza live în km/h sau mph."
+    },
+    {
+      "q": "De ce se oprește la 0 pe un calculator desktop sau laptop?",
+      "a": "PC-urile desktop și majoritatea laptop-urilor lipsesc hardware GPS și nu se mișcă. Apasă Demo Drive pentru a testa Mode Analog, Digital și HUD în interior."
+    },
+    {
+      "q": "Vehicle Speed Test îmi uploadă locația pe orice server?",
+      "a": "Nu. Fiecare coordonată GPS, citire viteză și trip salvat stă strict în memoriul local al browser-ului tău."
+    }
+  ],
+  "safetyNotice": "Avertisment de Săritură: Pentru utilizare informativă doar. Respectați legea locală a traficului, montați telefonul sigur înainte de a cala sau conduceți și nu operați ecranul în timp ce sunteți în mișcare."
+}

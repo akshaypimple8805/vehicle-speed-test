@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Bike &amp; Cycle GPS Speedometer Online — Free Ride Speed Test</title>
+  <meta name="description" content="Track motorcycle, scooter, and bicycle speed, top speed, moving average, and trip distance free in your mobile browser with high-contrast Day mode.">
+  <meta name="theme-color" content="#070b14">
+  <link rel="canonical" href="https://speed.maharashtraboardsolutions.net/bike-speed-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bike &amp; Cycle GPS Speedometer Online — Free Ride Speed Test">
+  <meta property="og:description" content="Track motorcycle, scooter, and bicycle speed, top speed, moving average, and trip distance free in your mobile browser with high-contrast Day mode.">
+  <meta property="og:url" content="https://speed.maharashtraboardsolutions.net/bike-speed-test/">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Bike & Cycle GPS Speedometer Online — Free Ride Speed Test","url":"https://speed.maharashtraboardsolutions.net/bike-speed-test/","applicationCategory":"UtilitiesApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Track motorcycle, scooter, and bicycle speed, top speed, moving average, and trip distance free in your mobile browser with high-contrast Day mode."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is GPS speed slightly lower than my car or bike speedometer?","acceptedAnswer":{"@type":"Answer","text":"Car and bike makers set dashboard speedometers 3% to 7% higher than true speed to follow safety rules like UN ECE R39 and allow for tire wear. Outdoors with clear sky view, GPS measures your true ground speed."}},{"@type":"Question","name":"Can I check live train speed online without installing an app?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open Vehicle Speed Test in your mobile browser, sit near a train window for clean satellite reception, and tap Start Live GPS to watch real-time speed in km/h or mph."}},{"@type":"Question","name":"Can I use this if my car speedometer stopped working?","acceptedAnswer":{"@type":"Answer","text":"Yes, as a temporary backup on a dashboard phone mount. Always mount the phone securely while parked and obey posted speed limits."}},{"@type":"Question","name":"What is the difference between Analog Mode and Digital Mode?","acceptedAnswer":{"@type":"Answer","text":"Analog Mode shows a classic sweeping needle gauge with a digital center readout, while Digital Mode switches to extra-large numbers and a clean horizontal speed bar that is easy to read in bright sunlight."}},{"@type":"Question","name":"Why does it stay at 0 on a desktop computer or laptop?","acceptedAnswer":{"@type":"Answer","text":"Desktop PCs and most laptops do not have GPS chips and are not moving. Click Demo Drive to test Analog, Digital, HUD, and PNG Trip Card features indoors."}},{"@type":"Question","name":"Does Vehicle Speed Test work offline without mobile data?","acceptedAnswer":{"@type":"Answer","text":"Yes. Once you open the page, our offline PWA Service Worker saves the interface so you can keep tracking satellite speed even when mobile data drops on highways or trains."}},{"@type":"Question","name":"How does Windshield HUD Mode work without looking upside down?","acceptedAnswer":{"@type":"Answer","text":"HUD Mode turns the screen pure black for night driving and gives you both Vertical and Horizontal flip buttons. Use Flip: Vertical when laying the phone flat on the dashboard under your windshield."}},{"@type":"Question","name":"Does GPS speed tracking drain a lot of phone battery?","acceptedAnswer":{"@type":"Answer","text":"Keeping the screen bright and GPS active uses moderate power—similar to navigation maps. Keeping your phone plugged into a car USB charger is best for long trips."}},{"@type":"Question","name":"Does Vehicle Speed Test upload my location to any server?","acceptedAnswer":{"@type":"Answer","text":"No. Every GPS coordinate, speed calculation, and saved trip stays strictly inside your browser's local memory."}}]}</script>
+</head>
+<body>
+  <div id="hudBanner" class="hud-banner" hidden>
+    <span>HUD Mode Active — Place phone flat under windshield</span>
+    <div class="hud-banner-actions">
+      <button id="hudFlipAxisBtn" type="button" class="btn-chip">Flip: Vertical</button>
+      <button id="exitHudBtn" type="button" class="btn-chip btn-chip-danger">Exit HUD</button>
+    </div>
+  </div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand" aria-label="Vehicle Speed Test Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+            <path d="M5.5 23A12 12 0 1 1 26.5 23" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M16 18l6.5-7.5" stroke="#10b981" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="16" cy="18" r="2.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Vehicle Speed Test</strong>
+          <small>Live GPS Speedometer</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/tools/" aria-current="page">Other Tools</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div id="gpsPill" class="gps-pill" data-state="idle" role="status" aria-live="polite">
+          <span class="gps-dot" aria-hidden="true"></span>
+          <span id="gpsPillText">GPS Ready</span>
+        </div>
+
+        <select id="langSelect" class="lang-select" aria-label="Language switcher"><option value="en" selected>English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option></select>
+
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle day and night theme" title="Toggle day / night theme" aria-pressed="false">
+          <svg id="themeSunIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" hidden>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button id="navToggleBtn" type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/">Home</a>
+      <a href="/tools/">Other Tools</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <span class="hero-kicker">100% Free &bull; No App &bull; Browser GPS</span>
+      <h1 class="hero-title">Bike & Bicycle GPS Speedometer Online</h1>
+      <p class="hero-subtitle">Measure motorcycle or cycling speed, distance, and peak velocity with sunlight-readable Day contrast and Screen Wake Lock.</p>
+    </div>
+    <div id="statusAlert" class="status-alert" hidden role="alert">
+      <span id="statusAlertText"></span>
+      <button id="dismissAlertBtn" type="button" class="alert-close" aria-label="Dismiss alert">&times;</button>
+    </div>
+
+    <section id="cockpitSection" class="cockpit-card" data-display="analog" aria-label="Live Vehicle Speedometer">
+      <div class="cockpit-top-row">
+        <div class="cockpit-switches">
+          <div class="unit-switch" role="group" aria-label="Display mode">
+            <button type="button" class="mode-btn active" data-display="analog">Analog</button>
+            <button type="button" class="mode-btn" data-display="digital">Digital</button>
+          </div>
+          <div class="unit-switch" role="group" aria-label="Speed unit">
+            <button type="button" class="unit-btn active" data-unit="kmh">km/h</button>
+            <button type="button" class="unit-btn" data-unit="mph">mph</button>
+            <button type="button" class="unit-btn" data-unit="ms">m/s</button>
+            <button type="button" class="unit-btn" data-unit="knots">knots</button>
+          </div>
+        </div>
+
+        <div class="cockpit-badges">
+          <button id="soundToggleBtn" type="button" class="icon-btn" aria-pressed="true" title="Toggle overspeed beep" aria-label="Toggle overspeed beep">
+            <svg id="soundOnIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            </svg>
+            <svg id="soundOffIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <line x1="23" y1="9" x2="17" y2="15"/>
+              <line x1="17" y1="9" x2="23" y2="15"/>
+            </svg>
+          </button>
+          <span id="demoBadge" class="badge badge-demo" hidden>DEMO SIMULATION</span>
+          <span id="wakeBadge" class="badge badge-wake" hidden>Screen Awake</span>
+        </div>
+      </div>
+
+      <div class="gauge-wrap">
+        <svg id="speedGauge" class="gauge-svg" viewBox="0 0 360 278" role="img" aria-label="Speedometer gauge">
+          <defs>
+            <linearGradient id="arcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#10b981"/>
+              <stop offset="55%" stop-color="#22d3ee"/>
+              <stop offset="85%" stop-color="#f59e0b"/>
+              <stop offset="100%" stop-color="#ef4444"/>
+            </linearGradient>
+          </defs>
+          <path id="gaugeTrack" class="gauge-track" fill="none" stroke-width="18" stroke-linecap="round"/>
+          <path id="gaugeProgress" class="gauge-progress" fill="none" stroke="url(#arcGrad)" stroke-width="18" stroke-linecap="round"/>
+          <g id="gaugeTicks"></g>
+          <g id="gaugeNeedleGroup" transform="rotate(-120 180 175)">
+            <polygon points="177,175 180,58 183,175" class="gauge-needle"/>
+            <circle cx="180" cy="175" r="10" class="gauge-hub"/>
+            <circle cx="180" cy="175" r="4" class="gauge-hub-dot"/>
+          </g>
+        </svg>
+
+        <div class="digital-readout">
+          <div id="speedValue" class="speed-number">0</div>
+          <div id="speedUnitLabel" class="speed-unit">km/h</div>
+        </div>
+      </div>
+
+      <div id="digitalCluster" class="digital-cluster">
+        <div id="digitalSpeedValue" class="digital-cluster-num">0</div>
+        <div id="digitalUnitLabel" class="digital-cluster-unit">km/h</div>
+        <div class="digital-bar-track" aria-hidden="true">
+          <div id="digitalBarFill" class="digital-bar-fill"></div>
+        </div>
+      </div>
+
+      <div class="telemetry-strip">
+        <div class="tele-item">
+          <span class="tele-label">0–60 km/h</span>
+          <strong id="accel60Val" class="tele-val">--</strong>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">0–100 km/h</span>
+          <strong id="accel100Val" class="tele-val">--</strong>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">Heading</span>
+          <strong id="headingVal" class="tele-val">--</strong>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">Altitude</span>
+          <strong id="altitudeVal" class="tele-val">--</strong>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button id="startBtn" type="button" class="btn btn-primary">
+          <span id="startBtnText">Start Live GPS</span>
+        </button>
+        <button id="pauseBtn" type="button" class="btn btn-secondary" disabled>Pause</button>
+        <button id="stopSaveBtn" type="button" class="btn btn-outline" disabled>Stop &amp; Card</button>
+        <button id="hudBtn" type="button" class="btn btn-outline">HUD Mode</button>
+        <button id="demoBtn" type="button" class="btn btn-ghost">Demo Drive</button>
+      </div>
+
+      <div class="metrics-grid">
+        <article class="metric-card">
+          <span class="metric-label">Top Speed</span>
+          <strong id="maxSpeedVal" class="metric-value">0 <small>km/h</small></strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">Avg Speed (Moving)</span>
+          <strong id="avgSpeedVal" class="metric-value">0 <small>km/h</small></strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">Distance</span>
+          <strong id="distanceVal" class="metric-value">0.00 <small>km</small></strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">Duration</span>
+          <strong id="durationVal" class="metric-value">00:00</strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">GPS Accuracy</span>
+          <strong id="accuracyVal" class="metric-value">--</strong>
+        </article>
+        <article class="metric-card metric-limit">
+          <label class="metric-label" for="speedLimitSelect">Speed Limit Alert</label>
+          <div class="limit-control">
+            <select id="speedLimitSelect" aria-label="Speed Limit Alert">
+              <option value="0">Off</option>
+              <option value="40">40 km/h</option>
+              <option value="60">60 km/h</option>
+              <option value="80" selected>80 km/h</option>
+              <option value="100">100 km/h</option>
+              <option value="120">120 km/h</option>
+              <option value="custom">Custom...</option>
+            </select>
+            <input id="customLimitInput" type="number" min="5" max="400" step="5" placeholder="Limit" hidden aria-label="Custom speed limit">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="historySection" class="panel-card" aria-label="Recent Trips (On This Device)">
+      <div class="panel-header">
+        <h2>Recent Trips (On This Device)</h2>
+        <button id="clearHistoryBtn" type="button" class="btn-text" hidden>Clear All</button>
+      </div>
+      <div id="historyList" class="history-list"></div>
+    </section>
+    <section class="seo-sections">
+      <article class="content-card"><p>Whether your two-wheeler's speedometer cable snapped or you want to track a weekend cycling sprint without installing bulky fitness apps, SpeedMeter turns your phone into a clean, sunlight-readable handlebar speed meter.</p></article>
+      
+      <article class="content-card">
+        <h2>Tips for Motorcycle &amp; Cycling GPS Speed Tracking</h2>
+        <ul>
+          <li><strong>Switch to Day Theme Outdoors:</strong> Bright midday sun washes out dark themes—tap the header toggle for crisp black-on-white visibility.</li>
+          <li><strong>Moving Average vs Total Average:</strong> Traffic signals drag down standard averages; SpeedMeter calculates moving average speed separately while filtering stationary stops.</li>
+        </ul>
+      </article>
+      <aside class="safety-box">Road Safety Notice: For informational use only. Obey local traffic laws, mount your phone securely before riding or driving, and never operate the screen while in motion.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>Vehicle Speed Test</strong> &bull; Developed by <strong>Akshay Pimple</strong></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">100% Client-Side GPS Processing &bull; <a href="https://maharashtraboardsolutions.net/" rel="noopener">maharashtraboardsolutions.net</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <div id="tripModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="tripModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="tripModalTitle">Trip Summary Card</h2>
+        <button id="closeModalBtn" type="button" class="alert-close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <canvas id="tripCardCanvas" width="1080" height="1200" class="summary-canvas"></canvas>
+      </div>
+      <div class="modal-actions">
+        <button id="shareCardBtn" type="button" class="btn btn-primary" hidden>Share Image</button>
+        <button id="downloadCardBtn" type="button" class="btn btn-secondary">Download PNG</button>
+        <button id="newTripBtn" type="button" class="btn btn-outline">Start Fresh Trip</button>
+      </div>
+    </div>
+  </div>
+  <script>window.SPEEDMETER_I18N = {"gpsReady":"GPS Ready","gpsSearching":"Searching GPS...","gpsGood":"GPS ±{m}m","gpsWeak":"Weak ±{m}m","gpsStale":"Tunnel / Weak Signal","gpsDenied":"GPS Permission Denied","gpsUnsupported":"GPS Not Supported","demoMode":"Demo Simulation","startGps":"Start Live GPS","runningGps":"Tracking Live","pause":"Pause","resume":"Resume","errDenied":"Location permission was denied. Enable Precise Location in browser settings or try Demo Drive.","errUnavailable":"GPS signal unavailable indoors. Move near a window or outdoors, or try Demo Drive.","errTimeout":"GPS satellite lock timed out. Retrying automatically...","errUnsupported":"Your browser does not support Geolocation API. Use Demo Drive to preview the tool.","flipVertical":"Flip: Vertical","flipHorizontal":"Flip: Horizontal","noTripsYet":"No real GPS trips saved yet. Start Live GPS and tap Stop & Card to save ride stats locally."};</script>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/speedometer.js" defer></script>
+</body>
+</html>

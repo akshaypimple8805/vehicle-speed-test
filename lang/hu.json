@@ -1,0 +1,144 @@
+{
+  "code": "hu",
+  "hreflang": "hu",
+  "name": "Hungarian",
+  "nativeName": "Magyar",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test - Ingyen élő GPS sebességmérő (Nincs alkalmazás)",
+  "metaDescription": "Érkezz élő sebességet autó, motorcycle, vonat és bicike számára - 100% ingyen, alkalmazás nélkül. Analóg és digitális mód, HUD mód, 0–100 óra, km/h & mph & offline GPS.",
+  "kicker": "100% Ingyen • Nincs alkalmazás • Nincs nyomon követés",
+  "h1": "Ingyen Online Vehicle Speed Test & élő GPS sebességmérő",
+  "subtitle": "Számítsd ki a valós földsebességet autók, motorok, vonatok vagy biciklik számára a böngészőben közvetlenül Analog és Digital módok, szűrés, szellőző HUD és 0–100 időzítéssel.",
+  "ui": {
+    "navHome": "Főoldal",
+    "navTools": "Egyéb eszközök",
+    "navBlog": "Blog",
+    "navContact": "Kapcsolat",
+    "analogMode": "Analóg",
+    "digitalMode": "Digitális",
+    "gpsReady": "GPS készen áll",
+    "gpsSearching": "GPS keresés...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Gyors ±{m}m",
+    "gpsStale": "Tunnel / Gyors jel",
+    "gpsDenied": "GPS jogosultság megtagadva",
+    "gpsUnsupported": "GPS nem támogatott",
+    "demoMode": "Demo mód",
+    "startGps": "Indítsa el élő GPS",
+    "runningGps": "Életben GPS nyomkövetés",
+    "pause": "Szünet",
+    "resume": "Folytatás",
+    "stopSave": "Leállítás & Lap",
+    "hudMode": "HUD mód",
+    "demoDrive": "Demo hajtás",
+    "topSpeed": "Főbb sebesség",
+    "avgSpeed": "Átlag sebesség (mozgás közben)",
+    "distance": "Távolság",
+    "duration": "Időtartam",
+    "gpsAccuracy": "GPS pontosítás",
+    "speedAlert": "Sebességkorláder figyelmeztetés",
+    "recentTrips": "Utolsó utak (Eszközön)",
+    "clearAll": "Minden törlése",
+    "hudBanner": "HUD mód aktív — Helyezd a telefon flat a szellőző alá",
+    "flipVertical": "Fordítás: Függőleges",
+    "flipHorizontal": "Fordítás: Vízszintes",
+    "exitHud": "Kilépés HUD-ből",
+    "tripCardTitle": "Utvált Összefoglaló lap",
+    "shareImg": "Kép megosztása",
+    "downloadPng": "Letöltés PNG formátumban",
+    "newTrip": "Új ut indítása",
+    "errDenied": "A helyszín jogosultságát megtagadták. Engedélyezze a pontos helyzést a böngészőbeállításokban vagy próbálja meg a Demo Drive-t.",
+    "errUnavailable": "GPS jel nem elérhető belterem. Közelítsen ablakhoz vagy a külföldre, vagy próbálja meg a Demo Drive-t.",
+    "errTimeout": "GPS műholdakör lökési időtúllépés. Ismeretben vételek...",
+    "errUnsupported": "A böngésző nem támogatja a Geolocation API-t. Használja a Demo Drive-t a eszközök előzetes megtekintéséhez.",
+    "noTripsYet": "Semmiképp nem mentett élő GPS utak még. Indítsa el élő GPS-t és nyomja meg a Stop & Card gombot a trip statisztikák helyi mentéséhez."
+  },
+  "shortIntro": "Vehicle Speed Test 100% ingyen, adatvédvessziós online GPS sebességmérő, amelyet autók, motorosok, biciklik és vonat utasai használhatnak azonnal elérhető földsebesség-olvasásokért, nehéz alkalmazások telepítése vagy fiók létrehozása nélkül. A készüléképépép GPS csempész és az HTML5 Geolocation API segítségével valós idejű sebességet nyomon követ km/h, mph, m/s vagy knots formátumban, miközben szűrni a parkoláskor történő állandó GPS-fürgedést. Váltás a klasszikus Analog dial és a tisztán Digital mód között, aktiválja a Szellőző HUD-est éjszakai vezetésre, időzítse a 0–60 vagy 0–100 km/h felgyorsulást, és exportáljon megosztható PNG összefoglaló lapot - mind locally a böngészőben dolgozik.",
+  "guideHeading": "Teljes útmutató az Online Vehicle Speed Testing & GPS pontosításhoz",
+  "guideSections": [
+    {
+      "heading": "1. Hogy működik a böngésző GPS sebességmérés & Drift szűrés",
+      "paragraphs": [
+        "Modern smartphoneok tartalmaznak több konstellációjú GNSS csempészöket (GPS, GLONASS, Galileo, BeiDou). Amikor megütögeti az Indítsa el élő GPS gombot, Vehicle Speed Test magas pontosságú Geolocation csempészeket használ, helyette nem a hamis cell-toronybecsléseket.",
+        "Haversine-alapú visszahatárral és 0.45 m/s alábbi állandó drift-deadbannal megelőzhetjük a 4–8 km/h-jú hamis ugrásokat, miközben parkolás közben állnak a forgalomfehérlőben."
+      ]
+    },
+    {
+      "heading": "2. Miért olvashat 3%–7%-kal alacsonyabbra a GPS sebesség, mint a jármű ellenőrzése",
+      "paragraphs": [
+        "Fővezetők, akik online jármű sebességmérőt vizsgálnak, gyakran megfigyelik, hogy a szervizlap 105 km/h-t mutat, miközben a GPS 100 km/h-t mutat. UN ECE R39 rendelet szerint a tőlem gyártott szervizlapok szándékosan 3%–7% magasabbra vannak kalibráltak a gumiszem és nyomás változásainak számítására.",
+        "Tiszta égbolt megfigyeléssel a GPS valóban igaz földsebességet méri pontosabban, mint a legtöbb mechanikai vagy gumisensor-csoport."
+      ]
+    },
+    {
+      "heading": "3. Analog mód, Pure Digital mód & Dual-Axis Windshield HUD",
+      "paragraphs": [
+        "Váltás a klasszikus Analog + Digital dial között és a magas láthatóságú Pure Digital mód között azonnal ellenőrizhető highway utazásokhoz. Éjjel, a HUD mód kékes-színes OLED fekete képernyőt vált, mind a Függőleges (szellőző alap) mind a Vízszintes tükör fordításával, így a szellőző tükrözések jobbra állnak."
+      ]
+    },
+    {
+      "heading": "4. Vonat sebességének ellenőrzése, biciklik & 0–100 felgyorsulás",
+      "paragraphs": [
+        "Express vonatoknál, ablak mellé ülve tiszta csempész zárolást kaphat 130 km/h fölé, és offline PWA gyorsítótárazás biztosítja, hogy a eszköz mobil adatai leálltak is mikor a eszköz futtatható. A beépített 0–60 és 0–100 km/h óra automatikusan felszerelheti le 2 km/h alatt zártnak a zárttesteléshez."
+      ]
+    }
+  ],
+  "featuresTitle": "Főbb funkciók valós utakra építve",
+  "features": [
+    {
+      "title": "Analóg & Digitális módok",
+      "desc": "Zökkenőmentes váltás klasszikus ív dial között és kellemetlen digitális sebességoszlop között."
+    },
+    {
+      "title": "Stationár drift szűrő",
+      "desc": "Accuracy-gated Haversine visszahatár és nulla-zakló logika megelőzi a hamis ugrásokat, miközben parkolás közben állnak."
+    },
+    {
+      "title": "Dual-Axis Windshield HUD",
+      "desc": "Pure OLED fekete képernyő Függőleges (szellőző alap) és Vízszintes tükör fordítások éjszakai vezetéshez."
+    },
+    {
+      "title": "0–60 & 0–100 StartTimer + Offline PWA",
+      "desc": "Automatikusan felszerelheti le állapotban, offline működés once cached, és 1080×1200 PNG trip lap exportál."
+    }
+  ],
+  "howTitle": "Hogy működik az Online GPS Sebességteszt",
+  "howSteps": [
+    "Indítsa el élő GPS-ot parkolva és engedélyezze a Precise Location hozzáférést, amikor kérik.",
+    "A telefon zárol a GPS műholdakra és streameli a timestampelt földsebességet és Haversine távolságot.",
+    "Válassza ki Analog vagy Digital módot, figyelje a főbb sebességet és átlagos mozgást, és kap figyelmeztetést, ha meghaladja a sebességkorlátát."
+  ],
+  "benefitsTitle": "Miért preferálják az autósok és a commuters a Vehicle Speed Test?",
+  "benefits": [
+    "Nincsenek alkalmazás letöltések, nincsenek fiók falak, és nincsenek serveroldali helyszín nyomon követés.",
+    "Instancia váltás km/h, mph, m/s és knots között utakon, vason, biciklik és tengerpart utakon.",
+    "Beépített Demo Drive szimuláció letölti a desktop és belső látogatók minden gomb módját biztonságos környezetben.",
+    "Naptárfényben olvasható magas kontraszt Nap mód éjszakai glare megelőzése mellett Est és HUD módok."
+  ],
+  "whyTitle": "Miért válassza a Vehicle Speed Test-et?",
+  "whyPoints": [
+    "Ultra-lightweight pure HTML5, CSS3 és Vanilla JavaScript - 2 másodperc alatt töltődik be, és zero idle CPU fogyasztás.",
+    "Eszmély mérnöki, hogy magyarázza az ECE R39 szervizlap kalibráció tolerances átláthatóságát.",
+    "100% helyi adatvédelem helyi trip története egyetlen gombbal törölhető."
+  ],
+  "faqTitle": "Gyakran Ismételt Kérdések",
+  "faqs": [
+    {
+      "q": "Miért kicsit alacsonyabb a GPS sebesség, mint az autóm vagy biciklimotor sebessége?",
+      "a": "A gyártók a szervizlapokat 3%–7% magasabbra kalibrálták a szabályozási követelményekhez, mint például az UN ECE R39 és a gumiszem toleranciák. A GPS valóban igaz földsebességet méri."
+    },
+    {
+      "q": "Lekérem a vonat élő sebességét online, alkalmazás telepítése nélkül?",
+      "a": "Igen. Nyissa meg a Vehicle Speed Test-et a mobil böngészőben vonat előtt, és nyomja meg az Indítsa el élő GPS gombot a élő sebesség figyelésére km/h vagy mph formátumban."
+    },
+    {
+      "q": "Miért áll 0-ban a desktop számítógépen vagy laptopon?",
+      "a": "Desktop PC-k és legtöbb laptop nem rendelkezik GPS hardverrel és nem mozog. Kattintson a Demo Drive teszteléséhez Analog, Digital és HUD módokat belső környezetben."
+    },
+    {
+      "q": "A Vehicle Speed Test feltölti a helyszínemet bármilyen kiszolgálóra?",
+      "a": "Nem. Minden GPS koordináta, sebesség olvasása és mentett utak szigorúan a böngésző helyi memóriájában maradnak."
+    }
+  ],
+  "safetyNotice": "Útbiztonsági figyelmeztetés: Csak információs célból. Obey helyi forgalmi törvények, biztonságos telefon táskázás előtt vagy vezetés közben, és soha ne operálja az ablakot mozgás közben."
+}

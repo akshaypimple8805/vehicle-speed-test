@@ -1,0 +1,144 @@
+{
+  "code": "lv",
+  "hreflang": "lv",
+  "name": "Latvian",
+  "nativeName": "Latviešu",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Bezgārīgs Live GPS Ātrumuometers (Nav Uzturēts)",
+  "metaDescription": "Pārbaudiet ļaunā ātrumu automobīlēm, biciklēm, trenam un velosipēdēm—100% bezmaksas, nav lietotnes. Ietver Analogu un Digitālo režīmus, HUD režīmu, 0–100 laiku, km/h, mph un atspēju. GPS ir atspējots.",
+  "kicker": "100% Bez maksas • Nav lietotnes • Nav izsekošanās",
+  "h1": "Bezgārīgs Auto Ātrumu Testēšanas un Live GPS Ātrumuometers",
+  "subtitle": "Iesniecas reālā laika zemgaldzemgaldiena ātrums jūsu mašīnam, motociklēm, trenam vai velosipēdēm ar Analogu un Digitālo režīmu, drift filtrāciju, audzinājuma HUD un 0–100 laika noteikšanu.",
+  "ui": {
+    "navHome": "Sākums",
+    "navTools": "Papildu līdzekļi",
+    "navBlog": "Blogs",
+    "navContact": "Kontakti",
+    "analogMode": "Analogs",
+    "digitalMode": "Digitālais",
+    "gpsReady": "GPS Gatavs",
+    "gpsSearching": "Meklē GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Slabots ±{m}m",
+    "gpsStale": "Tunela / Slabots GPS signāls",
+    "gpsDenied": "GPS Lēmuma aizliegts",
+    "gpsUnsupported": "GPS nav atbalstīts",
+    "demoMode": "Demonstrācijas režīms",
+    "startGps": "Sāk Live GPS",
+    "runningGps": "Saka Live GPS",
+    "pause": "Paust",
+    "resume": "Laieto",
+    "stopSave": "Aizstāp un Karte",
+    "hudMode": "HUD režīms",
+    "demoDrive": "Demo ķēde",
+    "topSpeed": "Augstākā ātrums",
+    "avgSpeed": "Vidējā ātrums (Pārejoties)",
+    "distance": "Atstātnes",
+    "duration": "Laikātrums",
+    "gpsAccuracy": "GPS precizitāte",
+    "speedAlert": "Ātrumu aizsargs",
+    "recentTrips": "Pēdējās ceļojumi (Šajā ierīcē)",
+    "clearAll": "Notīrīt visus",
+    "hudBanner": "HUD režīms ir aktivēts — Iepalīdzieties ar platumu audzinājuma zemgalda",
+    "flipVertical": "Apsvērt: Vertikāli",
+    "flipHorizontal": "Apsvērt: Horizontāli",
+    "exitHud": "Iziet no HUD režīma",
+    "tripCardTitle": "Ceļojuma Apkopojuma Karte",
+    "shareImg": "Saskaitīt attēlu",
+    "downloadPng": "Lejupielādē PNG",
+    "newTrip": "Sāk Jaunu ceļojumu",
+    "errDenied": "Lēmuma atļauja bijēja aizliegta. Ieslēdzīties Precise Location uzņēmējvārda iestatījumos vai mēģiniet Demo Drive.",
+    "errUnavailable": "GPS signāls nav pieejams ārēji. Iziet līdz loga vai mēģiniet Demo Drive.",
+    "errTimeout": "GPS satelītu atslēga beigusies. Automātiski atkārtojas...",
+    "errUnsupported": "Jūsu pārlūks neapstrādā Geolocation API. Mēģiniet Demo Drive, lai skatītu instrumentu.",
+    "noTripsYet": "Nav saglabāti reāli GPS ceļojumi. Sāk Live GPS un noklikšķiniet uz Stop & Card, lai saglabātu ceļojuma statistiku atspējošā ierīcē."
+  },
+  "shortIntro": "Vehicle Speed Test ir 100% bezmaksas, privātuma prioritātes online GPS Ātrumuometers, kuru ir izstrādājīts automobilistiem, motociklistiem, velopecēm un trenču pasažiem, kuri vēlas saņemt instanšu zemgaldzemgaldiena ātrumu bez ārēju lietotņu instalēšanas vai konta izveides. Izmantojot jūsu ierīces integrēto GPS chīpu un HTML5 Geolocation API, viēķa reālā ātrumu km/h, mph, m/s vai knots, izfiltrējot statisko GPS jitter. Varat pārslēpjas starp Analogu Dial un aptuveni Digitālo režīmu, aktivizēt Zemgalda HUD nākotnē gājīšanai, laikt 0–60 vai 0–100 km/h ātrumu, un eksportēt saskaitāmo PNG atskaiti—visi dati tiek apstrādāti lokāli jūsu pārlūkā.",
+  "guideHeading": "Pilns veikalā veicolo ātrumu un GPS precizitātes pārskats",
+  "guideSections": [
+    {
+      "heading": "1. Kā darbojas pārlūka GPS ātruma un drīvo filtrēšana",
+      "paragraphs": [
+        "Modernie smārtiem ir vairkārtas GNSS chipi (GPS, GLONASS, Galileo, BeiDou). Kad sākāt Live GPS, Vehicle Speed Test izmanto precīzu Geolocation satelītu ātrumu, nevis neprecīzās mobilais tūres apdrošinājuma aprēķinu.",
+        " Lai novērstu nespējīgu 4–8 km/h skoku, kad ir aizsargājamais sarkana zvaigzne, lietojam accuracy-gated Haversine atbalstu, stationāru drīvo zemes zem 0,45 m/s un tikai pārslēdojot tikai pārešanos."
+      ]
+    },
+    {
+      "heading": "2. Kāpēc GPS ātrums redz 3%–7% zemāks par avtobils instrumentu skalu",
+      "paragraphs": [
+        "Vai kurā gadījumā, pārbaudot auto ātrumu interneta vidū, vairākais noticē, ka instrumenta skāls parāda 105 km/h, o GPS parāda 100 km/h. UN ECE R39 noteikumos ir noteikti, ka fabrika instrumentu skāli ir sākotnēji kalibrēti ar 3% līdz 7% augstāku, lai nodrošinātu aizpildes patēriņu un spiedienu spēju izmaiņas.",
+        "Ar brīdis slēgto debesis GPS precizāk noteikt patieso zemes ātrumu nekā daļa mechaniskiem vai sēņu sensoru klustermiem."
+      ]
+    },
+    {
+      "heading": "3. Analog mode, Pure Digital mode & Dual-Axis Windshield HUD",
+      "paragraphs": [
+        "Mainīties starp klasisko Analogu + Digitalu diali un augstākos skatāmību Pure Digital Mode, lai ātri skatītos ķeļu ceļotajām. Nakts laikā HUD Mode pārvērtos ekrāna pura OLED melni ar diviem lejuplūstoņiem: Vertikālu (instrumenta plātā) un Horizontalu atbildei, lai atbilstu pareizi atmiņas krāsai."
+      ]
+    },
+    {
+      "heading": "4. Trolvēja ātruma pārbaude, ķēļu ceļojumi un 0–100 Acceleration",
+      "paragraphs": [
+        "Izrakstoties ātrumu, sēdojot trenņa loga pusē, ir saistīti GPS satelītu slēgums augstāk kā 130 km/h, un offline PWA atspari nodrošina, ka programma darbojas, kad mobilais datu pakalpojums aiziet. Icēla 0–60 un 0–100 km/h timerī automātiski aizsāk, ja ātrums ir zemāk par 2 km/h, aizstājot aizslēgtu sējumu."
+      ]
+    }
+  ],
+  "featuresTitle": "Galvenie īpašumi, izstrādāti patīkamajām ceļšiem",
+  "features": [
+    {
+      "title": "Analog & Digital Modes",
+      "desc": "Mainīties starp klasisko ņķeles diali un spriedīgo, brīdinātu brīdispaši Digital Mode ātrumu."
+    },
+    {
+      "title": "Stationary Drift Filter",
+      "desc": "Accuracy-gated Haversine atbalsts un nullešanas logika izņem neprecīzus skoku, kad ir aizsargājamais."
+    },
+    {
+      "title": "Dual-Axis Windshield HUD",
+      "desc": "Pura OLED melna ekrāna rādītājs ar Vertikālu (instrumenta plātā) un Horizontalu atbildei nakts ceļojumiem."
+    },
+    {
+      "title": "0–60 & 0–100 Launch Timer + Offline PWA",
+      "desc": "Automātiski sākās aizsargājumā, darbojas nevisinternetā pēc pamatnošanas un izvadā 1080×1200 PNG ceļojuma karti."
+    }
+  ],
+  "howTitle": "Kā darbojas Online GPS ātruma pārbaude",
+  "howSteps": [
+    "Sāciet Live GPS, kad ir aizsargājamais un nodod Precise Location piekļuvi, kad jums tiks prasīts.",
+    "Jūsu telefonā GPS satelīti slēgās un sāk toku laika attēlo un zemes ātrumu.",
+    "Izvēlieties Analog vai Digital Mode, skatiet top ātrumu un pārešanos un saņemat paziņojumus, ja pārsniedzat jūsu ātrumu."
+  ],
+  "benefitsTitle": "Kāpēc vairākāji un pēceļoti izvēlas Vehicle Speed Test",
+  "benefits": [
+    "Nepieciešams neaplūkošs programma, nepieciešams konts un nepieciešams servera pozīcijas izsekošana.",
+    "Instants mainīšanās starp km/h, mph, m/s un knots ceļšiem, ceļšiem, putniem un jūras ceļiem.",
+    "Ieciet Demo Drive simulāciju, lai desktop un ārējā ierīces lietotāji precīzāk skatītu katru gauge mode droši.",
+    "Lielā kontrasta dienas režīms ir lasāms saulē, o Nigh un HUD režīmi novēro glare."
+  ],
+  "whyTitle": "Kāpēc izvēloties Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lekstīgs pure HTML5, CSS3 un Vanilla JavaScript—izlādējas zem 2 sekundēm ar nulle CPU izteicēšanu.",
+    "Pareizs inženierings, kas apraksta UN ECE R39 instrumentu skāla kalibrēšanas tolerances tērps.",
+    "100% vietējā privātība ar lokālu trip history, ko var izdzēst vienā taustiņā."
+  ],
+  "faqTitle": "Kārtībā jautāti jautājumi",
+  "faqs": [
+    {
+      "q": "Kāpēc GPS ātrums ir īsākā par manu auto vai veloātra instrumenta skāls?",
+      "a": "Fabrikatori kalibrē instrumentu skāli ar 3% līdz 7% augstāku par patieso ātrumu, lai nodrošinātu aizpildes patēriņu un spiedienu spēju izmaiņas. GPS noteiktas patiesa zemes ātrums."
+    },
+    {
+      "q": "Vai varu pārbaudīt treniņo ātrumu interneta vidū bez programmās instalēšanas?",
+      "a": "Jā. Atveriet Vehicle Speed Test mobilajā pārlūkā pret trenļa logu un sākiet Live GPS, lai skatītu live ātrumu km/h vai mph."
+    },
+    {
+      "q": "Kāpēc tas ir 0 desktoņ komputerī vai laptopā?",
+      "a": "Desktop PC un daļas laptopi neatbalsta GPS ģeometrija un nepārsniedz. Noklikšķiniet uz Demo Drive, lai testētu Analog, Digital un HUD mode ārā."
+    },
+    {
+      "q": "Vai Vehicle Speed Test ir pošo manu pozīciju serverī?",
+      "a": "Ne. Katrs GPS koordināti, ātrumu lasīšana un saglabātais ceļojums ir iespējams tikai jūsu pārlūka lokālā atmiņā."
+    }
+  ],
+  "safetyNotice": "Ceļvedības paziņojums: Tikai informācijas izmantošanai. Piezīmējieties saeņēmējdrošo likumu, aizsargājiet savu telefonu droši, ceļojot vai vairot, un nekad neoperējiet ekrāna, kad ir pāreja."
+}

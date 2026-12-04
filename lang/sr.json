@@ -1,0 +1,144 @@
+{
+  "code": "sr",
+  "hreflang": "sr",
+  "name": "Serbian",
+  "nativeName": "Srpski",
+  "dir": "ltr",
+  "metaTitle": "Test Brzina Vozila - Besplatan GPS Speedometer (Nema Aplikacije)",
+  "metaDescription": "Proverite trenutnu brinu za auto, bicikl, voz i vozilo - 100% besplatno, bez aplikacije. Sadrži Analog i Digital mod, HUD mod, timer 0-100, km/h i mph i GPS bez interneta.",
+  "kicker": "100% Besplatan • Nema Aplikacije • Nema Praćenja",
+  "h1": "Besplatan Online Test Brzina Vozila & Live GPS Speedometer",
+  "subtitle": "Mereženje realne brzine zemlja za vaš auto, motocikl, voz ili bicikl direktno u pregledniku sa Analog i Digital modovima, filtriranjem drift-a, HUD za prednjaku vetra i timingom 0-100.",
+  "ui": {
+    "navHome": "Početna",
+    "navTools": "Ostala Alati",
+    "navBlog": "Blog",
+    "navContact": "Kontakt",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "GPS Spremni",
+    "gpsSearching": "Traženje GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Slab ±{m}m",
+    "gpsStale": "Tunel / Slab Signal",
+    "gpsDenied": "GPS dozvola odbijena",
+    "gpsUnsupported": "GPS nije podržano",
+    "demoMode": "Demo Simulacija",
+    "startGps": "Pokreni Live GPS",
+    "runningGps": "Prati Live",
+    "pause": "Pause",
+    "resume": "Nastavi",
+    "stopSave": "Zaustavi & Kartica",
+    "hudMode": "HUD Mod",
+    "demoDrive": "Demo Voznja",
+    "topSpeed": "Najvića Brzina",
+    "avgSpeed": "Prosrednja Brzina (Kretanje)",
+    "distance": "Udaljenost",
+    "duration": "Trajanje",
+    "gpsAccuracy": "Tocnost GPS",
+    "speedAlert": "Alert Brzine",
+    "recentTrips": "Poslednje Trips (Na Ovom Uređaju)",
+    "clearAll": "Obriši Sva",
+    "hudBanner": "HUD Mod Aktivan - Postavite telefon ravno ispod prednjaka",
+    "flipVertical": "Pretvori: Vertikalno",
+    "flipHorizontal": "Pretvori: Horizontalno",
+    "exitHud": "Izlazak iz HUD-a",
+    "tripCardTitle": "Kartica Sažetka Tripa",
+    "shareImg": "Slika za Share",
+    "downloadPng": "Download PNG",
+    "newTrip": "Početak Novog Tripa",
+    "errDenied": "Dozvola lokacije odbijena. Omogućite Precise Location u postavkama pregledača ili probajte Demo Drive.",
+    "errUnavailable": "GPS signal nije dostupan unutra. Pomaknite se pored prozora ili izvan, ili probajte Demo Drive.",
+    "errTimeout": "Vreme za zaključavanje GPS satelita isteklo. Ponovo pokušava se automatski...",
+    "errUnsupported": "Vaš preglednik ne podržava Geolocation API. Koristite Demo Drive za prethodno pregledivanje alata.",
+    "noTripsYet": "Nema snimljenih realnih GPS tripa još. Pokrenite Live GPS i pritisnite Zaustavi & Kartica za čuvanje statistike vožnje lokalno."
+  },
+  "shortIntro": "Vehicle Speed Test je 100% besplatan, privacy-first online GPS speedometer dizajniran za vožnje, motociklistike, biciklistike i putnike vozova koji žele instant čitanja zemljene brzine bez teških aplikacija ili kreiranja računa. Koristeći ugrađeni GPS chip u vašem uređaju i HTML5 Geolocation API, pravi realnu trenutnu brinu u km/h, mph, m/s ili knots dok filtrira stationarni GPS jitter. Instantski prelazak između Analognog diala i čistog Digital modusa, aktivacija Vjetroplovog HUD za noću, vremena akceleracije 0-100 km/h i export shareable PNG sažetka - sve se obrađuje lokalno u vašem pregledniku.",
+  "guideHeading": "Kraća Vodič za Online Test GPS Brzine i Tocnost GPS",
+  "guideSections": [
+    {
+      "heading": "1. Kako Funkcioniše Mereženje Brzine GPS Naveza i Filtiranje Drift-a",
+      "paragraphs": [
+        "Moderni smartphones sadrže multi-constellation GNSS čipove (GPS, GLONASS, Galileo, BeiDou). Kada tapnete Start Live GPS, Vehicle Speed Test koristi visoke točnosti satelite Geolocation umesto kasnijih procenica po stanici mobilnog telefona.",
+        "Da bismo spriječili lažna 4-8 km/h skokova dok stojite na crvenom svetlu, primenjujemo accuracy-gated Haversine fallback, stationary drift deadband ispod 0,45 m/s i suavnu interpolaciju samo dok se kreće."
+      ]
+    },
+    {
+      "heading": "2. Zašto GPS Čita 3%-7% Nižu Brinu Negoli Dashboard Vozila",
+      "paragraphs": [
+        "Vođeri koji proveravaju speedometer auto online često primetnu da dashboard čita 105 km/h dok GPS pokazuje 100 km/h. Prema UN ECE Regulation 39, fabrika speedometara su namerno kalibrisana za 3% do 7% više da bi se uputstva za ozbiljne promene pritiska na gumena i oštećenje gumena.",
+        "Sa jasnim nebeskim pogledom, GPS mere točnu zemljenu brzinu preciznije od većine mehaničkih ili sensora za gume klaster."
+      ]
+    },
+    {
+      "heading": "3. Analog Mod, Čist Digital Mod & Dvostruki Vjetroplov HUD",
+      "paragraphs": [
+        "Prebacivanje između klasičnog Analognog + Digitalnog diala i visokog vidljivog Čistog Digital modusa za instantan pregledljivost na highway vožnjama. U noću, HUD Mod čini ekran puro OLED crno sa vertikalnim (ravni dashboard) i horizontalnim prelaskama odbijanja da bi se čitanja videla pravougaona prednjaka vetra."
+      ]
+    },
+    {
+      "heading": "4. Provera Brzina Vozova, Biciklija & 0-100 Akceleracija",
+      "paragraphs": [
+        "Na ekspres vozovima, sjedanje pored prozora daje čist satelitski lock iznad 130 km/h, a offline PWA caching drzi alat rad kada mobilni podaci padaju. Ugrađeni timer 0-60 i 0-100 km/h automatski se armirati ispod 2 km/h za testiranje na zatvorenom tracistu."
+      ]
+    }
+  ],
+  "featuresTitle": "Ključne Funkcije Dizajnirane za Realne Ceste",
+  "features": [
+    {
+      "title": "Analog & Digital Modovi",
+      "desc": "Instantski prelazak između klasičnog pokazivaca i jasanog Digital modusa sa brzinom."
+    },
+    {
+      "title": "Filtiranje Stationarnog Drift-a",
+      "desc": "Accuracy-gated Haversine fallback i logika zero-clamp isključuju lažna skokova kada stojite."
+    },
+    {
+      "title": "Dvostruki Vjetroplov HUD",
+      "desc": "Puro OLED crni ekran sa vertikalnim (ravni dashboard) i horizontalnim prelaskama odbijanja za vožnju u noću."
+    },
+    {
+      "title": "0-60 & 0-100 Launch Timer + Offline PWA",
+      "desc": "Automatski se armiraju na stanju stanja, radi offline nakon cache-a i eksportuje PNG trip card 1080x1200."
+    }
+  ],
+  "howTitle": "Kako Funkcioniše Online GPS Test Brzine",
+  "howSteps": [
+    "Tap Start Live GPS dok stojite i dozvolite Precise Location access kada vam se požiće.",
+    "Vaš telefon zaključava na GPS satelite i streaming timestamped ground speed i Haversine distance.",
+    "Izaberite Analog ili Digital Mod, prati top speed i prosrednju brzinu, i primedite alert ako prelazite svoj speed limit."
+  ],
+  "benefitsTitle": "Zašto Vođeri i Putnici Preferiraju Vehicle Speed Test",
+  "benefits": [
+    "Zero app downloads, zero account walls, and zero server-side location tracking.",
+    "Instantska promena između km/h, mph, m/s i knots za cestovne, željezničke, cycling i more trips.",
+    "Built-in Demo Drive simulation lets desktop and indoor visitors preview every gauge mode safely.",
+    "High-contrast Day mode ostaje legibilan u sjajnom sunlu dok Nocturnal i HUD modovi sprečavaju blistanje."
+  ],
+  "whyTitle": "Zašto Odaberete Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lightweight pure HTML5, CSS3, i Vanilla JavaScript - ucitava se pod 2 sekundi sa zero idle CPU drain.",
+    "Honest engineering that explains ECE R39 dashboard calibration tolerances transparently.",
+    "100% on-device privacy sa local trip history koje možete izbrisati jednom pritisakom."
+  ],
+  "faqTitle": "Čestita Pitanja",
+  "faqs": [
+    {
+      "q": "Zašto je GPS brina malo niža od moje auto ili bicikla speedometer?",
+      "a": "Fabricanti kalibriraju dashboard gume za 3% do 7% više od istine da bi sprijetili usklađenost sa regulacijama kao što su UN ECE R39 i tolerancije gumena. GPS mere stvarnu zemljenu brzinu."
+    },
+    {
+      "q": "Mogu li da proverim live vozove brinu online bez instalacije aplikacije?",
+      "a": "Da. Otvorite Vehicle Speed Test u mobilnom pregledniku pored prozora vozova i tapnite Start Live GPS da biste prati live brzinu u km/h ili mph."
+    },
+    {
+      "q": "Zašto ostaje na 0 na desktop računaru ili laptopu?",
+      "a": "Desktop PC-i i većina laptopova nemaju GPS hardver i ne kreću se. Koristite Demo Drive da biste testirali Analog, Digital i HUD mod unutra."
+    },
+    {
+      "q": "Da li Vehicle Speed Test uploaduje moju lokaciju na server?",
+      "a": "Ne. Svako GPS koordinate, čitanje brzine i snimljena trip ostaju strogo unutra u memoriji vašeg preglednika."
+    }
+  ],
+  "safetyNotice": "Road Safety Notice: samo za informativne svrhe. Slušajte lokalni saobraćajni zakoni, sigurno postavite telefon pre vožnje ili vožnje, i nikad ne operirajte ekran dok se krećete."
+}

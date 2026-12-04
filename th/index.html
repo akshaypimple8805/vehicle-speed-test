@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr" data-theme="night">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ทดสอบความเร็วรถยนต์ — จับค่าความเร็ว GPS ฟรี (ไม่ต้องดาวน์โหลดแอป)</title>
+  <meta name="description" content="ตรวจสอบความเร็วสดสำหรับรถยนต์ มอเตอร์ไซค์ รถไฟ และจักรยาน — ฟรี 100% ไม่ต้องดาวน์โหลดแอป มีโหมดแบบเข็มและดิจิทัล โหมด HUD, จับเวลา 0–100, km/h, mph, และทำงานแบบออฟไลน์">
+  <meta name="theme-color" content="#070b14">
+  <link rel="canonical" href="https://speed.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="en" href="https://speed.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://speed.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://speed.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://speed.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://speed.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://speed.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://speed.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://speed.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://speed.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://speed.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://speed.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://speed.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://speed.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://speed.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://speed.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://speed.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://speed.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://speed.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://speed.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://speed.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://speed.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://speed.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://speed.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://speed.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://speed.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://speed.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://speed.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://speed.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://speed.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://speed.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://speed.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://speed.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://speed.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://speed.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://speed.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://speed.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://speed.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://speed.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://speed.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://speed.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://speed.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://speed.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://speed.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="x-default" href="https://speed.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ทดสอบความเร็วรถยนต์ — จับค่าความเร็ว GPS ฟรี (ไม่ต้องดาวน์โหลดแอป)">
+  <meta property="og:description" content="ตรวจสอบความเร็วสดสำหรับรถยนต์ มอเตอร์ไซค์ รถไฟ และจักรยาน — ฟรี 100% ไม่ต้องดาวน์โหลดแอป มีโหมดแบบเข็มและดิจิทัล โหมด HUD, จับเวลา 0–100, km/h, mph, และทำงานแบบออฟไลน์">
+  <meta property="og:url" content="https://speed.maharashtraboardsolutions.net/th/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ทดสอบความเร็วรถยนต์ — จับค่าความเร็ว GPS ฟรี (ไม่ต้องดาวน์โหลดแอป)">
+  <meta name="twitter:description" content="ตรวจสอบความเร็วสดสำหรับรถยนต์ มอเตอร์ไซค์ รถไฟ และจักรยาน — ฟรี 100% ไม่ต้องดาวน์โหลดแอป มีโหมดแบบเข็มและดิจิทัล โหมด HUD, จับเวลา 0–100, km/h, mph, และทำงานแบบออฟไลน์">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1220'/%3E%3Cpath d='M14 44a22 22 0 1 1 36 0' fill='none' stroke='%2322d3ee' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M32 36l12-14' stroke='%2310b981' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='36' r='4.5' fill='%23f8fafc'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ทดสอบความเร็วรถยนต์ — จับค่าความเร็ว GPS ฟรี (ไม่ต้องดาวน์โหลดแอป)","url":"https://speed.maharashtraboardsolutions.net/th/","applicationCategory":"UtilitiesApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"ตรวจสอบความเร็วสดสำหรับรถยนต์ มอเตอร์ไซค์ รถไฟ และจักรยาน — ฟรี 100% ไม่ต้องดาวน์โหลดแอป มีโหมดแบบเข็มและดิจิทัล โหมด HUD, จับเวลา 0–100, km/h, mph, และทำงานแบบออฟไลน์"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ทำไมความเร็ว GPS จึงต่ำกว่าเกจความเร็วของรถหรือมอเตอร์ไซค์?","acceptedAnswer":{"@type":"Answer","text":"ผู้ผลิตจะปรับเทียบเกจหน้ารถให้สูงขึ้น 3% ถึง 7% มากกว่าความเร็วจริงเพื่อปฏิบัติตามข้อบังคับเช่น UN ECE R39 และขีดจำกัดความผิดพลาดของยาง กPSP วัดความเร็วพื้นดินจริงจริง"}},{"@type":"Question","name":"สามารถตรวจสอบความเร็วรถไฟออนไลน์โดยไม่ต้องติดตั้งแอปได้หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"ได้ คเปิดใช้ Vehicle Speed Test ในเบราว์เซอร์มือถือใกล้หน้าต่างรถไฟและกดเริ่ม Live GPS เพื่อติดตามความเร็วสดในหน่วย km/h หรือ mph"}},{"@type":"Question","name":"ทำไมค่าความเร็วจึงยังคงเป็น 0 บนคอมพิวเตอร์เดสก์ท็อปหรือแล็ปท็อป?","acceptedAnswer":{"@type":"Answer","text":"เดสก์ท็อปและแล็ปท็อปส่วนใหญ่缺乏 ชิพ GPS และไม่ได้เคลื่อนที่ คลิก Demo Drive เพื่อทดสอบโหมด Analog, Digital และ HUD ภายในบ้าน"}},{"@type":"Question","name":"Vehicle Speed Test อัพโหลดตำแหน่งของฉันไปยังเซิร์ฟเวอร์ใดบ้าง?","acceptedAnswer":{"@type":"Answer","text":"ไม่เลย ทุกพิกัด GPS ค่าความเร็ว และประวัติการเดินทางที่บันทึกไว้จะคงอยู่ภายในหน่วยความจำท้องถิ่นของเบราว์เซอร์เพียงอย่างเดียว"}}]}</script>
+</head>
+<body>
+  <div id="hudBanner" class="hud-banner" hidden>
+    <span>โหมด HUD พร้อมใช้งาน — วางโทรศัพท์ให้ราบกับหน้ากระจังรถ</span>
+    <div class="hud-banner-actions">
+      <button id="hudFlipAxisBtn" type="button" class="btn-chip">พลิก: แนวตั้ง</button>
+      <button id="exitHudBtn" type="button" class="btn-chip btn-chip-danger">ออกจาก HUD</button>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand" aria-label="Vehicle Speed Test Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+            <path d="M5.5 23A12 12 0 1 1 26.5 23" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M16 18l6.5-7.5" stroke="#10b981" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="16" cy="18" r="2.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Vehicle Speed Test</strong>
+          <small>Live GPS Speedometer</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/th/" aria-current="page">หน้าแรก</a>
+        <a href="/tools/">เครื่องมืออื่นๆ</a>
+        <a href="/blog/">บล็อก</a>
+        <a href="/contact/">ติดต่อ</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div id="gpsPill" class="gps-pill" data-state="idle" role="status" aria-live="polite">
+          <span class="gps-dot" aria-hidden="true"></span>
+          <span id="gpsPillText">พร้อม GPS</span>
+        </div>
+
+        <select id="langSelect" class="lang-select" aria-label="Language switcher"><option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th" selected>ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option></select>
+
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle day and night theme" title="Toggle day / night theme" aria-pressed="false">
+          <svg id="themeSunIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" hidden>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button id="navToggleBtn" type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/th/">หน้าแรก</a>
+      <a href="/tools/">เครื่องมืออื่นๆ</a>
+      <a href="/blog/">บล็อก</a>
+      <a href="/contact/">ติดต่อ</a>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <span class="hero-kicker">ฟรี 100% • ไม่มีแอป • ไม่มีการติดตาม</span>
+      <h1 class="hero-title">ทดสอบความเร็วรถออนไลน์ฟรี &amp; จับค่าความเร็ว GPS แบบสด</h1>
+      <p class="hero-subtitle">วัดความเร็วพื้นดินจริงสำหรับรถยนต์ มอเตอร์ไซค์ รถไฟ หรือจักรยาน ผ่านทางเบราว์เซอร์โดยตรง พร้อมโหมดแบบเข็ม (Analog) และดิจิทัล (Digital), การกรองการสั่น (drift filtering), โหมด HUD หน้าจอรถ และการจับเวลาเร่งความเร็ว 0–100</p>
+    </div>
+
+    <div id="statusAlert" class="status-alert" hidden role="alert">
+      <span id="statusAlertText"></span>
+      <button id="dismissAlertBtn" type="button" class="alert-close" aria-label="Dismiss alert">&times;</button>
+    </div>
+
+    <section id="cockpitSection" class="cockpit-card" data-display="analog" aria-label="Live Vehicle Speedometer">
+      <div class="cockpit-top-row">
+        <div class="cockpit-switches">
+          <div class="unit-switch" role="group" aria-label="Display mode">
+            <button type="button" class="mode-btn active" data-display="analog">แบบเข็ม</button>
+            <button type="button" class="mode-btn" data-display="digital">ดิจิทัล</button>
+          </div>
+          <div class="unit-switch" role="group" aria-label="Speed unit">
+            <button type="button" class="unit-btn active" data-unit="kmh">km/h</button>
+            <button type="button" class="unit-btn" data-unit="mph">mph</button>
+            <button type="button" class="unit-btn" data-unit="ms">m/s</button>
+            <button type="button" class="unit-btn" data-unit="knots">knots</button>
+          </div>
+        </div>
+
+        <div class="cockpit-badges">
+          <button id="soundToggleBtn" type="button" class="icon-btn" aria-pressed="true" title="Toggle overspeed beep" aria-label="Toggle overspeed beep">
+            <svg id="soundOnIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            </svg>
+            <svg id="soundOffIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <line x1="23" y1="9" x2="17" y2="15"/>
+              <line x1="17" y1="9" x2="23" y2="15"/>
+            </svg>
+          </button>
+          <span id="demoBadge" class="badge badge-demo" hidden>DEMO SIMULATION</span>
+          <span id="wakeBadge" class="badge badge-wake" hidden>Screen Awake</span>
+        </div>
+      </div>
+
+      <div class="gauge-wrap">
+        <svg id="speedGauge" class="gauge-svg" viewBox="0 0 360 278" role="img" aria-label="Speedometer gauge">
+          <defs>
+            <linearGradient id="arcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#10b981"/>
+              <stop offset="55%" stop-color="#22d3ee"/>
+              <stop offset="85%" stop-color="#f59e0b"/>
+              <stop offset="100%" stop-color="#ef4444"/>
+            </linearGradient>
+          </defs>
+          <path id="gaugeTrack" class="gauge-track" fill="none" stroke-width="18" stroke-linecap="round"/>
+          <path id="gaugeProgress" class="gauge-progress" fill="none" stroke="url(#arcGrad)" stroke-width="18" stroke-linecap="round"/>
+          <g id="gaugeTicks"></g>
+          <g id="gaugeNeedleGroup" transform="rotate(-120 180 175)">
+            <polygon points="177,175 180,58 183,175" class="gauge-needle"/>
+            <circle cx="180" cy="175" r="10" class="gauge-hub"/>
+            <circle cx="180" cy="175" r="4" class="gauge-hub-dot"/>
+          </g>
+        </svg>
+
+        <div class="digital-readout">
+          <div id="speedValue" class="speed-number">0</div>
+          <div id="speedUnitLabel" class="speed-unit">km/h</div>
+        </div>
+      </div>
+
+      <div id="digitalCluster" class="digital-cluster">
+        <div id="digitalSpeedValue" class="digital-cluster-num">0</div>
+        <div id="digitalUnitLabel" class="digital-cluster-unit">km/h</div>
+        <div class="digital-bar-track" aria-hidden="true">
+          <div id="digitalBarFill" class="digital-bar-fill"></div>
+        </div>
+      </div>
+
+      <div class="telemetry-strip">
+        <div class="tele-item">
+          <span class="tele-label">0–60 km/h</span>
+          <strong id="accel60Val" class="tele-val">--</strong>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">0–100 km/h</span>
+          <strong id="accel100Val" class="tele-val">--</strong>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">Heading</span>
+          <strong id="headingVal" class="tele-val">--</strong>
+        </div>
+        <div class="tele-item">
+          <span class="tele-label">Altitude</span>
+          <strong id="altitudeVal" class="tele-val">--</strong>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button id="startBtn" type="button" class="btn btn-primary">
+          <span id="startBtnText">เริ่ม GPS สด</span>
+        </button>
+        <button id="pauseBtn" type="button" class="btn btn-secondary" disabled>พัก</button>
+        <button id="stopSaveBtn" type="button" class="btn btn-outline" disabled>หยุด &amp; บันทึก</button>
+        <button id="hudBtn" type="button" class="btn btn-outline">โหมด HUD</button>
+        <button id="demoBtn" type="button" class="btn btn-ghost">การขับขี่จำลอง</button>
+      </div>
+
+      <div class="metrics-grid">
+        <article class="metric-card">
+          <span class="metric-label">ความเร็วสูงสุด</span>
+          <strong id="maxSpeedVal" class="metric-value">0 <small>km/h</small></strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">ความเร็วเฉลี่ย (ขณะเคลื่อนไหว)</span>
+          <strong id="avgSpeedVal" class="metric-value">0 <small>km/h</small></strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">ระยะทาง</span>
+          <strong id="distanceVal" class="metric-value">0.00 <small>km</small></strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">ระยะเวลา</span>
+          <strong id="durationVal" class="metric-value">00:00</strong>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">ความแม่นยำ GPS</span>
+          <strong id="accuracyVal" class="metric-value">--</strong>
+        </article>
+        <article class="metric-card metric-limit">
+          <label class="metric-label" for="speedLimitSelect">เตือนความเร็ว</label>
+          <div class="limit-control">
+            <select id="speedLimitSelect" aria-label="เตือนความเร็ว">
+              <option value="0">Off</option>
+              <option value="40">40 km/h</option>
+              <option value="60">60 km/h</option>
+              <option value="80" selected>80 km/h</option>
+              <option value="100">100 km/h</option>
+              <option value="120">120 km/h</option>
+              <option value="custom">Custom...</option>
+            </select>
+            <input id="customLimitInput" type="number" min="5" max="400" step="5" placeholder="Limit" hidden aria-label="Custom speed limit">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="historySection" class="panel-card" aria-label="เที่ยวล่าสุด (บนอุปกรณ์นี้)">
+      <div class="panel-header">
+        <h2>เที่ยวล่าสุด (บนอุปกรณ์นี้)</h2>
+        <button id="clearHistoryBtn" type="button" class="btn-text" hidden>ล้างทั้งหมด</button>
+      </div>
+      <div id="historyList" class="history-list"></div>
+    </section>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Vehicle Speed Test คือตัววัดความเร็ว GPS ออนไลน์ 100% ฟรี สร้างสำหรับคนขับรถ มอเตอร์ไซค์ นักปั่นจักรยาน และผู้โดยสารรถไฟ ที่ต้องการอ่านค่าความเร็วพื้นดินทันที โดยไม่ต้องติดตั้งแอปหนักหรือสร้างบัญชี ใช้ชิพ GPS ในเครื่องร่วมกับ HTML5 Geolocation API เพื่อติดตามความเร็วจริงในหน่วย km/h, mph, m/s หรือ knots ขณะกรองจิตเตอร์ (jitter) ของ GPS ที่หยุดนิ่งไว้ เลือกเปลี่ยนระหว่างโหมดเข็มคลาสสิกกับดิจิทัลสะอาด เรียกใช้โหมด HUD หน้าจอรถสำหรับขับขี่ตอนกลางคืน และส่งออกสรุปการเดินทางเป็นไฟล์ PNG แบบแชร์ได้ทั้งหมด ประมวลผลทุกอย่างภายในเบราว์เซอร์ของคุณเอง</p>
+      </article>
+
+      <article class="content-card" id="semantic-guide">
+      <h2>คู่มือครบวงจรสำหรับการทดสอบความเร็ว GPS ออนไลน์ &amp; ความแม่นยำ</h2>
+      <h3>1. วิธีการวัดความเร็ว GPS ผ่านเบราว์เซอร์และการกรองจิตเตอร์ (Drift Filtering)</h3>
+      <p>สมาร์ทโฟนรุ่นใหม่มาพร้อมชิพ GNSS หลายระบบ (GPS, GLONASS, Galileo, BeiDou) เมื่อคุณกดเริ่ม Live GPS ตัวแอปจะใช้ดาวเทียบความแม่นยำสูงแทนการประมาณจากระบบเสาเครือข่ายโทรศัพท์</p>
+      <p>เพื่อป้องกันการกระโดดของค่าความเร็ว 4–8 km/h ขณะจอดที่สัญญาณไฟแดง เราใช้การกลับด้าน Haversine ที่ขึ้นอยู่กับความแม่นยำ, ขอบเขตความตาย (deadband) ของการนิ่งต่ำกว่า 0.45 m/s และการทำการแปลผลเรียบร้อย (smooth interpolation) ขณะเคลื่อนไหว</p>
+      <h3>2. ทำไมความเร็ว GPS จึงอ่านต่ำกว่า 3%–7% เมื่อเทียบกับเกจหน้ารถ</h3>
+      <p>คนขับรถที่ตรวจสอบเกจความเร็วออนไลน์มักจะสังเกตเห็นว่าเกจหน้ารถอ่าน 105 km/h ขณะที่ GPS อ่าน 100 km/h ตามที่ระบุไว้ในข้อบังคับของสหประเทศอุโมงค์อิเล็กโทรนิกส์ (UN ECE Regulation 39) ผู้ผลิตจะปรับเทียบเกจให้สูงขึ้น 3% ถึง 7% โดยเจาะจง เพื่อชดเชยการสึกยางและการเปลี่ยนแปลงแรงดันลมยาง</p>
+      <p>เมื่อมุมมองฟ้าสว่างชัด GPS จะวัดความเร็วพื้นดินจริงได้แม่นยำกว่าระบบกลไกหรือเซ็นเซอร์ล้อส่วนใหญ่</p>
+      <h3>3. โหมดเข็ม (Analog), โหมดดิจิทัล (Pure Digital) &amp; โหมด HUD หน้าจอรถสองทาง</h3>
+      <p>สลับระหว่างเข็มคลาสสิก + โหมดดิจิทัล และโหมดดิจิทัลสะอาดสำหรับการมองเห็นทันทีบนการขับขี่บนทางด่วน ที่กลางคืน โหมด HUD จะเปลี่ยนหน้าจอเป็นสีดำ OLED สูงพร้อมการพลิกแนวตั้ง (Vertical) และการพลิกแนวนอน (Horizontal Mirror) เพื่อให้การสะท้อนแสงบนกระจังอ่านได้ถูกขวางขึ้น</p>
+      <h3>4. ตรวจสอบความเร็วรถไฟ ปั่นมอเตอร์ไซค์ &amp; การเร่งความเร็ว 0–100</h3>
+      <p>บนรถไฟด่วน การนั่งใกล้หน้าต่างจะให้การล็อกสัญญาณดาวเทียมที่สะอาดเหนือ 130 km/h และการเก็บข้อมูลออฟไลน์ (offline PWA) ช่วยให้เครื่องมือทำงานต่อเมื่อข้อมูลมือถือลดลง ตัวจับเวลาการเร่งความเร็ว 0–60 และ 0–100 km/h จะแจ้งเติมอัตโนมัติเมื่อความเร็วต่ำกว่า 2 km/h สำหรับการทดสอบบนสนามปิด</p>
+      
+    </article>
+
+      <section class="content-card">
+        <h2>ฟีเจอร์หลักสำหรับถนนจริง</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card">
+            <h3>โหมดเข็ม &amp; ดิจิทัล</h3>
+            <p>สลับระหว่างเข็มคลาสสิกกับบาร์ความเร็วดิจิทัลที่ไม่ทำให้分心</p>
+          </div>
+          <div class="mini-card">
+            <h3>กรองการสั่นเมื่อหยุดนิ่ง</h3>
+            <p>การกลับด้าน Haversine ที่ขึ้นอยู่กับความแม่นยำและตรรกะการคืนค่าเป็นศูนย์ (zero-clamp) ช่วยกำจัดการกระโดดของค่าความเร็วเมื่อจอดรถ</p>
+          </div>
+          <div class="mini-card">
+            <h3>HUD หน้าจอรถสองทาง (Dual-Axis)</h3>
+            <p>หน้าจอสีดำ OLED สูงพร้อมการพลิกแนวตั้ง (สำหรับวางบนหน้ากระจัง) และการพลิกแนวนอน (Mirror) สำหรับขับขี่ตอนกลางคืน</p>
+          </div>
+          <div class="mini-card">
+            <h3>จับเวลาเร่งความเร็ว 0–60 &amp; 0–100 + PWA ออฟไลน์</h3>
+            <p>เริ่มทำงานอัตโนมัติเมื่อหยุดนิ่ง ใช้งานได้ออฟไลน์หลังจากโหลดแล้ว และส่งออกสรุปการเดินทางเป็นไฟล์ PNG ขนาด 1080×1200</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>วิธีการทำงานของตัวทดสอบความเร็ว GPS ออนไลน์</h2>
+        <ol>
+          <li>กดเริ่ม Live GPS ขณะจอดรถและให้สิทธิ์การเข้าถึงที่ตั้งที่แม่นยำ (Precise Location) เมื่อมีการแจ้งเตือน</li>
+          <li>โทรศัพท์จะล็อกสัญญาณดาวเทียมและสตรีมความเร็วพื้นดินและระยะทาง Haversine ที่ถูกต้องตามเวลา</li>
+          <li>เลือกโหมด Analog หรือ Digital ติดตามความเร็วสูงสุดและค่าเฉลี่ยขณะเคลื่อนไหว และรับการแจ้งเตือนหากเกินขีดจำกัดความเร็วที่ตั้งไว้</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>เหตุผลที่คนขับรถและผู้เดินทางประทับใจ Vehicle Speed Test</h2>
+        <ul>
+          <li>ไม่ต้องดาวน์โหลดแอป ไม่มีกำแพงบัญชี และไม่มีการติดตามตำแหน่งผ่านเซิร์ฟเวอร์</li>
+          <li>สลับระหว่างหน่วย km/h, mph, m/s, และ knots ทันทีสำหรับการเดินทางบนถนน รถไฟ ปั่นจักรยาน และการเดินทางทางทะเล</li>
+          <li>Demo Drive แบบจำลองช่วยให้ผู้ใช้ที่ใช้เดสก์ท็อปและอยู่ภายในบ้านสามารถทดสอบทุกโหมดการแสดงผลอย่างปลอดภัย</li>
+          <li>โหมด Day แบบสีสันสดใสคงความชัดเจนภายใต้แสงแดดขณะที่โหมด Night และ HUD ป้องกันแสงสะท้อน</li>
+        </ul>
+        <h3>ทำไมต้องเลือก Vehicle Speed Test?</h3>
+        <ul>
+          <li>HTML5, CSS3 และ JavaScript แบบบริสุทธิ์เบาแค่หน้าเดียว โหลดภายใน 2 วินาที และไม่มีการดrain ของ CPU ในขณะรอคอย</li>
+          <li>วิศวกรรมที่ตรงไปตรงมาอธิบายขอบเขตการปรับเทียบเกจหน้ารถ (ECE R39) อย่างโปร่งใส</li>
+          <li>ความเป็นส่วนตัว 100% บนอุปกรณ์ มีประวัติการเดินทางท้องถิ่นที่คุณสามารถล้างได้ด้วยการกดปุ่มเดียว</li>
+        </ul>
+      </section>
+
+      <article class="faq-card">
+        <h2>คำถามที่พบบ่อย</h2>
+        <details open>
+          <summary>ทำไมความเร็ว GPS จึงต่ำกว่าเกจความเร็วของรถหรือมอเตอร์ไซค์?</summary>
+          <p>ผู้ผลิตจะปรับเทียบเกจหน้ารถให้สูงขึ้น 3% ถึง 7% มากกว่าความเร็วจริงเพื่อปฏิบัติตามข้อบังคับเช่น UN ECE R39 และขีดจำกัดความผิดพลาดของยาง กPSP วัดความเร็วพื้นดินจริงจริง</p>
+        </details>
+        <details>
+          <summary>สามารถตรวจสอบความเร็วรถไฟออนไลน์โดยไม่ต้องติดตั้งแอปได้หรือไม่?</summary>
+          <p>ได้ คเปิดใช้ Vehicle Speed Test ในเบราว์เซอร์มือถือใกล้หน้าต่างรถไฟและกดเริ่ม Live GPS เพื่อติดตามความเร็วสดในหน่วย km/h หรือ mph</p>
+        </details>
+        <details>
+          <summary>ทำไมค่าความเร็วจึงยังคงเป็น 0 บนคอมพิวเตอร์เดสก์ท็อปหรือแล็ปท็อป?</summary>
+          <p>เดสก์ท็อปและแล็ปท็อปส่วนใหญ่缺乏 ชิพ GPS และไม่ได้เคลื่อนที่ คลิก Demo Drive เพื่อทดสอบโหมด Analog, Digital และ HUD ภายในบ้าน</p>
+        </details>
+        <details>
+          <summary>Vehicle Speed Test อัพโหลดตำแหน่งของฉันไปยังเซิร์ฟเวอร์ใดบ้าง?</summary>
+          <p>ไม่เลย ทุกพิกัด GPS ค่าความเร็ว และประวัติการเดินทางที่บันทึกไว้จะคงอยู่ภายในหน่วยความจำท้องถิ่นของเบราว์เซอร์เพียงอย่างเดียว</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">ข้อความเตือนความปลอดภัยบนถนน: สำหรับการใช้งานเพื่อข้อมูลเท่านั้น อดุภัยกฎจราจรในท้องถิ่น วางโทรศัพท์ให้มั่นคงก่อนขับขี่หรือขับรถ และ勿 operate the screen ขณะเคลื่อนที่</aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>Vehicle Speed Test</strong> &bull; Developed by <strong>Akshay Pimple</strong></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">100% Client-Side GPS Processing &bull; <a href="https://maharashtraboardsolutions.net/" rel="noopener">maharashtraboardsolutions.net</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <div id="tripModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="tripModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="tripModalTitle">สรุปการเดินทาง</h2>
+        <button id="closeModalBtn" type="button" class="alert-close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <canvas id="tripCardCanvas" width="1080" height="1200" class="summary-canvas"></canvas>
+      </div>
+      <div class="modal-actions">
+        <button id="shareCardBtn" type="button" class="btn btn-primary" hidden>รูปภาพแชร์</button>
+        <button id="downloadCardBtn" type="button" class="btn btn-secondary">ดาวน์โหลด PNG</button>
+        <button id="newTripBtn" type="button" class="btn btn-outline">เริ่มการเดินทางใหม่</button>
+      </div>
+    </div>
+  </div>
+  <script>window.SPEEDMETER_I18N = {"gpsReady":"พร้อม GPS","gpsSearching":"กำลังค้นหา GPS...","gpsGood":"GPS ±{m}m","gpsWeak":"สัญญาณอ่อน ±{m}m","gpsStale":"อุโมงค์ / สัญญาณอ่อน","gpsDenied":"สิทธิ์ GPS ถูกปฏิเสธ","gpsUnsupported":"GPS ไม่รองรับ","demoMode":"โหมดจำลอง","startGps":"เริ่ม GPS สด","runningGps":"กำลังติดตามสด","pause":"พัก","resume":"ดำเนินการ","errDenied":"สิทธิ์ตำแหน่งถูกปฏิเสธ กรอกใช้งานที่ตั้งที่แม่นยำในตั้งค่าเบราว์เซอร์ หรือลองโหมด Demo Drive","errUnavailable":"สัญญาณ GPS ไม่พร้อมใช้งานภายในอาคาร ขับเคลื่อนใกล้หน้าต่างหรือข้างนอก หรือลองโหมด Demo Drive","errTimeout":"การล็อกสัญญาณดาวเทียม GPS หมดเวลา กำลังลองใหม่โดยอัตโนมัติ...","errUnsupported":"เบราว์เซอร์ของคุณไม่รองรับ API ตำแหน่งที่ตั้ง ใช้โหมด Demo Drive เพื่อทดสอบฟังก์ชันการแสดงผลทุกโหมด","flipVertical":"พลิก: แนวตั้ง","flipHorizontal":"พลิก: แนวนอน","noTripsYet":"ยังไม่มีเที่ยว GPS จริงที่บันทึกไว้ เริ่ม Live GPS แล้วกดหยุด & บันทึก เพื่อบันทึกสถิติการขับขี่ไว้ในเครื่องท้องถิ่น"};</script>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/speedometer.js" defer></script>
+</body>
+</html>

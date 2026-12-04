@@ -1,0 +1,144 @@
+{
+  "code": "no",
+  "hreflang": "nb",
+  "name": "Norwegian",
+  "nativeName": "Norsk",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Gratis Live GPS-hastighet (Ingen App)",
+  "metaDescription": "Kontrollér live hastighet for bil, sykkel, tog & sykkel — 100% gratis, ingen app. Inkluderer Analog & Digital modus, HUD-modus, 0–100 timer, km/h & mph & offline GPS.",
+  "kicker": "100% Gratis • Ingen App • Nul Sporing",
+  "h1": "Gratis Nettbasert Kjøretøyhastighetstest & Live GPS-hastighetsskala",
+  "subtitle": "Måle sanntids grunnfart for bil, motor sykkel, tog eller sykkel direkte i nettleseren med Analog & Digital modus, driftsfiltrering, vindskjerm HUD og 0–100-tid.",
+  "ui": {
+    "navHome": "Hjem",
+    "navTools": "Andre Verktøy",
+    "navBlog": "Blogg",
+    "navContact": "Kontakt",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "GPS Klar",
+    "gpsSearching": "Søker GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Svak ±{m}m",
+    "gpsStale": "Tunnel / Svak Signal",
+    "gpsDenied": "GPS-tillatelse nektet",
+    "gpsUnsupported": "GPS Ikke Støttet",
+    "demoMode": "Demo Simulering",
+    "startGps": "Start Live GPS",
+    "runningGps": "Sporer Live GPS",
+    "pause": "Pause",
+    "resume": "Fortsett",
+    "stopSave": "Stopp & Kort",
+    "hudMode": "HUD-modus",
+    "demoDrive": "Demo Tur",
+    "topSpeed": "Topphastighet",
+    "avgSpeed": "Gjennomsnittlig Hastighet (Bevegelse)",
+    "distance": "Avstand",
+    "duration": "Varighet",
+    "gpsAccuracy": "GPS Nøyaktighet",
+    "speedAlert": "Hastighetsgrense Advarsel",
+    "recentTrips": "Seneste Turer (På Denne Enheten)",
+    "clearAll": "Tøm Alt",
+    "hudBanner": "HUD-modus Aktiv — Plass telefonen flatt under vindskjermen",
+    "flipVertical": "Snudd: Vertikalt",
+    "flipHorizontal": "Snudd: Horisontalt",
+    "exitHud": "Avslutt HUD",
+    "tripCardTitle": "Turrets Oppsummeringskort",
+    "shareImg": "Del Bilde",
+    "downloadPng": "Last ned PNG",
+    "newTrip": "Ny Tur Start",
+    "errDenied": "Lokasjonstillatelse nektet. Aktiver Nøyaktig Lokasjon i nettleserinnstillinger eller prøv Demo Tur.",
+    "errUnavailable": "GPS-signal utilgjengelig inne. Beveg deg nært et vindu eller utendørs, eller prøv Demo Tur.",
+    "errTimeout": "GPS-satellittlås tidsutløp. Prøver automatisk igjen...",
+    "errUnsupported": "Din nettleser støtter ikke Geolocation API. Bruk Demo Tur for å forhåndsse verktøyet.",
+    "noTripsYet": "Ingen riktige GPS-turer lagret ennå. Start Live GPS og trykk Stopp & Kort for å lagre turstatistikk lokalt."
+  },
+  "shortIntro": "Vehicle Speed Test er en 100% gratis, privathetsfokusert nettbasert GPS-hastighetsskala bygget for førere, motorcyklister, syklister og togetransportører som ønsker umiddelbare grunnfartsmålinger uten å installere tunge apper eller opprette en konto. Ved hjelp av enhetens innebygde GPS-chip og HTML5 Geolocation API, sporer den sanntidsfart i km/h, mph, m/s eller knuder mens den filtrerer ut stasjonær GPS-jitter. Bytt umiddelbart mellom Analog-skive og ren Digital Modus, aktiver Vindskjerm HUD for nattkjøring, tidlig 0–60 eller 0–100 km/h akselerasjon, og eksporter en delbar PNG-summarykort — alt behandles lokalt i nettleseren.",
+  "guideHeading": "Fullstendig Guide til Nettbasert GPS-hastighetstest & GPS-nøyaktighet",
+  "guideSections": [
+    {
+      "heading": "1. Hvordan Nettlesers GPS-hastighetsmåling & Driftfiltrering Fungerer",
+      "paragraphs": [
+        "Moderne smarttelefoner inneholder multi-konstellasjon GNSS-chips (GPS, GLONASS, Galileo, BeiDou). Når du trykker på Start Live GPS, bruker Vehicle Speed Test høyprecisjonsgeolasjonsatellitter snarere enn rå cellekjeller-estimater.",
+        "For å forhindre falske 4–8 km/h-hoppet mens man står ved et rødt lys, bruker vi en nøyaktighet-gatet Haversine-fallback, en stasjonær drift-deadband under 0,45 m/s, og glatt interpolasjon kun mens man beveger seg."
+      ]
+    },
+    {
+      "heading": "2. Hvorfor GPS-hastighet Leser 3%–7% Lavere enn Bilens Dashboard",
+      "paragraphs": [
+        "Førere som sjekker en bilhastighetsskala på nettet, ser ofte at dashboardet viser 105 km/h mens GPS viser 100 km/h. Under UN ECE Regulation 39, er fabrikkspeedometre avsiktig kalibret 3% til 7% høyere for å ta hensyn til dørslitt og trykkendringer.",
+        "Med et klart himmelvinkel ser GPS mål sann grunnfart nøyaktigere enn de fleste mekaniske eller hjul-sensor-klynger."
+      ]
+    },
+    {
+      "heading": "3. Analog Modus, Ren Digital Modus & Dual-Aksis Vindskjerm HUD",
+      "paragraphs": [
+        "Skift mellom klassisk Analog + Digital skive og høy-synlig reen Digital Modus for øyeblikkelig glanceability på motorvei-reiser. Om natten, aktiverer HUD-modus skærmen ren OLED-svart med både Vertikalt (flatt dashboard) og Horisontalt speilvending slik at vindskjermrefleksjoner ser rettopp ut."
+      ]
+    },
+    {
+      "heading": "4. Sjekke Togfart, Sykkelferder & 0–100 Akselerasjon",
+      "paragraphs": [
+        "På ekspresvogner, sitt nær et vindu gir ren satellittlås over 130 km/h, og offline PWA-caching holder verktøyet kjørende når mobildata forsvinner. Inbygd 0–60 og 0–100 km/h-timer armer automatisk under 2 km/h for lukket bane-testing."
+      ]
+    }
+  ],
+  "featuresTitle": "Nøkkelfunksjoner Bygd for Virkelige Veier",
+  "features": [
+    {
+      "title": "Analog & Digital Modus",
+      "desc": "Skift sømløst mellom en klassisk nålskive og en fed, distraksjonsfri Digital Modus fartslinje."
+    },
+    {
+      "title": "Stasjonær Driftfiltrering",
+      "desc": "Nøyaktighet-gatet Haversine-fallback og null-klamp logikk eliminerer falske hopp når man er standstill."
+    },
+    {
+      "title": "Dual-Aksis Vindskjerm HUD",
+      "desc": "Pure OLED-svart skjerm med Vertikalt (flatt dashboard) og Horisontalt speilvending for nattkjøring."
+    },
+    {
+      "title": "0–60 & 0–100 Starttimer + Offline PWA",
+      "desc": "Armer automatisk ved standstill, virker offline når den er cachtet, og eksporterer et 1080×1200 PNG-turkort."
+    }
+  ],
+  "howTitle": "Hvordan Nettbasert GPS-hastighetstest Fungerer",
+  "howSteps": [
+    "Trykk Start Live GPS mens du står stille og tillat Nøyaktig Lokasjon når du blir bedt.",
+    "Din telefon låser opp på GPS-satellitter og streamer timestampet grunnfart og Haversine-avstand.",
+    "Velg Analog eller Digital Modus, overvåk toppfart og gjennomsnittlig fart, og få advarsler hvis du overstiger din hastighetsgrense."
+  ],
+  "benefitsTitle": "Hvorfor Førere & Pendlere Foretrekker Vehicle Speed Test",
+  "benefits": [
+    "Null apperlasting, null konto-barrierer, og null server-side lokasjonssporing.",
+    "Øyeblikkelig skifting mellom km/h, mph, m/s og knuder for vei, spor, sykkel og sjøferd.",
+    "Innbygd Demo Simulering tillater skrivebords- og innendørs-besøkere å teste hver gauge-modus sikkert.",
+    "Høykontrast Dagsmodus forblir lesbar i sollys mens Natt- og HUD-modus forhindrer glare."
+  ],
+  "whyTitle": "Hvorfor Velge Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lite ren HTML5, CSS3 og Vanilla JavaScript—laser under 2 sekunder med null inaktiv CPU-forbruk.",
+    "Ærlig ingeniørkunst som forklarer UN ECE R39 dashboard kalibreringstoleranser transparent.",
+    "100% på-enhets-privatliv med lokal turhistorie du kan tømme med et enkelt trykk."
+  ],
+  "faqTitle": "Vanlige Spørsmål",
+  "faqs": [
+    {
+      "q": "Hvorfor er GPS-hastighet litt lavere enn min bil eller sykkel-speedometer?",
+      "a": "Fabrikantene kalibrerer dashboard-gauge 3% til 7% høyere enn sann fart for å følge regler som UN ECE R39 og dør-toleranser. GPS måler faktisk grunnfart."
+    },
+    {
+      "q": "Kan jeg sjekke live togetfart online uten å installere en app?",
+      "a": "Ja. Åpne Vehicle Speed Test i mobilnettleseren nær et toget og trykk Start Live GPS for å overvåke live fart i km/h eller mph."
+    },
+    {
+      "q": "Hvorfor står den på 0 på en skrivebordsdatamaskin eller bærbar?",
+      "a": "Skrivebords-PC-er og de fleste bærbare mangler GPS-hardware og beveger seg ikke. Klikk Demo Simulering for å teste Analog, Digital og HUD-modus inne."
+    },
+    {
+      "q": "Oppdaterer Vehicle Speed Test min lokasjon til noen servere?",
+      "a": "Nei. Hver GPS-koordinat, fartslesning og lagret tur forblir strikt inne i nettleserens lokale minne."
+    }
+  ],
+  "safetyNotice": "Vegsikkerhetsvarsel: Kun for informasjonsbruk. Folg lokale trafikklover, fest telefonen sikkert før kjøring eller ridning, og operer skjermen aldri mens du beveger deg."
+}

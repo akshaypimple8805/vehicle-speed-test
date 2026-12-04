@@ -1,0 +1,144 @@
+{
+  "code": "sw",
+  "hreflang": "sw",
+  "name": "Swahili",
+  "nativeName": "Kiswahili",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Kipima Kasi cha GPS Mtandaoni Bure",
+  "metaDescription": "Pima kasi halisi ya gari, pikipiki, treni au baiskeli bure bila programu. Ina hali ya Analogi na Dijiti, HUD ya kioo cha mbele, kipima 0–100, km/h, mph na GPS bila mtandao.",
+  "kicker": "Bure 100% • Bila App • Hakuna Ufuatiliaji",
+  "h1": "Vehicle Speed Test — Kipima Kasi cha GPS Mtandaoni Bure",
+  "subtitle": "Fuatilia kasi halisi ya gari, treni, pikipiki au baiskeli moja kwa moja kwenye kivinjari ukiwa na hali ya Analogi na Dijiti, kichujio cha kusimama, HUD na kipima 0–100 km/h.",
+  "ui": {
+    "navHome": "Nyumbani",
+    "navTools": "Zana Nyingine",
+    "navBlog": "Blogu",
+    "navContact": "Wasiliana",
+    "gpsReady": "GPS Tayari",
+    "gpsSearching": "Inatafuta GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Dhaifu ±{m}m",
+    "gpsStale": "Handaki / Ishara dhaifu",
+    "gpsDenied": "Ruhusa ya GPS imekataliwa",
+    "gpsUnsupported": "GPS haitumiki",
+    "demoMode": "Jaribio la Demo",
+    "startGps": "Anza GPS ya Moja kwa Moja",
+    "runningGps": "Inapima",
+    "pause": "Sitisha",
+    "resume": "Endelea",
+    "stopSave": "Simama & Kadi",
+    "hudMode": "Hali ya HUD",
+    "demoDrive": "Majaribio Demo",
+    "topSpeed": "Kasi ya Juu",
+    "avgSpeed": "Wastani wa Kasi",
+    "distance": "Umbali",
+    "duration": "Muda",
+    "gpsAccuracy": "Usahihi wa GPS",
+    "speedAlert": "Tahadhari ya Kasi",
+    "recentTrips": "Safari za Hivi Karibuni (Kwenye Kifaa)",
+    "clearAll": "Futa Zote",
+    "hudBanner": "HUD Imewashwa — Weka simu tambarare chini ya kioo cha mbele",
+    "flipVertical": "Geuza: Wima",
+    "flipHorizontal": "Geuza: Mlalo",
+    "exitHud": "Ondoka HUD",
+    "tripCardTitle": "Kadi ya Muhtasari wa Safari",
+    "shareImg": "Shiriki Picha",
+    "downloadPng": "Pakua PNG",
+    "newTrip": "Safari Mpya",
+    "errDenied": "Ruhusa ya eneo imekataliwa. Washa eneo sahihi au jaribu Majaribio Demo.",
+    "errUnavailable": "Hakuna ishara ya GPS ndani ya jengo. Sogea karibu na dirisha au toka nje.",
+    "errTimeout": "Muda wa GPS umeisha. Inajaribu tena kiotomatiki...",
+    "errUnsupported": "Kivinjari hakitumii GPS. Tumia Majaribio Demo.",
+    "analogMode": "Analogi",
+    "digitalMode": "Dijiti",
+    "noTripsYet": "Hakuna safari halisi za GPS zilizohifadhiwa bado. Anza GPS ya Moja kwa Moja kisha ubonyeze Simama & Kadi kuhifadhi takwimu kwenye kifaa hiki."
+  },
+  "shortIntro": "Vehicle Speed Test ni kipima kasi cha GPS mtandaoni bure 100% kinachofanya kazi moja kwa moja kwenye kivinjari chako bila kupakua programu nzito wala kujisajili. Kwa kutumia kipokezi cha GPS cha simu yako na HTML5 Geolocation API, huonyesha kasi halisi kwa km/h, mph, m/s au knots huku kikizuia tarakimu kuruka unaposimama. Badili papo hapo kati ya Analogi na Dijiti safi, washa HUD kwa uendeshaji wa usiku, pima mwendokasi wa 0–60 au 0–100 km/h na pakua kadi ya PNG.",
+  "guideHeading": "Mwongozo wa Kipima Kasi cha GPS Mtandaoni",
+  "featuresTitle": "Vipengele Muhimu",
+  "features": [
+    {
+      "title": "Kichujio cha Kusimama",
+      "desc": "Huzuia tarakimu kuruka gari linaposimama."
+    },
+    {
+      "title": "HUD ya Kioo cha Mbele",
+      "desc": "Skrini nyeusi ya OLED yenye kugeuza wima na mlalo."
+    },
+    {
+      "title": "Kipima Muda 0–60 & 0–100",
+      "desc": "Hupima mwendo wa kuongeza kasi moja kwa moja."
+    },
+    {
+      "title": "PWA Bila Mtandao & Kadi PNG",
+      "desc": "Inafanya kazi bila intaneti na kutengeneza picha."
+    }
+  ],
+  "howTitle": "Jinsi Inavyofanya Kazi",
+  "howSteps": [
+    "Bonyeza Anza GPS ya Moja kwa Moja ukiwa umesimama na ruhusu eneo sahihi.",
+    "Kifaa hushika satelaiti na kukokotoa kasi na umbali.",
+    "Mshale wa 60 FPS huonyesha kasi na kutoa tahadhari ya kikomo."
+  ],
+  "benefitsTitle": "Faida",
+  "benefits": [
+    "Hakuna kupakua app wala akaunti.",
+    "Badilisha km/h, mph, m/s na knots haraka.",
+    "Majaribio Demo kwa kompyuta.",
+    "Mwonekano wa Mchana unaoonekana vizuri juani."
+  ],
+  "whyTitle": "Kwa Nini SpeedMeter?",
+  "whyPoints": [
+    "Inapakia chini ya sekunde 2 kwa HTML5/CSS3/JS halisi.",
+    "Ufafanuzi wazi kuhusu tofauti na mita ya gari (ECE R39).",
+    "Faragha 100% ndani ya kivinjari."
+  ],
+  "faqTitle": "Maswali Yanayoulizwa Mara kwa Mara",
+  "faqs": [
+    {
+      "q": "Kwa nini GPS inaonyesha chini kidogo kuliko mita ya gari?",
+      "a": "Watengenezaji hupanga mita za gari kuwa juu kwa 3%–7% kwa usalama. GPS hupima kasi halisi ardhini."
+    },
+    {
+      "q": "Je, inafanya kazi kwenye treni?",
+      "a": "Ndiyo, kukaa karibu na dirisha husaidia ishara ya satelaiti."
+    },
+    {
+      "q": "Kwa nini inaonyesha 0 kwenye kompyuta?",
+      "a": "Kompyuta hazina GPS. Jaribu Majaribio Demo."
+    },
+    {
+      "q": "Je, eneo langu linatumwa kwa seva?",
+      "a": "Hapana, kila kitu hubaki kwenye kivinjari chako."
+    }
+  ],
+  "safetyNotice": "Tahadhari ya Usalama: Kwa taarifa tu. Usitumie simu unapoendesha gari.",
+  "guideSections": [
+    {
+      "heading": "1. Jinsi Kipimo cha Kasi ya GPS na Kichujio cha Kusimama Kinavyofanya Kazi",
+      "paragraphs": [
+        "Simu janja za kisasa zina vipokezi vya setilaiti (GPS, GLONASS, Galileo, BeiDou). Unapobonyeza Anza GPS ya Moja kwa Moja, Vehicle Speed Test hutumia mawimbi sahihi ya setilaiti badala ya makadirio ya minara ya simu.",
+        "Ili kuzuia namba feki za 4–8 km/h gari linaposimama kwenye taa za barabarani, tunatumia kichujio cha usahihi na kanuni ya Haversine chini ya 0.45 m/s."
+      ]
+    },
+    {
+      "heading": "2. Kwa Nini Kasi ya GPS Huwa Chini Kidogo (3%–7%) Kuliko Mita ya Gari",
+      "paragraphs": [
+        "Madereva wengi hugundua dashibodi ya gari ikisoma 105 km/h wakati GPS inasoma 100 km/h. Chini ya kanuni za kimataifa za UN ECE R39, watengenezaji magari huweka mita za kiwandani kusoma juu kidogo kwa 3%–7% ili kuzingatia uchakavu wa matairi.",
+        "Ukiwa mahali pa wazi, GPS hupima kasi halisi ardhini kwa usahihi mkubwa zaidi."
+      ]
+    },
+    {
+      "heading": "3. Hali ya Analogi, Hali ya Dijiti na HUD ya Kioo cha Mbele",
+      "paragraphs": [
+        "Chagua mwonekano wa Analogi wenye mshale au Hali ya Dijiti yenye namba kubwa zinazoonekana haraka barabarani. Wakati wa usiku, hali ya HUD hubadilisha skrini kuwa nyeusi ya OLED na kugeuza picha wima au mlalo ili ionekane vizuri kwenye kioo cha mbele."
+      ]
+    },
+    {
+      "heading": "4. Kupima Kasi ya Treni, Baiskeli na Mbio za 0–100",
+      "paragraphs": [
+        "Kwenye treni za mwendo kasi, kukaa karibu na dirisha husaidia kushika setilaiti vizuri hata juu ya 130 km/h, na PWA ya bila mtandao huendelea kufanya kazi mtandao ukikatika."
+      ]
+    }
+  ]
+}

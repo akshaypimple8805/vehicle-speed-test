@@ -1,0 +1,145 @@
+{
+  "code": "cs",
+  "hreflang": "cs",
+  "name": "Czech",
+  "nativeName": "Čeština",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Volný GPS rychloměr (bez aplikace)",
+  "metaDescription": "Zkontrolujte živou rychlost pro auto, kolo, vlak i kolo – zdarma, bez instalace. Analog i digitální režim, HUD mód, čas 0–100 km/h. Podpora km/h, mph, m/s.",
+  "kicker": "100% Zdarma • Žádná aplikace • Žádné sledování",
+  "h1": "Volný online test rychlosti vozidla & živý GPS rychloměr",
+  "subtitle": "Měřte reálnou zemskou rychlost pro své auto, motocykl, vlak nebo kolo přímo v prohlížeči s režimy Analog a Digital, filtračními driftem a HUD módem pro windshield.",
+  "ui": {
+    "navHome": "Domů",
+    "navTools": "Nástroje",
+    "navBlog": "Blog",
+    "navContact": "Kontakt",
+    "analogMode": "Analog",
+    "digitalMode": "Digitální",
+    "gpsReady": "GPS připraveno",
+    "gpsSearching": "Hledám GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Slabý GPS ±{m}m",
+    "gpsStale": "Tunel / Slabý signál",
+    "gpsDenied": "GPS přístup odmítnut",
+    "gpsUnsupported": "GPS nepodporováno",
+    "demoMode": "Demo režim",
+    "startGps": "Spustit živou GPS",
+    "runningGps": "Sleduji GPS",
+    "pause": "Pauza",
+    "resume": "Pokračovat",
+    "stopSave": "Uložit a karta",
+    "hudMode": "HUD mód",
+    "demoDrive": "Demo jízda",
+    "topSpeed": "Horní rychlost",
+    "avgSpeed": "Průměrná rychlost ( pohyb )",
+    "distance": "Vzdálenost",
+    "duration": "Trvání",
+    "gpsAccuracy": "Přesnost GPS",
+    "speedAlert": "Upozornění na rychlost",
+    "recentTrips": "Poslední jízdy (na tomto zařízení)",
+    "clearAll": "Vymazat vše",
+    "hudBanner": "HUD mód aktivní — Položte telefon rovně pod sklo",
+    "flipVertical": "Otočit: Vertikálně",
+    "flipHorizontal": "Otočit: Horizontálně",
+    "exitHud": "Opustit HUD",
+    "tripCardTitle": "Shrnutí jízdy",
+    "shareImg": "Sdílet obrázek",
+    "downloadPng": "Stáhnout PNG",
+    "newTrip": "Nová jízda",
+    "errDenied": "Přístup k lokalizaci byl odmítnut. Povolte Přesnou lokalizaci v nastavení prohlížeče nebo zkuste Demo Drive.",
+    "errUnavailable": "GPS signál není k dispozici uvnitř. Přesuňte se k oknu nebo venku, nebo zkuste Demo Drive.",
+    "errTimeout": "Časový limit pro uzamčení satelitů GPS vypršel. Automaticky znovu zkouším...",
+    "errUnsupported": "Váš prohlížeč nepodporuje Geolocation API. Použijte Demo Drive k náhledu nástroje.",
+    "noTripsYet": "Žádné uložené GPS jízdy zatím. Spusťte živou GPS a stiskněte Uložit a karta pro uložení statistik jízdy místně."
+  },
+  "shortIntro": "Vehicle Speed Test je 100% zdarma, soukromostní online GPS rychloměr určený pro řidiče, motocyklisty, cyklisty a cestující vlaky, kteří chtějí okamžité čtení zemské rychlosti bez instalace těžkých aplikací nebo vytváření účtu. Pomocí vestavěného GPS čipu zařízení a HTML5 Geolocation API sleduje reálnou rychlost v km/h, mph, m/s nebo knots při filtraci statické GPS jitter. Okamžitě přepínajte mezi Analogovým otočným dialem a čistým digitálním módem, aktivujte Windshield HUD pro noční jízdu, měřte zrychlení 0–60 nebo 0–100 km/h a exportujte sdílený soubor PNG shrnutí jízdy – vše zpracovávané lokalně v prohlížeči.",
+  "guideHeading": "Úplný průvodce online testováním rychlosti vozidla a přesností GPS",
+  "guideSections": [
+    {
+      "heading": "1. Jak funguje měření rychlosti GPS v prohlížeči & filtrace driftu",
+      "paragraphs": [
+        "Moderní smartphony obsahují multi-constelaci GNSS čipů (GPS, GLONASS, Galileo, BeiDou). Když klepnete na Spustit živou GPS, Vehicle Speed Test používá vysokorychlostní satelitní geolokaci místo hrubých odhadů z mobilních věží.",
+        "Abychom zabránili falešným skokům 4–8 km/h při stání na červené světlo, aplikujeme přesnost-gated Haversine fallback, stationary drift deadband pod 0,45 m/s a hladkou interpolaci pouze při pohybu."
+      ]
+    },
+    {
+      "heading": "2. Proč GPS ukazuje 3%–7% nižší rychlost než palubní počítač",
+      "paragraphs": [
+        "Řidiči kontrolující rychlost online často pozorují, že palubní počítač ukazuje 105 km/h zatímco GPS ukazuje 100 km/h. Podle UN ECE R39 jsou tovární rychloměry záměrně kalibrovány o 3% až 7% výš s ohledem na opotřebení pneumatik a změny tlaku.",
+        "Při jasné viditelnosti oblohy GPS měří pravdivou zemskou rychlost přesněji než většina mechanických nebo wheel-sensor clusterů."
+      ]
+    },
+    {
+      "heading": "3. Režim Analog, čistý Digital & Dvojosový windshield HUD",
+      "paragraphs": [
+        "Přepínajte mezi klasickým Analogovým dialem a čistým Digital Mode pro okamžité přečtení na dálničních jízdech. V noci HUD mód zobrazuje čistou OLED černou obrazovku se svislým (rovná dashboard) a horizontálním zrcadlením otočení, aby odrazů na skle čtverec vpravo nahoře.",
+        "Switch between the classic Analog + Digital dial and high-visibility Pure Digital Mode for instant glanceability on highway rides. At night, HUD Mode turns the screen pure OLED black with both Vertical (dashboard flat) and Horizontal mirror flips so windshield reflections read right-side up."
+      ]
+    },
+    {
+      "heading": "4. Kontrola rychlosti vlaku, jízdy na kole & zrychlení 0–100",
+      "paragraphs": [
+        "Na expresních vlacích, sedící u okna, poskytuje čistý satelitní lock nad 130 km/h a offline PWA caching udržuje nástroj spuštěný, když mobilní data klesnou. Vestavěný časovač 0–60 a 0–100 km/h se automaticky zablokuje pod 2 km/h pro testování na uzavřené trati."
+      ]
+    }
+  ],
+  "featuresTitle": "Klíčové funkce pro skutečné silnice",
+  "features": [
+    {
+      "title": "Analog & Digital režimy",
+      "desc": "Plynulý přepínání mezi klasickým jehličkovým dialem a čistým digitálním módem rychlostní lišty."
+    },
+    {
+      "title": "Filtrace statického driftu",
+      "desc": "Přesnost-gated Haversine fallback a logika zero-clamp eliminují falešné skoky při stání."
+    },
+    {
+      "title": "Dvojosový windshield HUD",
+      "desc": "Čistá OLED černá obrazovka se svislým (rovný dashboard) a horizontálním zrcadlením otočení pro noční jízdu."
+    },
+    {
+      "title": "0–60 & 0–100 Startovací časovač + Offline PWA",
+      "desc": "Automaticky se zablokuje při stání, funguje offline po načtení a exportuje PNG trip card 1080×1200."
+    }
+  ],
+  "howTitle": "Jak online GPS test rychlosti funguje",
+  "howSteps": [
+    "Klepněte na Spustit živou GPS, když jste parked a umožte Přesnou lokalizaci, když vás prohlížeč vyzve.",
+    "Váš telefon se uzamkne na GPS satelity a streamuje zemskou rychlost a vzdálenost Haversine.",
+    "Vyberte Analog nebo Digital mód, monitorujte horní rychlost a průměrnou rychlost a dostanete upozornění, pokud překročíte svou rychlostní limit."
+  ],
+  "benefitsTitle": "Proč řidiči a pendléři preferují Vehicle Speed Test",
+  "benefits": [
+    "Zero app downloads, zero account walls, and zero server-side location tracking.",
+    "Instant switching between km/h, mph, m/s, and knots for road, rail, cycling, and marine trips.",
+    "Built-in Demo Drive simulation lets desktop and indoor visitors preview every gauge mode safely.",
+    "High-contrast Day mode stays legible in bright sunlight while Night and HUD modes prevent glare."
+  ],
+  "whyTitle": "Proč si vybrat Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lightweight pure HTML5, CSS3, and Vanilla JavaScript—loads under 2 seconds with zero idle CPU drain.",
+    "Honest engineering that explains ECE R39 dashboard calibration tolerances transparently.",
+    "100% on-device privacy with local trip history you can wipe in a single tap."
+  ],
+  "faqTitle": "Často kladené otázky",
+  "faqs": [
+    {
+      "q": "Proč je GPS rychlost mírně nižší než rychlostoměr v autě nebo na kole?",
+      "a": "Výrobci kalibrují palubní gauje o 3% až 7% výš než pravá rychlost pro splnění předpisů jako UN ECE R39 a tolerance pneumatik. GPS měří skutečnou zemskou rychlost."
+    },
+    {
+      "q": "Mohu kontrolovat živou rychlost vlaku online bez instalace aplikace?",
+      "a": "Ano. Otevřete Vehicle Speed Test ve mobilním prohlížeči vedle okna vlaku a klepněte na Spustit živou GPS pro monitorování živé rychlosti v km/h nebo mph."
+    },
+    {
+      "q": "Proč zůstává na 0 na desktopovém počítači nebo notebooku?",
+      "a": "Desktopové PC a většina notebooků nemají GPS hardware a nepohybují se. Klepněte na Demo Drive k testování Analog, Digital a HUD módů uvnitř."
+    },
+    {
+      "q": "Vehicle Speed Test nahrává mou polohu na jakýkoli server?",
+      "a": "Ne. Každá GPS souřadnice, čtení rychlosti a uložená jízda zůstanou striktně v místní paměti vašeho prohlížeče."
+    }
+  ],
+  "safetyNotice": "Varování bezpečnosti na silnici: Určeno pouze pro informační účely. Dodržujte místní silniční předpisy, zajistěte telefon bezpečně před jezděním nebo řízením a nenačítejte obrazovku při pohybu."
+}

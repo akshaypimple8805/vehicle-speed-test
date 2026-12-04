@@ -1,0 +1,144 @@
+{
+  "code": "it",
+  "hreflang": "it",
+  "name": "Italian",
+  "nativeName": "Italiano",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Tachimetro GPS Live Gratuito (Nessuna App)",
+  "metaDescription": "Verifica la velocità live per auto, moto, treno e bici—100% gratuito, nessuna app. Include modalità Analogica e Digitale, modalità HUD, cronometro 0–100, km/h & mph & GPS offline.",
+  "kicker": "100% Gratuito • Nessuna App • Zero Tracciamento",
+  "h1": "Test Online Gratuito Velocità Veicolo & Tachimetro GPS Live",
+  "subtitle": "Misura la velocità reale del suolo per la tua auto, moto, treno o bicicletta direttamente nel browser con modalità Analogica e Digitale, filtraggio drift, HUD su parabrezza e cronometro 0–100.",
+  "ui": {
+    "navHome": "Home",
+    "navTools": "Altri Strumenti",
+    "navBlog": "Blog",
+    "navContact": "Contatti",
+    "analogMode": "Analogica",
+    "digitalMode": "Digitale",
+    "gpsReady": "GPS Attivo",
+    "gpsSearching": "Ricerca GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Segnale Debole ±{m}m",
+    "gpsStale": "Tunnel / Segnale Debole",
+    "gpsDenied": "Accesso GPS Negato",
+    "gpsUnsupported": "GPS Non Supportato",
+    "demoMode": "Simulazione Demo",
+    "startGps": "Avvia GPS Live",
+    "runningGps": "Tracciamento Live",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "stopSave": "Ferma e Scheda",
+    "hudMode": "Modalità HUD",
+    "demoDrive": "Guida Demo",
+    "topSpeed": "Velocità Massima",
+    "avgSpeed": "Velocità Media (In Movimento)",
+    "distance": "Distanza",
+    "duration": "Durata",
+    "gpsAccuracy": "Precisione GPS",
+    "speedAlert": "Allarme Velocità",
+    "recentTrips": "Ultimi Viaggi (Su Questo Dispositivo)",
+    "clearAll": "Cancella Tutto",
+    "hudBanner": "Modalità HUD Attiva — Posiziona il telefono piatto sotto il parabrezza",
+    "flipVertical": "Ruota: Verticale",
+    "flipHorizontal": "Ruota: Orizzontale",
+    "exitHud": "Esci HUD",
+    "tripCardTitle": "Scheda Riassunto Viaggio",
+    "shareImg": "Condividi Immagine",
+    "downloadPng": "Scarica PNG",
+    "newTrip": "Nuovo Viaggio",
+    "errDenied": "L'accesso alla posizione è stato negato. Attiva Posizione Precisa nelle impostazioni del browser o prova Guida Demo.",
+    "errUnavailable": "Segnale GPS non disponibile al chiuso. Muoviti vicino a una finestra o all'aperto, o prova Guida Demo.",
+    "errTimeout": "Timeout blocco satelliti GPS. Riprova automaticamente...",
+    "errUnsupported": "Il tuo browser non supporta l'API Geolocalizzazione. Usa Guida Demo per provare lo strumento.",
+    "noTripsYet": "Nessun viaggio GPS reale salvato ancora. Avvia GPS Live e premi Ferma e Scheda per salvare le statistiche del viaggio localmente."
+  },
+  "shortIntro": "Vehicle Speed Test è un tachimetro GPS online al 100% gratuito e privacy-first, pensato per automobilisti, motociclisti, ciclisti e pendolari in treno che desiderano letture istantanee della velocità su suolo senza installare app pesanti o creare account. Utilizza il chip GPS integrato del dispositivo e l'API HTML5 Geolocation per tracciare la velocità reale in km/h, mph, m/s o nodi, filtrando il jitter da fermo. Passa istantaneamente tra Modalità Analogica e Digitale pulita, attiva l'HUD su parabrezza per la guida notturna, cronometra l'accelerazione 0–100 e esporta un riassunto PNG condivisibile—tutto processato localmente nel browser.",
+  "guideHeading": "Guida Completa al Test di Velocità GPS Online & Precisione",
+  "guideSections": [
+    {
+      "heading": "1. Come Funziona la Misurazione della Velocità GPS del Browser & Filtro Drift",
+      "paragraphs": [
+        "Gli smartphone moderni contengono chip GNSS multi-costellazione (GPS, GLONASS, Galileo, BeiDou). Quando tocchi Avvia GPS Live, Vehicle Speed Test utilizza satelliti di geolocalizzazione ad alta precisione piuttosto che stime approssimative dai ripetitori di cella.",
+        "Per prevenire falsi salti di 4–8 km/h mentre sei fermo a un semaforio, applichiamo un fallback Haversine basato sull'accuratezza, una soglia deadband stationary sotto 0,45 m/s e interpolazione fluida solo mentre ci si muove."
+      ]
+    },
+    {
+      "heading": "2. Perché la Velocità GPS Rende il 3%–7% Inferiore al Cruscotto dell'Automobile",
+      "paragraphs": [
+        "I conducenti che controllano la velocità online spesso notano che il cruscotto segnala 105 km/h mentre il GPS mostra 100 km/h. Ai sensi della UN Regolamento ECE 39, i tachometri di fabbrica sono intenzionalmente tarati dal 3% al 7% più alti per tenere conto dell'usura degli pneumatici e dei cambiamenti di pressione.",
+        "Con un cielo chiaro, GPS misura la vera velocità terrestre più accuratamente di maggior parte dei cluster meccanici o sensori di ruota."
+      ]
+    },
+    {
+      "heading": "3. Modalità Analogica, Modalità Digitale Pura & HUD Windshield a Doppio Asse",
+      "paragraphs": [
+        "Passa dalla classica lancetta digitale e analogica a una modalità Digitale Pura ad alta visibilità per una lettura istantanea durante le corse in autostrada. Di notte, la Modalità HUD trasforma lo schermo in nero OLED puro con sia verticali (dashboard piatta) che orizzontali flip specchi per leggere le riflessioni del parabrezza in modo corretto."
+      ]
+    },
+    {
+      "heading": "4. Controllo Velocità Treno, Giri in Bici & Cronometro 0–100",
+      "paragraphs": [
+        "Sui treni espressi, sedersi vicino a una finestra dà un blocco satellitare pulito sopra i 130 km/h, e la memorizzazione PWA offline mantiene lo strumento funzionante quando i dati mobili calano. Il cronometro integrato 0–60 e 0–100 km/h si attiva automaticamente sotto i 2 km/h per test su pista chiusa."
+      ]
+    }
+  ],
+  "featuresTitle": "Caratteristiche Chiave Progettate per Strade Reali",
+  "features": [
+    {
+      "title": "Modalità Analogica e Digitale",
+      "desc": "Passa senza problemi tra un classico quadrante a lancetta e una barra digitale bold, priva di distrazioni."
+    },
+    {
+      "title": "Filtro Drift Stationario",
+      "desc": "Fallback Haversine basato sull'accuratezza e logica zero-clamp eliminano falsi salti quando l'auto è parcheggiata."
+    },
+    {
+      "title": "HUD Windshield a Doppio Asse",
+      "desc": "Display OLED nero puro con verticali (dashboard piatta) e orizzontali flip specchio per la guida notturna."
+    },
+    {
+      "title": "Cronometro 0–60 & 0–100 Partenza + PWA Offline",
+      "desc": "Si attiva automaticamente da fermo, funziona offline una volta memorizzato e esporta una scheda PNG 1080×1200 per il viaggio."
+    }
+  ],
+  "howTitle": "Come Funziona il Test di Velocità GPS Online",
+  "howSteps": [
+    "Tocca Avvia GPS Live mentre sei fermo e concede l'accesso alla Posizione Precisa quando richiesto.",
+    "Il telefono si blocca sui satelliti GPS e trasmette velocità del suolo timestampata e distanza Haversine.",
+    "Scegli Modalità Analogica o Digitale, monitora la velocità massima e la media in movimento, e ricevi avvisi se superi il limite di velocità."
+  ],
+  "benefitsTitle": "Perché Automobilisti e Pendolari Preferiscono Vehicle Speed Test",
+  "benefits": [
+    "Zero download di app, zero muri di account e zero tracciamento server-side.",
+    "Passaggio istantaneo tra km/h, mph, m/s e nodi per viaggi su strada, ferrovia, cycling e marine.",
+    "Guida Demo integrata permette a visitatori desktop e indoor di antecipare ogni modalità di strumento in modo sicuro.",
+    "Modalità ad alto contrasto Day rimane leggibile alla luce diretta del sole mentre Night e HUD modes prevengono abbagliamento."
+  ],
+  "whyTitle": "Perché Scegliere Vehicle Speed Test?",
+  "whyPoints": [
+    "Leggerissimo puro HTML5, CSS3 e Vanilla JavaScript—carica in sotto i 2 secondi con zero consumo CPU idle.",
+    "Ingegneria onesta che spiega le tolleranze di calibrazione del cruscotto ECE R39 in modo trasparente.",
+    "Privacy al 100% su dispositivo con cronologia viaggi locali che puoi cancellare in un solo tap."
+  ],
+  "faqTitle": "Domande Frequenti",
+  "faqs": [
+    {
+      "q": "Perché la velocità GPS è leggermente inferiore a quella del mio cruscotto di auto o bici?",
+      "a": "I produttori tarano i quadranti dei cruscotti dal 3% al 7% più veloci della velocità reale per conformarsi a regolamenti come UN ECE R39 e tolleranze degli pneumatici. GPS misura la vera velocità terrestre."
+    },
+    {
+      "q": "Posso controllare la velocità live di un treno online senza installare un'app?",
+      "a": "Sì. Apri Vehicle Speed Test nel browser mobile vicino a un finestrino del treno e tocca Avvia GPS Live per monitorare la velocità live in km/h o mph."
+    },
+    {
+      "q": "Perché rimane a 0 su un computer desktop o laptop?",
+      "a": "I PC desktop e la maggior parte dei laptop mancano di hardware GPS e non si muovono. Clicca Guida Demo per testare Analogica, Digitale e modalità HUD al chiuso."
+    },
+    {
+      "q": "Vehicle Speed Test carica la mia posizione su qualsiasi server?",
+      "a": "No. Ogni coordinata GPS, lettura di velocità e viaggio salvato rimane strettamente nella memoria locale del browser."
+    }
+  ],
+  "safetyNotice": "Avviso di Sicurezza Stradale: Solo a scopo informativo. Rispetta le leggi del traffico locale, fissa il telefono in modo sicuro prima di guidare o andare in moto, e non operare lo schermo mentre sei in movimento."
+}

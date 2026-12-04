@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>About Us — Vehicle Speed Test (maharashtraboardsolutions.net)</title>
+  <meta name="description" content="Learn about Vehicle Speed Test, developed by Akshay Pimple to provide fast, privacy-first browser utilities.">
+  <meta name="theme-color" content="#070b14">
+  <link rel="canonical" href="https://speed.maharashtraboardsolutions.net/about/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Us — Vehicle Speed Test (maharashtraboardsolutions.net)">
+  <meta property="og:description" content="Learn about Vehicle Speed Test, developed by Akshay Pimple to provide fast, privacy-first browser utilities.">
+  <meta property="og:url" content="https://speed.maharashtraboardsolutions.net/about/">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand" aria-label="Vehicle Speed Test Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+            <path d="M5.5 23A12 12 0 1 1 26.5 23" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M16 18l6.5-7.5" stroke="#10b981" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="16" cy="18" r="2.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Vehicle Speed Test</strong>
+          <small>Live GPS Speedometer</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/tools/">Other Tools</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div id="gpsPill" class="gps-pill" data-state="idle" role="status" aria-live="polite">
+          <span class="gps-dot" aria-hidden="true"></span>
+          <span id="gpsPillText">GPS Ready</span>
+        </div>
+
+        <select id="langSelect" class="lang-select" aria-label="Language switcher"><option value="en" selected>English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option></select>
+
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle day and night theme" title="Toggle day / night theme" aria-pressed="false">
+          <svg id="themeSunIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" hidden>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button id="navToggleBtn" type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/">Home</a>
+      <a href="/tools/">Other Tools</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </header>
+  <main class="container main-content">
+    <section class="page-card">
+    <h1>About Vehicle Speed Test</h1>
+    <p><strong>Vehicle Speed Test</strong> (<code>speed.maharashtraboardsolutions.net</code>) is developed and maintained by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a>.</p>
+    <p>Our goal is simple: replace slow, tracker-heavy utility apps with clean, sub-2-second web tools that solve real everyday problems directly in your browser. Whether you want to verify a car dashboard, check live train cruising speed, or use a night windshield HUD, Vehicle Speed Test runs 100% locally with zero server tracking.</p>
+    <h2>Engineering Principles</h2>
+    <ul>
+      <li><strong>Zero Dependencies:</strong> Pure HTML5, CSS3, and Vanilla JavaScript for maximum mobile battery efficiency.</li>
+      <li><strong>Privacy First:</strong> GPS coordinates never leave your browser.</li>
+      <li><strong>Global Access:</strong> Available natively across 43 languages with localized guides and RTL support.</li>
+    </ul>
+    <p>Developer Portfolio: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">akshaypimple8805.github.io</a> &bull; Main Portal: <a href="https://maharashtraboardsolutions.net/" rel="noopener">maharashtraboardsolutions.net</a> &bull; Contact: <a href="/contact/">Contact &amp; Feedback Page</a></p>
+  </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>Vehicle Speed Test</strong> &bull; Developed by <strong>Akshay Pimple</strong></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">100% Client-Side GPS Processing &bull; <a href="https://maharashtraboardsolutions.net/" rel="noopener">maharashtraboardsolutions.net</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+</body>
+</html>

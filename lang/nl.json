@@ -1,0 +1,144 @@
+{
+  "code": "nl",
+  "hreflang": "nl",
+  "name": "Dutch",
+  "nativeName": "Nederlands",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Gratis Live GPS-snelheidsmeter (Geen App)",
+  "metaDescription": "Controleer live snelheid voor auto, fiets, trein & fiets—100% gratis, geen app. Inclusief Analogue & Digitale modi, HUD-modus, 0–100-timer, km/h & mph & offline GPS.",
+  "kicker": "100% Gratis • Geen App • Geen Tracking",
+  "h1": "Gratis Online Vehicle Speed Test & Live GPS-snelheidsmeter",
+  "subtitle": "Meet real-time grond snelheid voor uw auto, motor, trein of fiets direct in de browser met Analogue & Digitale modi, drift-filtering, windscherm HUD, en 0–100-tijdmeting.",
+  "ui": {
+    "navHome": "Home",
+    "navTools": "Andere Hulpmiddelen",
+    "navBlog": "Blog",
+    "navContact": "Contact",
+    "analogMode": "Analog",
+    "digitalMode": "Digitale",
+    "gpsReady": "GPS Klaar",
+    "gpsSearching": "Zoeken GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Weak ±{m}m",
+    "gpsStale": "Tunnel / Zwak Signaal",
+    "gpsDenied": "GPS Toestemming Geweigerd",
+    "gpsUnsupported": "GPS Niet Ondersteund",
+    "demoMode": "Demo Modus",
+    "startGps": "Start Live GPS",
+    "runningGps": "Tracking Live",
+    "pause": "Pauze",
+    "resume": "Herstart",
+    "stopSave": "Stop & Kaart",
+    "hudMode": "HUD Modus",
+    "demoDrive": "Demo Rijden",
+    "topSpeed": "Top Snelheid",
+    "avgSpeed": "Gemiddelde Snelheid (Rijgend)",
+    "distance": "Afstand",
+    "duration": "Duur",
+    "gpsAccuracy": "GPS Accurateheid",
+    "speedAlert": "Snelheidslimiet Waarschuwing",
+    "recentTrips": "Recente Trips (Op Dit Apparaat)",
+    "clearAll": "Alles Wissen",
+    "hudBanner": "HUD Modus Actief — Leg telefoon plat onder de voorruit",
+    "flipVertical": "Omdraaien: Verticaal",
+    "flipHorizontal": "Omdraaien: Horizontaal",
+    "exitHud": "Verlaat HUD",
+    "tripCardTitle": "Trip Samenvattingskaart",
+    "shareImg": "Afbeelding Delen",
+    "downloadPng": "Download PNG",
+    "newTrip": "Nieuwe Trip Starten",
+    "errDenied": "Locatie toestemming geweigerd. Schakel Precise Location in browser-instellingen in of probeer Demo Rijden.",
+    "errUnavailable": "GPS-signaal niet beschikbaar binnen. Ga bij een raam of naar buiten, of probeer Demo Rijden.",
+    "errTimeout": "GPS-satelliet vergrendeling timed out. Probeert automatisch opnieuw...",
+    "errUnsupported": "Uw browser ondersteunt de Geolocation API niet. Gebruik Demo Drive om het hulpmiddel te previewen.",
+    "noTripsYet": "Nog geen echte GPS-trips opgeslagen. Start Live GPS en druk op Stop & Kaart om ritstatistieken lokaal op te slaan."
+  },
+  "shortIntro": "Vehicle Speed Test is een 100% gratis, privacy-first online GPS-snelheidsmeter voor bestuurders, motorrijders, fietsers en treinpendelaars die directe grond-snelheidsmetingen willen zonder zware apps te installeren of een account te creëren. Met behulp van de ingebouwde GPS-chip van uw apparaat en de HTML5 Geolocation API, volgt het real-time snelheid in km/h, mph, m/s of knopen terwijl het stationaire GPS-trilling filtert. Schakel direct tussen Analogue Schakel en een schone Digitale Modus, activeer Windscherm HUD voor nachtrijden, tijd uw 0–100 km/h versnelling, en exporteer een deelbare PNG-samenvattingskaart—allemaal lokaal verwerkt in uw browser.",
+  "guideHeading": "Complete Gids voor Online Vehicle Speed Testing & GPS Accurateheid",
+  "guideSections": [
+    {
+      "heading": "1. Hoe Browser GPS Snelheidsmeting & Drift Filtering Werkt",
+      "paragraphs": [
+        "Moderne smartphones bevatten multi-constellatie GNSS-chips (GPS, GLONASS, Galileo, BeiDou). Wanneer u op Start Live GPS klikt, gebruikt Vehicle Speed Test hoge-accuratesie Geolocatie-satellieten in plaats van rauwe cel-toren schattingen.",
+        "Om te voorkomen dat er 4–8 km/h sprongen ontstaan terwijl je stilstaat bij een verkeerslicht, passen we een accurate-gate Haversine fallback toe, een stilstand drift deadband onder 0,45 m/s, en gladde interpolatie alleen terwijl je beweegt."
+      ]
+    },
+    {
+      "heading": "2. Waarom GPS Snelheid 3%–7% Lager Is Dan Uw Auto Dashboard",
+      "paragraphs": [
+        "Rijders die een auto snelheidsmeter online controleren zien vaak het dashboard 105 km/h tonen terwijl GPS 100 km/h toont. Onder UN ECE Regulatie 39 worden fabriekssnelheidsmeters bewust 3% tot 7% hoger afgesteld om slijtage en banddruk veranderingen te compenseren.",
+        "Met een duidelijk zicht op de hemel meet GPS ware grond snelheid nauwkeuriger dan de meeste mechanische of wiel-sensor clusters."
+      ]
+    },
+    {
+      "heading": "3. Analogue Modus, Pure Digitale Modus & Dubbele As Windscherm HUD",
+      "paragraphs": [
+        "Schakel over tussen de klassieke Analogue + Digitale klok en een hoog-zichtbare Pure Digitale Modus voor directe kijkbaarheid op snelwegritten. 's Nachts zet HUD Modus het scherm om naar pure OLED zwart met zowel Verticaal (dashboard plat) als Horizontaal spiegels omdraaien zodat windscherm-reflecties rechtop lezen."
+      ]
+    },
+    {
+      "heading": "4. Trein Snelheid Controleren, Fietsritten & 0–100 Versnelling",
+      "paragraphs": [
+        "Bij express treinen, zittend bij een raam, geeft een schone satelliet vergrendeling boven de 130 km/h, en offline PWA caching houdt de tool draaiend wanneer mobiele data valt. De ingebouwde 0–60 en 0–100 km/h timer arms automatisch onder de 2 km/h voor gesloten baan testen."
+      ]
+    }
+  ],
+  "featuresTitle": "Belangrijke Functies Ontworven voor Echte Wegen",
+  "features": [
+    {
+      "title": "Analog & Digitale Modi",
+      "desc": "Schakel naadloos over tussen een klassieke naald klok en een vette, afleidings-vrije Digitale Modus snelheidsbalk."
+    },
+    {
+      "title": "Stille Drift Filter",
+      "desc": "Accurate-gate Haversine fallback en zero-clamp logica elimineren fake sprongen wanneer geparkeerd."
+    },
+    {
+      "title": "Dubbele As Windscherm HUD",
+      "desc": "Pure OLED zwart scherm met Verticaal (dashboard plat) en Horizontaal spiegels omdraaien voor nachtrijden."
+    },
+    {
+      "title": "0–60 & 0–100 Start Timer + Offline PWA",
+      "desc": "Arms automatisch stilstand, werkt offline na cache, en exporteert een 1080×1200 PNG rit samenvattingskaart."
+    }
+  ],
+  "howTitle": "Hoe de Online GPS Snelheid Test Werkt",
+  "howSteps": [
+    "Tik op Start Live GPS terwijl je stilstaat en toegang tot Precise Location toestaan wanneer erom gevraagd wordt.",
+    "Uw telefoon vergrendelt GPS-satellieten en streamt getimestampte grond snelheid en Haversine afstand.",
+    "Kies Analogue of Digitale Modus, bewaak top snelheid en gemiddelde snelheid, en krijg waarschuwingen als u uw snelheidslimiet overschrijdt."
+  ],
+  "benefitsTitle": "Waarom Rijders & Commuters Vehicle Speed Test Voeurziehen",
+  "benefits": [
+    "Geen app-downloads, geen account muren, en geen server-side locatie tracking.",
+    "Direct schakelen tussen km/h, mph, m/s, en knopen voor weg, rail, fietsen, en zeil trips.",
+    "Ingebouwde Demo Drive simulatie laat desktop en binnen-bezoekers elke klokmodus veilig previewen.",
+    "Hoge contrast Dag mod blijf leesbaar in direct zonlicht terwijl Nacht en HUD modi verblinding voorkomen."
+  ],
+  "whyTitle": "Waarom Vehicle Speed Test Kiezen?",
+  "whyPoints": [
+    "Ultra-lightweight pure HTML5, CSS3, en Vanilla JavaScript—laadt onder 2 seconden met nul idle CPU-verbruik.",
+    "Eerlijke techniek die ECE R39 dashboard kalibratie toleranties transparant uitlegt.",
+    "100% op-apparaat privacy met lokale trip geschiedenis die je in één tap kunt wissen."
+  ],
+  "faqTitle": "Veelgestelde Vragen",
+  "faqs": [
+    {
+      "q": "Waarom is GPS snelheid iets lager dan mijn auto of fiets snelheidsmeter?",
+      "a": "Herstellers kalibreren dashboard meters 3% tot 7% hoger dan ware snelheid om te voldoen aan regelgeving zoals UN ECE R39 en band tolerances. GPS meet werkelijke grond snelheid."
+    },
+    {
+      "q": "Kan ik live trein snelheid online controleren zonder een app te installeren?",
+      "a": "Ja. Open Vehicle Speed Test in uw mobiele browser nabij een trein raam en tik op Start Live GPS om live snelheid in km/h of mph te monitoren."
+    },
+    {
+      "q": "Waarom blijft het op 0 op een desktop computer of laptop?",
+      "a": "Desktop PCs en de meeste laptops hebben geen GPS-hardware en bewegen niet. Klik op Demo Drive om Analogue, Digitale, en HUD modi binnen te testen."
+    },
+    {
+      "q": "Uploadt Vehicle Speed Test mijn locatie naar enige server?",
+      "a": "Nee. Elk GPS-coördinaat, snelheidslees en opgeslagen trip blijft strikt binnen de lokale geheugen van uw browser."
+    }
+  ],
+  "safetyNotice": "Veiligheidswaarschuwing: Alleen voor informatief gebruik. Houd u aan de lokale verkeersregels, bevestig uw telefoon veilig voordat u rijdt of rijdt, en bedien het scherm niet terwijl u in beweging bent."
+}

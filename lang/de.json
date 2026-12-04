@@ -1,0 +1,144 @@
+{
+  "code": "de",
+  "hreflang": "de",
+  "name": "German",
+  "nativeName": "Deutsch",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Kostenloser Live-GPS-Tacho (Keine App)",
+  "metaDescription": "Live-Geschwindigkeit für Auto, Fahrrad, Zug & Fahrrad prüfen — komplett kostenlos, keine App nötig. Analoges & Digitalmodus, HUD-Modus, 0–100 Timer, km/h & mph & Offline-GPS.",
+  "kicker": "100% Kostenlos • Keine App • Kein Tracking",
+  "h1": "Kostenloser Online Vehicle Speed Test & Live-GPS-Tacho",
+  "subtitle": "Messung der Echtzeit-Geschwindigkeit für Auto, Motorrad, Zug oder Fahrrad direkt im Browser mit Analog- & Digitalmodus, Drift-Filterung, Windschutzscheiben-HUD und 0–100 Timing.",
+  "ui": {
+    "navHome": "Startseite",
+    "navTools": "Weitere Tools",
+    "navBlog": "Blog",
+    "navContact": "Kontakt",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "GPS bereit",
+    "gpsSearching": "GPS wird gesucht...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Schwach ±{m}m",
+    "gpsStale": "Tunnel / Schwaches Signal",
+    "gpsDenied": "GPS-Zugriff verweigert",
+    "gpsUnsupported": "GPS nicht unterstützt",
+    "demoMode": "Demo-Simulation",
+    "startGps": "Live GPS starten",
+    "runningGps": "Live-Tracking",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "stopSave": "Stoppen & Karte",
+    "hudMode": "HUD-Modus",
+    "demoDrive": "Demo-Fahrt",
+    "topSpeed": "Top Speed",
+    "avgSpeed": "Avg Speed (bewegt)",
+    "distance": "Strecke",
+    "duration": "Dauer",
+    "gpsAccuracy": "GPS-Genauigkeit",
+    "speedAlert": "Geschwindigkeitswarnung",
+    "recentTrips": "Letzte Fahrten (Auf diesem Gerät)",
+    "clearAll": "Alles löschen",
+    "hudBanner": "HUD-Modus aktiv — Handy flach unter die Windschutzscheibe legen",
+    "flipVertical": "Drehen: Vertikal",
+    "flipHorizontal": "Drehen: Horizontal",
+    "exitHud": "HUD verlassen",
+    "tripCardTitle": "Fahrten-Zusammenfassungs-Karte",
+    "shareImg": "Bild teilen",
+    "downloadPng": "PNG herunterladen",
+    "newTrip": "Neue Fahrt starten",
+    "errDenied": "Standortberechtigung verweigert. Präzisen Standort in Browser-Einstellungen aktivieren oder Demo-Fahrt probieren.",
+    "errUnavailable": "GPS-Signal drinnen nicht verfügbar. Nahe Fenster gehen oder draußen sein, oder Demo-Fahrt probieren.",
+    "errTimeout": "GPS-Satelliten-Sperre timed out. Wird automatisch neu versucht...",
+    "errUnsupported": "Dein Browser unterstützt die Geolocation API nicht. Demo-Fahrt nutzen, um das Tool zu testen.",
+    "noTripsYet": "Keine echten GPS-Fahrten gespeichert. Live GPS starten und Stoppen & Karte tippen, um Fahrdaten lokal zu speichern."
+  },
+  "shortIntro": "Vehicle Speed Test ist ein 100% kostenloser, privatsphäre-first Online-GPS-Tacho für Fahrer, Motorradfahrer, Radfahrer und Zugpendler, die sofortige Boden-Geschwindigkeitswerte erhalten möchten, ohne schwere Apps installieren zu müssen oder ein Konto zu erstellen. Mit dem eingebauten GPS-Chip des Geräts und der HTML5 Geolocation API wird die Echtzeit-Geschwindigkeit in km/h, mph, m/s oder Knoten verfolgt, während stationäres GPS-Jitter gefiltert wird. Sofort umschalten zwischen Analog-Ziffernblatt und sauberem Digitalmodus, Windschutzscheiben-HUD für Nachtfahrten aktivieren, 0–60 oder 0–100 km/h Beschleunigungszeit messen und ein teilbares PNG-Zusammenfassungs-Karte exportieren — alles lokal im Browser verarbeitet.",
+  "guideHeading": "Komplettanleitung zu Online Vehicle Speed Testing & GPS-Genauigkeit",
+  "guideSections": [
+    {
+      "heading": "1. Wie Browser-GPS-Geschwindigkeitsmessung & Drift-Filterung funktioniert",
+      "paragraphs": [
+        "Moderne Smartphones enthalten Multi-Konstellation GNSS-Chips (GPS, GLONASS, Galileo, BeiDou). Wenn Sie Live GPS tippen, nutzt Vehicle Speed Test hochpräzise Geolokalisations-Satelliten anstelle grober Zellfunk-Schätzungen.",
+        "Um falsche 4–8 km/h Sprünge zu verhindern, während man an einer roten Ampel steht, wenden wir einen accuracy-gated Haversine-Fallback, eine stationäre Drift-Deadband unter 0,45 m/s und glatte Interpolation nur während der Bewegung an."
+      ]
+    },
+    {
+      "heading": "2. Warum GPS-Geschwindigkeit 3%–7% niedriger ist als das Auto-Dashboard",
+      "paragraphs": [
+        "Autofahrer, die einen Geschwindigkeitsmesser online prüfen, bemerken oft, dass das Armaturenbrett 105 km/h anzeigt, während GPS 100 km/h zeigt. Unter der UN ECE Vorschrift 39 sind Fabrik-Tachos absichtlich um 3% bis 7% höher kalibriert, um Abnutzung und Druckveränderungen der Reifen zu berücksichtigen.",
+        "Mit freiem Himmelview misst GPS wahre Boden-Geschwindigkeit genauer als die meisten mechanischen oder Rad-Sensor-Clustern."
+      ]
+    },
+    {
+      "heading": "3. Analog Modus, Reiner Digitalmodus & Dual-Axis Windschutzscheiben-HUD",
+      "paragraphs": [
+        "Zwischen dem klassischen Analog-Ziffernblatt und dem cleanen Digitalmodus für instant Blickbarkeit auf Highway-Fahrten umschalten. Nachts schaltet der HUD-Modus den Bildschirm in reines OLED-Schwarz mit vertikalen (flachen Armaturenbrett) und horizontalen Spiegel-Umkehrungen, damit Windschutzscheiben-Reflexionen richtig herum gelesen werden."
+      ]
+    },
+    {
+      "heading": "4. Zuggeschwindigkeit prüfen, Fahrradtouren & 0–100 Beschleunigung",
+      "paragraphs": [
+        "Bei Expresszügen, nahe am Fenster sitzen, gibt saubere Satelliten-Sperre über 130 km/h, und offline PWA-Caching hält das Tool am Laufen, wenn mobile Daten abfallen. Der eingebaute 0–60 und 0–100 km/h Timer rüstet automatisch unter 2 km/h für geschlossene Strecken-Tests."
+      ]
+    }
+  ],
+  "featuresTitle": "Wichtige Funktionen für echte Straßen",
+  "features": [
+    {
+      "title": "Analog & Digital Modi",
+      "desc": "Nahtlos zwischen einem klassischen Nadel-Dial und einem auffälligen, distractionsfreien Digitalmodus speed bar umschalten."
+    },
+    {
+      "title": "Stationärer Drift-Filter",
+      "desc": "Genauigkeits-gates Haversine-Fallback und zero-clamp Logik eliminieren falsche Sprünge beim Parken."
+    },
+    {
+      "title": "Dual-Axis Windschutzscheiben-HUD",
+      "desc": "Reines OLED-Schwarz-Display mit vertikalen (flaches Armaturenbrett) und horizontalen Spiegel-Umkehrungen für Nachtfahrten."
+    },
+    {
+      "title": "0–60 & 0–100 Launch Timer + Offline PWA",
+      "desc": "Arms automatisch beim Stillstand, funktioniert offline einmal gecacht, und exportiert eine 1080×1200 PNG trip card."
+    }
+  ],
+  "howTitle": "So funktioniert der Online GPS Geschwindigkeits-Test",
+  "howSteps": [
+    "Live GPS starten, während man steht und Precise Location Zugang erlauben, wenn dazu aufgefordert.",
+    "Ihr Handy sperrt auf GPS-Satelliten und streamt timestampte Boden-Geschwindigkeit und Haversine-Distanz.",
+    "Analog oder Digital Modus wählen, Top Speed und moving average überwachen und Warnungen erhalten, wenn Sie Ihr Tempolimit überschreiten."
+  ],
+  "benefitsTitle": "Warum Fahrer & Pendler Vehicle Speed Test bevorzugen",
+  "benefits": [
+    "Keine App-Downloads, keine Konto-Wände und keine serverseitigen Standort-Tracking.",
+    "Sofortiges Umschalten zwischen km/h, mph, m/s und Knoten für Straße, Schiene, Rad und Marine-Trips.",
+    "Built-in Demo Drive Simulation lässt Desktop- und Indoor-Besucher jeden Gauge Modus sicher previewen.",
+    "High-contrast Day mode bleibt bei Sonnenlicht lesbar während Nacht und HUD Modus Glare verhindert."
+  ],
+  "whyTitle": "Warum Vehicle Speed Test wählen?",
+  "whyPoints": [
+    "Ultra-leichtes reines HTML5, CSS3 und Vanilla JavaScript — lädt unter 2 Sekunden mit null idle CPU-Verbrauch.",
+    "Ehrliche Technik, die ECE R39 Armaturenbrett Kalibrierung Toleranzen transparent erklärt.",
+    "100% on-device Privatsphäre mit lokaler Fahrtenhistorie, die man mit einem Tipp löschen kann."
+  ],
+  "faqTitle": "Häufig gestellte Fragen",
+  "faqs": [
+    {
+      "q": "Warum ist GPS-Geschwindigkeit leicht niedriger als mein Auto- oder Fahrrad-Tacho?",
+      "a": "Hersteller kalibrieren Dashboard-Gauges 3% bis 7% höher als echte Geschwindigkeit, um Vorschriften wie UN ECE R39 und Reifen-Toleranzen zu erfüllen. GPS misst tatsächliche Boden-Geschwindigkeit."
+    },
+    {
+      "q": "Kann ich live Zuggeschwindigkeit online prüfen, ohne eine App zu installieren?",
+      "a": "Ja. Vehicle Speed Test in Ihrem mobilen Browser nahe einem Zugfenster öffnen und Live GPS tippen, um live Geschwindigkeit in km/h oder mph zu überwachen."
+    },
+    {
+      "q": "Warum bleibt es bei 0 auf einem Desktop-Computer oder Laptop?",
+      "a": "Desktop-PCs und die meisten Laptops fehlen GPS-Hardware und bewegen sich nicht. Demo Drive tippen, um Analog, Digital und HUD Modus drinnen zu testen."
+    },
+    {
+      "q": "Lädt Vehicle Speed Test meinen Standort auf einen Server hoch?",
+      "a": "Nein. Jede GPS-Koordinate, Geschwindigkeitsmessung und gespeicherte Fahrt bleibt strikt im lokalen Speicher des Browsers."
+    }
+  ],
+  "safetyNotice": "Straßensicherheits-Hinweis: Nur zur Information. Obey local traffic laws, mount your phone securely before riding or driving, and never operate the screen while in motion."
+}

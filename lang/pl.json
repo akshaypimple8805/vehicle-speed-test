@@ -1,0 +1,144 @@
+{
+  "code": "pl",
+  "hreflang": "pl",
+  "name": "Polish",
+  "nativeName": "Polski",
+  "dir": "ltr",
+  "metaTitle": "Test Prędkości Pojazdu — Darmowy Cyfrowy Predkośćomierz GPS (Bez Aplikacji)",
+  "metaDescription": "Sprawdź żywą prędkość dla samochodu, roweru, pociągu i roweru – całkowicie za darmo, bez instalowania aplikacji. Analogowy i cyfrowy tryb, tryb HUD, timer 0–100, km/h, mph i GPS offline.",
+  "kicker": "100% Darmowy • Bez Aplikacji • Zero Śledzenia",
+  "h1": "Darmowy Test Prędkości Pojazdu i Cyfrowy Predkośćomierz GPS na Żywo",
+  "subtitle": "Pomiar rzeczywistej prędkości gruntu dla Twojego samochodu, motocykla, pociągu lub roweru bezpośrednio w przeglądarce z trybami Analogowym i Cyfrowym, filtracją drifts, HUD na szybkim i timerem 0–100.",
+  "ui": {
+    "navHome": "Strona Główna",
+    "navTools": "Inne Narzędzia",
+    "navBlog": "Blog",
+    "navContact": "Kontakt",
+    "analogMode": "Analogowy",
+    "digitalMode": "Cyfrowy",
+    "gpsReady": "GPS Gotowy",
+    "gpsSearching": "Szukanie GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Słabe ±{m}m",
+    "gpsStale": "Tunel / Słaby Sygnał",
+    "gpsDenied": "Zakaz GPS",
+    "gpsUnsupported": "GPS Nieobsługiwany",
+    "demoMode": "Symulacja",
+    "startGps": "Start Live GPS",
+    "runningGps": "Śledzenie Live",
+    "pause": "Pause",
+    "resume": "Wznów",
+    "stopSave": "Zatrzymaj i Karta",
+    "hudMode": "Tryb HUD",
+    "demoDrive": "Symulacja Jazdy",
+    "topSpeed": "Maksymalna Prędkość",
+    "avgSpeed": "Śr. Prędkość (Ruchoma)",
+    "distance": "Dystans",
+    "duration": "Czas",
+    "gpsAccuracy": "Dokładność GPS",
+    "speedAlert": "Alert Ograniczenia Prędkości",
+    "recentTrips": "Ostatnie Tripy (Na tym Urządzeniu)",
+    "clearAll": "Wyczyść Wszystko",
+    "hudBanner": "Tryb HUD Aktywny — Połóż telefon płasko pod szybę",
+    "flipVertical": "Obrót: Pionowy",
+    "flipHorizontal": "Obrót: Poziomy",
+    "exitHud": "Wyjdź z HUD",
+    "tripCardTitle": "Podsumowanie Tripu",
+    "shareImg": "Udostępnij Obraz",
+    "downloadPng": "Pobierz PNG",
+    "newTrip": "Nowy Trip",
+    "errDenied": "Dostęp do lokalizacji został odrzucony. Włącz Precise Location w ustawieniach przeglądarki lub spróbuj Symulacji Jazdy.",
+    "errUnavailable": "Sygnał GPS niedostępny wewnątrz budynku. Porusz się przy oknie lub na zewnątrz, lub spróbuj Symulacji Jazdy.",
+    "errTimeout": "Czas oczekiwania na blok satelitów GPS minął. Automatycznie ponawiam próbę...",
+    "errUnsupported": "Twoja przeglądarka nie obsługuje API Geolocation. Użyj Symulacji Jazdy, aby podglądnąć narzędzie.",
+    "noTripsYet": "Nie zapisano jeszcze żadnych tripów na żywo GPS. Rozpocznij Live GPS i naciśnij Zatrzymaj i Karta, aby zapisać statystyki jazdy lokalnie."
+  },
+  "shortIntro": "Vehicle Speed Test to 100% darmowy, prywatnościowy online GPS predkośćomierz przeznaczony dla kierowców, motorowerzystów, cyklistów i pendlerów kolejowych, którzy chcą natychmiastowych odczytów prędkości gruntu bez instalowania ciężkich aplikacji lub zakładania konta. Korzystając z wbudowanego chipa GPS w urządzeniu i HTML5 Geolocation API, śledzi on rzeczywistą prędkość na żywo w km/h, mph, m/s lub knots podczas jazdy, jednocześnie filtrowanie stacjonarnego jittera GPS. Natychmiast przełącz między Analogowym Pokrętłem a czystym Cyfrowym Mode, aktywuj Windshield HUD do jazdy nocnej, czasuj przyspieszenie 0–60 lub 0–100 km/h i wyeksportuj podsumowujący obraz PNG — wszystko to przetwarzane lokalnie w Twojej przeglądarce.",
+  "guideHeading": "Kompletny Przewodnik do Online Testowania Prędkości Pojazdu i Dokładności GPS",
+  "guideSections": [
+    {
+      "heading": "1. Jak Działanie Pomiaru Prędkości GPS w Przeglądarce i Filtracja Driftu",
+      "paragraphs": [
+        "Nowoczesne smartfony zawierają wielokonstelacyjne moduły GNSS (GPS, GLONASS, Galileo, BeiDou). Kiedy naciśniesz Start Live GPS, Vehicle Speed Test wykorzystuje wysokiej jakości satelity geolokalizacyjne zamiast przybliżonych szacunków na podstawie przyczepiania do stacji komórkowych.",
+        "Aby zapobiec fałszywym skokom o 4–8 km/h podczas stania na czerwonym świetle, stosujemy fallback accuracy-gated Haversine, martwy zakres driftu poniżej 0,45 m/s oraz płynną interpolację tylko podczas ruchu."
+      ]
+    },
+    {
+      "heading": "2. Dlaczego GPS Pokazuje Prędkość o 3%–7% Niższa niż Dashboard Samochodu",
+      "paragraphs": [
+        "Kierowcy sprawdzający prędkość online często zauważają, że dashboard wskazuje 105 km/h, a GPS pokazuje 100 km/h. Wg UN ECE Regulation 39, fabryczne speedometry są celowo skalibrowane o 3% do 7% wyżej, by uwzględnić zużycie opon i zmiany ciśnienia.",
+        "Przy czystym niebie GPS mierzy prawdziwą prędkość ziemską dokładniej niż większość mechanicznych czujników kół."
+      ]
+    },
+    {
+      "heading": "3. Tryb Analogowy, Czysty Cyfrowy i Podwójny Oś Windshield HUD",
+      "paragraphs": [
+        "Przełącz między klasycznym pokręteł a cyfrowym paskiem prędkości dla natychmiastowej czytelności na autostradzie. Wieczorem tryb HUD zamienia ekran w czyste OLED czarne z pionowym (płaska deska rozdzielcza) i poziomym odwrócenie lustra, dzięki czemu odbicia na szybce są czytelne i na prawo."
+      ]
+    },
+    {
+      "heading": "4. Sprawdzanie Prędkości Pociągu, Rowerowe Wycieczki i Timer 0–100",
+      "paragraphs": [
+        "Na szybkich pociągach, siedząc przy oknie, czysty blok satelitarny powyżej 130 km/h, a offline PWA caching utrzymuje działanie narzędzia, gdy mobilny zasięg sieci spada. Wbudowany timer 0–60 i 0–100 km/h automatycznie zaczyna odliczać poniżej 2 km/h do testów na zamkniętym torze."
+      ]
+    }
+  ],
+  "featuresTitle": "Kluczowe Funkcje Przygotowane do Rzeczywistych Dróg",
+  "features": [
+    {
+      "title": "Analogowy i Cyfrowy Tryb",
+      "desc": "Bezproblemowa przełączanie między klasycznym pokręteł a wyrazistym, pozbawionym rozpraszania cyfrowym paskiem prędkości."
+    },
+    {
+      "title": "Filtracja Stacjonarnego Driftu",
+      "desc": "Fallback accuracy-gated Haversine i logika zero-clamp eliminują fałszywe skoki podczas stania."
+    },
+    {
+      "title": "Podwójny Oś Windshield HUD",
+      "desc": "Czysty ekran OLED czarny z pionowym (płaska deska rozdzielcza) i poziomym odwrócenie lustra na jazdę nocną."
+    },
+    {
+      "title": "Timer Startu 0–60 i 0–100 + Offline PWA",
+      "desc": "Automatycznie aktywuje się przy stanie, działa offline po cached i eksportuje kartę podsumowującego obrazu PNG 1080×1200."
+    }
+  ],
+  "howTitle": "Jak Działa Online Test GPS Prędkości",
+  "howSteps": [
+    "Naciskaj Start Live GPS, gdy jesteś zaparkowany i zezwól na dostęp Precise Location, gdy zostaniesz o to poproszony.",
+    "Twój telefon blokuje na satelity GPS i strumieniuje czasową prędkość gruntu i odległość Haversine.",
+    "Wybierz Analogowy lub Cyfrowy Mode, monitoruj maksymalną prędkość i średnią ruchomą, i otrzymuj alerty, jeśli przekroczysz swoje ograniczenie prędkości."
+  ],
+  "benefitsTitle": "Dlaczego Kierowcy i Pendlerzy Preferują Vehicle Speed Test",
+  "benefits": [
+    "Zero pobierania aplikacji, zero barier konta i zero śledzenia lokalizacji po stronie serwera.",
+    "Natychmiastowa przełączanie między km/h, mph, m/s i knots dla tras drogowych, kolejowych, rowerowych i morskich.",
+    "Symulacja Demo Drive pozwala użytkownikom z komputerów stacjonarnych i wewnątrz budynków podglądać każdy tryb miernika bezpiecznie.",
+    "Tryb o wysokim kontrastzie w dzień pozostaje czytelny w pełnym słońcu, a tryby Night i HUD zapobiegają poświastieniu."
+  ],
+  "whyTitle": "Dlaczego Wybrać Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lekkie czyste HTML5, CSS3 i Vanilla JavaScript — ładuje się w mniej niż 2 sekundy z zerowym poborem CPU w stanie bezczynności.",
+    "Honest inżynieria wyjaśniające tolerancje kalibracji dashboardów ECE R39 w sposób przejrzysty.",
+    "100% prywatność na urządzeniu z lokalną historią tripu, którą możesz wywrzeć jednym kliknięciem."
+  ],
+  "faqTitle": "Często Zadawane Pytania",
+  "faqs": [
+    {
+      "q": "Dlaczego GPS pokazuje nieco niższą prędkość niż speedometr w aucie lub na rowerze?",
+      "a": "Producentzy kalibrują wskaźniki dashboardu o 3% do 7% wyżej niż prawdziwa prędkość, aby spełnić regulacje jak UN ECE R39 i tolerancje opon. GPS mierzy rzeczywistą prędkość ziemską."
+    },
+    {
+      "q": "Czy mogę sprawdzić żywą prędkość pociągu online bez instalowania aplikacji?",
+      "a": "Tak. Otwórz Vehicle Speed Test w mobilnej przeglądarce przy oknie pociągu i naciśnij Start Live GPS, aby monitorować żywą prędkość w km/h lub mph."
+    },
+    {
+      "q": "Dlaczego pozostaje na 0 na desktopie lub laptopie?",
+      "a": "Komputery stacjonarne i większość laptopów nie posiada sprzętu GPS i się nie poruszają. Kliknij Symulację Jazdy, aby przetestować Analogowy, Cyfrowy i HUD tryby wewnątrz budynku."
+    },
+    {
+      "q": "Czy Vehicle Speed Test wysyła moją lokalizację na żaden serwer?",
+      "a": "Nie. Każda współrzędna GPS, odczyt prędkości i zapisany trip pozostają ścisle wewnątrz lokalnej pamięci Twojej przeglądarki."
+    }
+  ],
+  "safetyNotice": "Uwaga Bezpieczeństwa na Drożę: Tylko do celów informacyjnych. Przestrzegaj lokalnych przepisów ruchu drogowego, bezpiecznie zamontuj telefon przed jeżdżeniem lub prowadzeniem pojazdu i nigdy nie operuj ekranem podczas ruchu."
+}

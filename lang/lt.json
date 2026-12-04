@@ -1,0 +1,144 @@
+{
+  "code": "lt",
+  "hreflang": "lt",
+  "name": "Lithuanian",
+  "nativeName": "Lietuvių",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test - Nemokama Gyveno GPS Greičiukai (Be Programos)",
+  "metaDescription": "Išsiaiškinkite automobilių, motociklų, trenų ir pyklių greičiukus tiesiogiai peržvalgoje. 100% nemokama, be programos. Analoges ir skaitmeninis režimai, HUD režimas, 0–100 km/h metrumas, km/h, mph ir atsinaujinančioje GPS.",
+  "kicker": "100% Nemokama • Be Programos • Nėra Sekmėjimo",
+  "h1": "Nemokama Vehiclio Greičio Testavimo ir Gyveno GPS Greičiukai",
+  "subtitle": "Išsiaiškinkite realų žemės greičius savo automobiliui, motociklei, trenui arba pykliui tiesiogiai peržvalgoje su Analog ir Digital režimais, drift filtravimu, aminamo jėgainės HUD ir 0–100 km/h metrumu.",
+  "ui": {
+    "navHome": "Pradinis",
+    "navTools": "Kitos įrangos",
+    "navBlog": "Blogas",
+    "navContact": "Susisiekite",
+    "analogMode": "Analoges",
+    "digitalMode": "Skaitmeninis",
+    "gpsReady": "GPS Įgali",
+    "gpsSearching": "Ieškoma GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Išsiaiškinta ±{m}m",
+    "gpsStale": "Tunelis / Išsiaiškinta signalas",
+    "gpsDenied": "GPS Teisės Nusivylė",
+    "gpsUnsupported": "GPS Neįmanoma",
+    "demoMode": "Demo Simulacija",
+    "startGps": "Pradėkite Gyvą GPS",
+    "runningGps": "Ežiamas GPS",
+    "pause": "Paustyti",
+    "resume": "Pjauti",
+    "stopSave": "Sustabdo ir Cardas",
+    "hudMode": "HUD Režimas",
+    "demoDrive": "Demo Drimas",
+    "topSpeed": "Pagrindinė Greičis",
+    "avgSpeed": "Vidutinis Greičis (Eil.)",
+    "distance": "Atstumas",
+    "duration": "Traukimo Laikas",
+    "gpsAccuracy": "GPS Taškinumas",
+    "speedAlert": "Greičio Sėkmė",
+    "recentTrips": "Paskutinė Trips (Šioje įrenginyje)",
+    "clearAll": "Išvalyti Viską",
+    "hudBanner": "HUD Režimas Įgalintas — Padėkite telefoną paplankiavimo šliaustelį",
+    "flipVertical": "Paversti: Vertikaliai",
+    "flipHorizontal": "Paversti: Horizontališkai",
+    "exitHud": "Išeiti iš HUD",
+    "tripCardTitle": "Ride Summary Card",
+    "shareImg": "Plačiuoti Nuotrauka",
+    "downloadPng": "Atsisiųsti PNG",
+    "newTrip": "Pradėkite Naują Trip",
+    "errDenied": "Lokacijos teisės buvo nusivylė. Įjunkite Tikslią lokaciją per naršyklės nustatymus arba bandykite Demo Drimą.",
+    "errUnavailable": "GPS signalas neįmanomas įvejose. Eikite artimiausiai prie lango arba išorės, arba bandykite Demo Drimą.",
+    "errTimeout": "GPS sausainių užkrovimo laikas prasidėjo. Bandome automatiškai atnaujinti...",
+    "errUnsupported": "Jūsų naršyklė ne palaiko Geolocation API. Naudykite Demo Drimą, kad pamatytumėte įrankį.",
+    "noTripsYet": "Dar nėra išsaugotų realių GPS trių. Pradėkite Gyvą GPS ir paspauskite Sustabdo ir Cardas, kad išsaugotumėte eilutės duomenis lokaliai."
+  },
+  "shortIntro": "Vehicle Speed Test yra 100% nemokama, privatumo-priklausoma internetinė GPS greičiukai, sukurtos automobilių, motociklistų, pyklių ir trenų kelionėms, kurie nori greičio perskaitymo be įrenginių įkrovos ir sąskaitos. Naudojant jūsų įrenginio įterptą GPS chipą ir HTML5 Geolocation API, jis perskaityma realų greičio greičius km/h, mph, m/s ar knots, išsisiaiškinant statybinę GPS jitter. Galite greitai pakeisti tarp Analog Dial ir tinklą Digital Mode, aktyvuoti Vėjo jėgainės HUD režimą laukinėjimui, matuoti 0–60 arba 0–100 km/h įtampą, ir eksportuoti shareable PNG summary card—visas tobuliai vyksta jūsų naršyklėje.",
+  "guideHeading": "Viso Apibendrinimo Žingsnis į Internetinį GPS Greičio Testavimą ir GPS Taškinumą",
+  "guideSections": [
+    {
+      "heading": "1. Kaip Daroja Browserio GPS Greičio Matavimas ir Drift Filtravimas",
+      "paragraphs": [
+        "Modernios telefonos turi daugiakonstelacijų GNSS chipus (GPS, GLONASS, Galileo, BeiDou). Kai paspaudžiate Start Live GPS, Vehicle Speed Test naudoja tikslaus aktyvumo Geolocation satelitus, o ne paprastos kelių stoties prognozes. ",
+        "Norėdami išvengti nepakankamai 4–8 km/h žingsnių, prastovus traukimo metu, naudojame tikslumo-gatavo Haversine atsakymą, statybinį drift deadband'ą žemiau 0,45 m/s ir lengvų interpolaciją tik eilės metu."
+      ]
+    },
+    {
+      "heading": "2. Kodėl GPS Rodo 3%–7% Mažiau Nei Jautos Prekybos Skaičiuoklė",
+      "paragraphs": [
+        "Vaičiai patikrinti automobilių skaičiuokles dažnai matoma, kad skaičiuoklė rodo 105 km/h, o GPS rodo 100 km/h. UN ECE R39 reglamento pagalba, gamintojai nustato skaičiuokles 3%–7% aukščiau, kad tiktų užtikrinti keitimus su gumu ir spaudos pressure. ",
+        "Su tiseliu dangaus žymekliu GPS tiesiogiai matoma žemės greitis, o dauguma mechaninių arba ratų sensorių klasterių."
+      ]
+    },
+    {
+      "heading": "3. Analog Režimas, Pure Digital Režimas ir Dviejų Ašis Windshield HUD",
+      "paragraphs": [
+        "Keiskite tarp klasinio įspalvinius ir audingosios skaitmeninės modos greičio juostoje. Ratą, HUD režimas leidžia ekrano pure OLED juodą su Vertikaliais (plokštus dashboard) ir Horizontališkais atspalviniu flip'ais, kad aminės jėgainės skaitmenyse skaitytų teisingai."
+      ]
+    },
+    {
+      "heading": "4. Trenų Greičio Peržiūra, Mokyklos Keliai ir 0–100 įtampa",
+      "paragraphs": [
+        "Ekspreso trenais, pasikartojant lango dešinėje, gaunami tiseliai GNSS signalai virš 130 km/h, o offline PWA keitimas lemi įrankį veikti, kai mobilios duomenų tinklas nestabilus. Įtrauktas 0–60 ir 0–100 km/h metrumas automatiškai įrankia žemiau 2 km/h uždavinio uždaviniui kapiniui testu."
+      ]
+    }
+  ],
+  "featuresTitle": "Pagrindinės Funkcijos, Sukurtos Realios Kelios",
+  "features": [
+    {
+      "title": "Analog & Digital Režimai",
+      "desc": "Keiskite tarp klasinio šviesos šaknis ir drąsų, distraktorių laisvų skaitmeninio greičio juostoje."
+    },
+    {
+      "title": "Statybinis Drift Filtravimas",
+      "desc": "Tikslumo-gatavo Haversine atsakymas ir nuližinimo logika išsiaiškina nepakankamai žingsnius, prastovus traukimo metu."
+    },
+    {
+      "title": "Dviejų Ašio Windshield HUD",
+      "desc": "Pure OLED juodas ekranas su Vertikaliomis (plokštus dashboard) ir Horizontališkais atspalviniu flip'ais laukinėjimui ratą."
+    },
+    {
+      "title": "0–60 & 0–100 Launch Timer + Offline PWA",
+      "desc": "Automatiškai įrankia žemiau 2 km/h uždavinio uždaviniui, veikia neįmanomai neįrenginiuose ir eksportuojama 1080×1200 PNG ride summary card."
+    }
+  ],
+  "howTitle": "Kaip Daroja Internetinis GPS Greičio Testavimas",
+  "howSteps": [
+    "Paspaudžiate Start Live GPS prastovėje ir leidžiate Tikslią Location pasiūlymą, kai jums tai prasideda.",
+    "Jūsų telefono GPS satelitai užkraunja ir siunčia timestamp ground speed ir Haversine atstumą.",
+    "Pasirinkite Analog ar Digital Mode, matote top speed ir moving average, ir gaunate sėkmės pranešimus, jei perkilote savo greičio limitą."
+  ],
+  "benefitsTitle": "Kodėl Automobiliai ir Kelionės Pasirenkate Vehicle Speed Test",
+  "benefits": [
+    "Zero programos įkrovos, zero sąskaitos sienos ir zero serverio sekmėjimas. ",
+    "Instantiškai keičiate tarp km/h, mph, m/s ir knots keliu, pykliui, geležinkelio ir jūrmenei.",
+    "Buitinė Demo Drive simulacija leidžia desktop ir vidaus vizitatoriams previews kiekvieną gauge modą saugiai.",
+    "Diena ir Nuit/HUD režimai užtikrina geriaą skaitmenų skaičiavimą saulės ivalgoje ir nustatome glare'ą."
+  ],
+  "whyTitle": "Kodėl Pasirinkite Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lightweight pure HTML5, CSS3 ir Vanilla JavaScript—įkelia iki 2 sekundžių su zero idle CPU drenimu.",
+    "Honest engineering, kuris poilsiai paaiškins ECE R39 skaičiuoklės kalibracijos tolerancijas.",
+    "100% įrenginio privatumas su lokalia trių istorija, kurią galite ištrinti vienu mygtuko paspaudimu."
+  ],
+  "faqTitle": "Paprastos Klausimai",
+  "faqs": [
+    {
+      "q": "Kodėl GPS greitis žingsnišiau nei mano automobilių arba pyklių skaičiuoklė?",
+      "a": "Gamintojai nustato skaičiuokles 3%–7% aukščiau, kad tiktų užtikrinti keitimus su gumu ir spaudos pressure pagal reglamentus kaip UN ECE R39. GPS matoma tikslus žemės greitį."
+    },
+    {
+      "q": "Ar galiu peržiūrėti trenų greičiuką internete be programos įkrovos?",
+      "a": "Taip. Atidarykite Vehicle Speed Test savo mobilioje naršyklėje trenų lango artimiausiai ir paspauskite Start Live GPS, kad pamatytumėte live greičius km/h ar mph."
+    },
+    {
+      "q": "Kodėl jis lieka 0 kompiuteryje ar kompiuteriu?",
+      "a": "Desktop kompiuteriai ir dauguma laptopų ne turi GPS įrangos ir neeili. Spustelėkite Demo Drive, kad pamatytumėte Analog, Digital ir HUD režimus vidaus sąlygose."
+    },
+    {
+      "q": "Ar Vehicle Speed Test siunčia mano lokaciją į serverį?",
+      "a": "Ne. Kiekvienas GPS koordinatės, greičio skaitymai ir išsaugoti trip lieka tiesiog jūsų naršyklės lokalioje atmintyje."
+    }
+  ],
+  "safetyNotice": "Kelionės Sauga Atstovaujant: Tiesiog informacinė naudojimas. Užtikrinkite, kad laikoteis įliudijate trafikos įstatymus, saugiai įdėkite telefoną prieš eisę arba vairuojant, ir niekada neoperuokite ekrano, kai jate."
+}

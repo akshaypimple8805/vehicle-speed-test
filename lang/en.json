@@ -1,0 +1,164 @@
+{
+  "code": "en",
+  "hreflang": "en",
+  "name": "English",
+  "nativeName": "English",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Free Live GPS Speedometer (No App)",
+  "metaDescription": "Check live speed for car, bike, train & cycle—100% free, no app. Includes Analog & Digital modes, HUD mode, 0–100 timer, km/h & mph & offline GPS.",
+  "kicker": "100% Free • No App • Zero Tracking",
+  "h1": "Free Online Vehicle Speed Test & Live GPS Speedometer",
+  "subtitle": "Measure real-time ground speed for your car, motorcycle, train, or bicycle directly in your browser with Analog & Digital modes, drift filtering, windshield HUD, and 0–100 timing.",
+  "ui": {
+    "navHome": "Home",
+    "navTools": "Other Tools",
+    "navBlog": "Blog",
+    "navContact": "Contact",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "GPS Ready",
+    "gpsSearching": "Searching GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Weak ±{m}m",
+    "gpsStale": "Tunnel / Weak Signal",
+    "gpsDenied": "GPS Permission Denied",
+    "gpsUnsupported": "GPS Not Supported",
+    "demoMode": "Demo Simulation",
+    "startGps": "Start Live GPS",
+    "runningGps": "Tracking Live",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stopSave": "Stop & Card",
+    "hudMode": "HUD Mode",
+    "demoDrive": "Demo Drive",
+    "topSpeed": "Top Speed",
+    "avgSpeed": "Avg Speed (Moving)",
+    "distance": "Distance",
+    "duration": "Duration",
+    "gpsAccuracy": "GPS Accuracy",
+    "speedAlert": "Speed Limit Alert",
+    "recentTrips": "Recent Trips (On This Device)",
+    "clearAll": "Clear All",
+    "hudBanner": "HUD Mode Active — Place phone flat under windshield",
+    "flipVertical": "Flip: Vertical",
+    "flipHorizontal": "Flip: Horizontal",
+    "exitHud": "Exit HUD",
+    "tripCardTitle": "Trip Summary Card",
+    "shareImg": "Share Image",
+    "downloadPng": "Download PNG",
+    "newTrip": "Start Fresh Trip",
+    "errDenied": "Location permission was denied. Enable Precise Location in browser settings or try Demo Drive.",
+    "errUnavailable": "GPS signal unavailable indoors. Move near a window or outdoors, or try Demo Drive.",
+    "errTimeout": "GPS satellite lock timed out. Retrying automatically...",
+    "errUnsupported": "Your browser does not support Geolocation API. Use Demo Drive to preview the tool.",
+    "noTripsYet": "No real GPS trips saved yet. Start Live GPS and tap Stop & Card to save ride stats locally."
+  },
+  "shortIntro": "Vehicle Speed Test is a 100% free, privacy-first online GPS speedometer built for drivers, motorcyclists, cyclists, and train commuters who want instant ground-speed readings without installing heavy apps or creating an account. Using your device's built-in GPS chip and the HTML5 Geolocation API, it tracks real-time velocity in km/h, mph, m/s, or knots while filtering out stationary GPS jitter. Switch instantly between Analog Dial and clean Digital Mode, activate Windshield HUD for night driving, time your 0–60 or 0–100 km/h acceleration, and export a shareable PNG summary card—all processed locally inside your browser.",
+  "guideHeading": "Complete Guide to Online Vehicle Speed Testing & GPS Accuracy",
+  "guideSections": [
+    {
+      "heading": "1. How Browser GPS Speed Measurement & Drift Filtering Work",
+      "paragraphs": [
+        "Modern smartphones contain multi-constellation GNSS chips (GPS, GLONASS, Galileo, BeiDou). When you tap Start Live GPS, Vehicle Speed Test uses high-accuracy Geolocation satellites rather than rough cell-tower estimates.",
+        "To prevent fake 4–8 km/h jumps while parked at a red light, we apply an accuracy-gated Haversine fallback, a stationary drift deadband below 0.45 m/s, and smooth interpolation only while moving."
+      ]
+    },
+    {
+      "heading": "2. Why GPS Speed Reads 3%–7% Lower Than Your Car Dashboard",
+      "paragraphs": [
+        "Drivers checking a car speedometer online often notice the dashboard reads 105 km/h while GPS shows 100 km/h. Under UN ECE Regulation 39, factory speedometers are intentionally calibrated 3% to 7% higher to account for tire wear and pressure changes.",
+        "With a clear sky view, GPS measures true ground velocity more accurately than most mechanical or wheel-sensor clusters."
+      ]
+    },
+    {
+      "heading": "3. Analog Mode, Pure Digital Mode & Dual-Axis Windshield HUD",
+      "paragraphs": [
+        "Switch between the classic Analog + Digital dial and high-visibility Pure Digital Mode for instant glanceability on highway rides. At night, HUD Mode turns the screen pure OLED black with both Vertical (dashboard flat) and Horizontal mirror flips so windshield reflections read right-side up."
+      ]
+    },
+    {
+      "heading": "4. Checking Train Speed, Bike Rides & 0–100 Acceleration",
+      "paragraphs": [
+        "On express trains, sitting near a window gives clean satellite lock above 130 km/h, and offline PWA caching keeps the tool running when mobile data drops. The built-in 0–60 and 0–100 km/h timer arms automatically below 2 km/h for closed-track testing."
+      ]
+    }
+  ],
+  "featuresTitle": "Key Features Built for Real Roads",
+  "features": [
+    {
+      "title": "Analog & Digital Modes",
+      "desc": "Switch seamlessly between a classic needle dial and a bold, distraction-free Digital Mode speed bar."
+    },
+    {
+      "title": "Stationary Drift Filter",
+      "desc": "Accuracy-gated Haversine fallback and zero-clamp logic eliminate fake jumps when parked."
+    },
+    {
+      "title": "Dual-Axis Windshield HUD",
+      "desc": "Pure OLED black display with Vertical (flat dashboard) and Horizontal mirror flips for night driving."
+    },
+    {
+      "title": "0–60 & 0–100 Launch Timer + Offline PWA",
+      "desc": "Arms automatically at standstill, works offline once cached, and exports a 1080×1200 PNG trip card."
+    }
+  ],
+  "howTitle": "How the Online GPS Speed Test Works",
+  "howSteps": [
+    "Tap Start Live GPS while parked and allow Precise Location access when prompted.",
+    "Your phone locks onto GPS satellites and streams timestamped ground speed and Haversine distance.",
+    "Pick Analog or Digital Mode, monitor top speed and moving average, and get alerts if you exceed your speed limit."
+  ],
+  "benefitsTitle": "Why Drivers & Commuters Prefer Vehicle Speed Test",
+  "benefits": [
+    "Zero app downloads, zero account walls, and zero server-side location tracking.",
+    "Instant switching between km/h, mph, m/s, and knots for road, rail, cycling, and marine trips.",
+    "Built-in Demo Drive simulation lets desktop and indoor visitors preview every gauge mode safely.",
+    "High-contrast Day mode stays legible in bright sunlight while Night and HUD modes prevent glare."
+  ],
+  "whyTitle": "Why Choose Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lightweight pure HTML5, CSS3, and Vanilla JavaScript—loads under 2 seconds with zero idle CPU drain.",
+    "Honest engineering that explains ECE R39 dashboard calibration tolerances transparently.",
+    "100% on-device privacy with local trip history you can wipe in a single tap."
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "q": "Why is GPS speed slightly lower than my car or bike speedometer?",
+      "a": "Car and bike makers set dashboard speedometers 3% to 7% higher than true speed to follow safety rules like UN ECE R39 and allow for tire wear. Outdoors with clear sky view, GPS measures your true ground speed."
+    },
+    {
+      "q": "Can I check live train speed online without installing an app?",
+      "a": "Yes. Open Vehicle Speed Test in your mobile browser, sit near a train window for clean satellite reception, and tap Start Live GPS to watch real-time speed in km/h or mph."
+    },
+    {
+      "q": "Can I use this if my car speedometer stopped working?",
+      "a": "Yes, as a temporary backup on a dashboard phone mount. Always mount the phone securely while parked and obey posted speed limits."
+    },
+    {
+      "q": "What is the difference between Analog Mode and Digital Mode?",
+      "a": "Analog Mode shows a classic sweeping needle gauge with a digital center readout, while Digital Mode switches to extra-large numbers and a clean horizontal speed bar that is easy to read in bright sunlight."
+    },
+    {
+      "q": "Why does it stay at 0 on a desktop computer or laptop?",
+      "a": "Desktop PCs and most laptops do not have GPS chips and are not moving. Click Demo Drive to test Analog, Digital, HUD, and PNG Trip Card features indoors."
+    },
+    {
+      "q": "Does Vehicle Speed Test work offline without mobile data?",
+      "a": "Yes. Once you open the page, our offline PWA Service Worker saves the interface so you can keep tracking satellite speed even when mobile data drops on highways or trains."
+    },
+    {
+      "q": "How does Windshield HUD Mode work without looking upside down?",
+      "a": "HUD Mode turns the screen pure black for night driving and gives you both Vertical and Horizontal flip buttons. Use Flip: Vertical when laying the phone flat on the dashboard under your windshield."
+    },
+    {
+      "q": "Does GPS speed tracking drain a lot of phone battery?",
+      "a": "Keeping the screen bright and GPS active uses moderate power—similar to navigation maps. Keeping your phone plugged into a car USB charger is best for long trips."
+    },
+    {
+      "q": "Does Vehicle Speed Test upload my location to any server?",
+      "a": "No. Every GPS coordinate, speed calculation, and saved trip stays strictly inside your browser's local memory."
+    }
+  ],
+  "safetyNotice": "Road Safety Notice: For informational use only. Obey local traffic laws, mount your phone securely before riding or driving, and never operate the screen while in motion."
+}

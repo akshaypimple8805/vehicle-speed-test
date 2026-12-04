@@ -1,0 +1,144 @@
+{
+  "code": "vi",
+  "hreflang": "vi",
+  "name": "Vietnamese",
+  "nativeName": "Tiếng Việt",
+  "dir": "ltr",
+  "metaTitle": "Kiểm tra tốc độ xe - GPS tốc độometer trực tiếp miễn phí (Không cần ứng dụng)",
+  "metaDescription": "Kiểm tra tốc độ trực tiếp cho xe hơi, xe máy, tàu và đạp xe - 100% miễn phí, không cần ứng dụng. Có chế độ Analog & Digital, chế độ HUD, đồng hồ 0-100, km/h & mph & GPS ngoại tuyến.",
+  "kicker": "100% Miễn phí • Không ứng dụng • Không theo dõi",
+  "h1": "Kiểm tra tốc độ xe trực tuyến miễn phí & GPS tốc độometer trực tiếp",
+  "subtitle": "Đo tốc độ mặt bằng thời thực cho xe hơi, xe máy, tàu hoặc đạp xe trực tiếp trong trình duyệt với chế độ Analog & Digital, bộ lọc trượt, HUD gió cản và định thời 0-100.",
+  "ui": {
+    "navHome": "Trang chủ",
+    "navTools": "Các công cụ khác",
+    "navBlog": "Blog",
+    "navContact": "Liên hệ",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "GPS Sẵn sàng",
+    "gpsSearching": "Đang tìm GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "GPS yếu ±{m}m",
+    "gpsStale": "Tunnel / Tín hiệu yếu",
+    "gpsDenied": "Phân quyền GPS bị từ chối",
+    "gpsUnsupported": "GPS không được hỗ trợ",
+    "demoMode": "Mô phỏng",
+    "startGps": "Bắt đầu GPS trực tiếp",
+    "runningGps": "Đang theo dõi GPS",
+    "pause": "Tạm dừng",
+    "resume": "Tiếp tục",
+    "stopSave": "Dừng & Thẻ",
+    "hudMode": "Chế độ HUD",
+    "demoDrive": "Test Demo",
+    "topSpeed": "Tốc độ cao nhất",
+    "avgSpeed": "Tốc độ TB (Đang di chuyển)",
+    "distance": "Khoảng cách",
+    "duration": "Thời lượng",
+    "gpsAccuracy": "Độ chính xác GPS",
+    "speedAlert": "Cảnh báo giới hạn tốc độ",
+    "recentTrips": "Các chuyến gần đây (Trên thiết bị này)",
+    "clearAll": "Xóa tất cả",
+    "hudBanner": "Chế độ HUD đang hoạt động - Đặt điện thoại phẳng dưới gió cản",
+    "flipVertical": "Xoay: Dọc",
+    "flipHorizontal": "Xoay: Ngang",
+    "exitHud": "Thoát HUD",
+    "tripCardTitle": "Bảng tóm tắt chuyến đi",
+    "shareImg": "Hình ảnh chia sẻ",
+    "downloadPng": "Tải xuống PNG",
+    "newTrip": "Chuyến đi mới",
+    "errDenied": "Phân quyền vị trí bị từ chối. Kích hoạt Vị trí chính xác trong cài đặt trình duyệt hoặc thử Demo Drive.",
+    "errUnavailable": "Tín hiệu GPS không khả dụng trong nhà. Di chuyển gần cửa sổ hoặc ngoài trời, hoặc thử Demo Drive.",
+    "errTimeout": "Khóa vệ tinh GPS hết thời gian. Đang thử lại tự động...",
+    "errUnsupported": "Trình duyệt của bạn không hỗ trợ API Geolocation. Sử dụng Demo Drive để xem trước công cụ.",
+    "noTripsYet": "Chưa có chuyến GPS thực tế được lưu. Bắt đầu GPS trực tiếp và chạm Stop & Card để lưu dữ liệu xe cộ địa phương."
+  },
+  "shortIntro": "Vehicle Speed Test là GPS tốc độometer trực tuyến 100% miễn phí, ưu tiên quyền riêng tư, được xây dựng cho tài xế, người lái xe máy, người đạp xe và người đi tàu cần tốc độ mặt bằng tức thì mà không cần tải các ứng dụng nặng hoặc tạo tài khoản. Sử dụng chip GPS tích hợp của thiết bị và API Geolocation HTML5, nó theo dõi tốc độ thực tế trong km/h, mph, m/s hoặc knots trong khi lọc bỏ tiếng ồn GPS khi đứng yên. Chuyển đổi ngay giữa Analog Dial và chế độ Digital sạch sẽ, kích hoạt Windshield HUD cho lái đêm, đo thời gian tăng tốc 0-60 hoặc 0-100 km/h và xuất một thẻ PNG tóm tắt chia sẻ—tất cả được xử lý cục bộ trong trình duyệt.",
+  "guideHeading": "Hướng dẫn đầy đủ về Kiểm tra tốc độ xe trực tuyến bằng GPS và Độ chính xác",
+  "guideSections": [
+    {
+      "heading": "1. Cách GPS đo tốc độ của trình duyệt & Bộ lọc tiếng ồn hoạt động",
+      "paragraphs": [
+        "Các smartphone hiện đại chứa các chip GNSS đa hệ thống (GPS, GLONASS, Galileo, BeiDou). Khi bạn chạm Start Live GPS, Vehicle Speed Test sử dụng các vệ tinh định vị cao độ chính xác thay vì ước lượng thô từ cột điện thoại.",
+        "Để ngăn chặn các nhảy fake 4-8 km/h khi đỗ xe đỏ đèn, chúng ta áp dụng fallback Haversine gated độ chính xác, deadband trượt tĩnh dưới 0.45 m/s và nội suy mượt mà chỉ khi đang di chuyển."
+      ]
+    },
+    {
+      "heading": "2. Tại sao GPS đọc tốc độ thấp hơn 3%–7% so với đồng hồ điều khiển xe",
+      "paragraphs": [
+        "Người lái xe kiểm tra tốc độ online thường thấy đồng hồ điều khiển đọc 105 km/h trong khi GPS chỉ đọc 100 km/h. Theo quy định UN ECE R39, đồng hồ nhà sản xuất được định lượng 3% đến 7% cao hơn để bù đắp cho mòn lốp và thay đổi áp suất.",
+        "Với tầm nhìn trời trong, GPS đo tốc độ mặt bằng thực tế chính xác hơn nhiều hơn hầu hết các cụm cơ học hoặc cảm biến bánh xe."
+      ]
+    },
+    {
+      "heading": "3. Chế độ Analog, Chế độ Digital thuần túy & HUD gió cản kép đôi",
+      "paragraphs": [
+        "Chuyển đổi giữa đồng hồ Analogue + Digital và chế độ Digital sạch sẽ cao độ nhìn thấy ngay cho các chuyến đi trên cao tốc. Vào ban đêm, chế độ HUD làm màn hình thành đen OLED thuần túy với các xoay dọc (bàn phím phẳng) và ngang (phản chiếu gió cản) để đọc chữ đứng lên."
+      ]
+    },
+    {
+      "heading": "4. Kiểm tra tốc độ tàu, đạp xe & Định thời 0-100",
+      "paragraphs": [
+        "Trên các tàu cao tốc, ngồi gần cửa sổ cho chốt vệ tinh sạch sẽ trên 130 km/h, và bộ nhớ cache PWA ngoại tuyến giữ cho công cụ chạy khi dữ liệu di động giảm. Đồng hồ định thời 0-60 và 0-100 km/h tự động đáp ứng dưới 2 km/h cho kiểm tra trên đường đua đóng."
+      ]
+    }
+  ],
+  "featuresTitle": "Các tính năng chính được xây dựng cho các con đường thực",
+  "features": [
+    {
+      "title": "Chế độ Analog & Digital",
+      "desc": "Chuyển đổi liền mạch giữa đồng hồ kim cần và thanh số Digital dám dĩu."
+    },
+    {
+      "title": "Bộ lọc trượt tĩnh",
+      "desc": "Haversine gated độ chính xác và logic zero-clamp loại bỏ các nhảy fake khi đứng yên."
+    },
+    {
+      "title": "HUD gió cản kép đôi",
+      "desc": "Màn hình đen OLED thuần túy với các xoay dọc (bàn phím phẳng) và ngang (phản chiếu gió cản) cho lái đêm."
+    },
+    {
+      "title": "Đồng hồ định thời 0-60 & 0-100 + PWA ngoại tuyến",
+      "desc": "Tự động đáp ứng khi dừng yên, hoạt động ngoại tuyến sau khi cache, và xuất thẻ PNG tóm tắt chuyến đi 1080×1200."
+    }
+  ],
+  "howTitle": "Cách công cụ GPS tốc độ trực tuyến hoạt động",
+  "howSteps": [
+    "Tap Start Live GPS khi đang đứng yên và cho phép truy cập Vị trí chính xác khi được nhắc.",
+    "Điện thoại khóa vào vệ tinh GPS và lưu tốc độ mặt bằng theo thời gian và khoảng cách Haversine.",
+    "Chọn Analog hoặc Digital Mode, theo dõi tốc độ cao nhất và tốc độ TB di chuyển, và nhận cảnh báo nếu vượt quá giới hạn tốc độ của bạn."
+  ],
+  "benefitsTitle": "Tại sao tài xế & người đi lại thích Vehicle Speed Test",
+  "benefits": [
+    "Không tải ứng dụng, không thành tựu vô vàn, và không theo dõi vị trí trên máy chủ.",
+    "Chuyển đổi tức thì giữa km/h, mph, m/s và knots cho các chuyến đi đường, tàu, đạp xe và biển.",
+    "Demo Drive nội tuyến cho phép người dùng máy tính để bàn và khách tham quan trong nhà preview mọi chế độ gauge an toàn.",
+    "Chế độ Day cao tương phản vẫn rõ ràng dưới ánh nắng mặt trời trong khi chế độ Night và HUD ngăn chặn phản chiếu màn hình."
+  ],
+  "whyTitle": "Tại sao chọn Vehicle Speed Test?",
+  "whyPoints": [
+    "Pure HTML5, CSS3 và JavaScript nhẹ nhàng - Tải dưới 2 giây với tiêu thụ CPU rảnh rỗi bằng 0.",
+    "Kỹ thuật trung thực giải thích rõ ràng các dung sai đồng hồ dashboard ECE R39.",
+    "100% quyền riêng tư trên thiết bị với lịch sử chuyến đi địa phương bạn có thể xóa một chạm."
+  ],
+  "faqTitle": "Câu hỏi thường gặp",
+  "faqs": [
+    {
+      "q": "Tại sao tốc độ GPS hơi thấp hơn đồng hồ hoặc tốc độometer xe máy của tôi?",
+      "a": "Nhà sản xuất định lượng đồng hồ điều khiển 3% đến 7% cao hơn tốc độ thực tế để tuân thủ các quy định như UN ECE R39 và sự cho phép của lốp xe. GPS đo tốc độ mặt bằng thực tế."
+    },
+    {
+      "q": "Tôi có thể kiểm tra tốc độ tàu trực tuyến không cần tải ứng dụng?",
+      "a": "Có. Mở Vehicle Speed Test trong trình duyệt di động gần cửa sổ tàu và chạm Start Live GPS để theo dõi tốc độ trực tiếp trong km/h hoặc mph."
+    },
+    {
+      "q": "Tại sao nó vẫn ở 0 trên máy tính để bàn hoặc laptop?",
+      "a": "Các PC để bàn và hầu hết các laptop thiếu phần cứng GPS và không di chuyển. Nhấn Demo Drive để test Analog, Digital và HUD modes indoors."
+    },
+    {
+      "q": "Vehicle Speed Test có tải vị trí của tôi lên bất kỳ máy chủ nào không?",
+      "a": "Không. Mọi tọa độ GPS, đọc tốc độ và chuyến đi được lưu giữ đều nghiêm ngặt chỉ trong bộ nhớ cục bộ của trình duyệt."
+    }
+  ],
+  "safetyNotice": "Lưu ý an toàn trên đường: Chỉ dùng để tham khảo. Tuân thủ luật giao thông địa phương, đặt điện thoại an toàn trước khi lái xe hoặc đi xe máy, và đừng vận hành màn hình khi đang di chuyển."
+}

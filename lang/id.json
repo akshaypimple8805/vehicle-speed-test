@@ -1,0 +1,144 @@
+{
+  "code": "id",
+  "hreflang": "id",
+  "name": "Indonesian",
+  "nativeName": "Bahasa Indonesia",
+  "dir": "ltr",
+  "metaTitle": "Test Kecepatan Kendaraan — Speedometer GPS Langsung Gratis (Tanpa Aplikasi)",
+  "metaDescription": "Cek kecepatan live untuk mobil, motor, kereta & sepeda—100% gratis, tanpa aplikasi. Termahal Analogue & Digital mode, mode HUD, timer 0-100, km/h & mph & GPS offline.",
+  "kicker": "100% Gratis • Tanpa Aplikasi • Tracking Nol",
+  "h1": "Test Kecepatan Kendaraan Online Gratis & Speedometer GPS Langsung",
+  "subtitle": "UKUR kecepatan tanah real-time untuk mobil, motor, kereta, atau sepeda langsung di browser dengan mode Analog & Digital, filter drift, HUD jendela kaca, dan timer percepatan 0-100.",
+  "ui": {
+    "navHome": "Beranda",
+    "navTools": "Alat Lainnya",
+    "navBlog": "Blog",
+    "navContact": "Kontak",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "GPS Siap",
+    "gpsSearching": "Mencari GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Lemah ±{m}m",
+    "gpsStale": "Tunnel / Sinyal Lemah",
+    "gpsDenied": "Izin GPS Ditolak",
+    "gpsUnsupported": "GPS Tidak Didukung",
+    "demoMode": "Simulasi Demo",
+    "startGps": "Mulai GPS Langsung",
+    "runningGps": "Melacak GPS",
+    "pause": "Jeda",
+    "resume": "Lanjut",
+    "stopSave": "Hentikan & Kartu",
+    "hudMode": "Mode HUD",
+    "demoDrive": "Demo Drive",
+    "topSpeed": "Kecepatan Maksimal",
+    "avgSpeed": "Rata-rata (Bergerak)",
+    "distance": "Jarak",
+    "duration": "Durasi",
+    "gpsAccuracy": "Akurasi GPS",
+    "speedAlert": "Peringatan Kecepatan",
+    "recentTrips": "Trip Terbaru (Di Perangkat Ini)",
+    "clearAll": "Hapus Semua",
+    "hudBanner": "Mode HUD Aktif — Tempatkan telepon datar di bawah kaca windshield",
+    "flipVertical": "Flip: Vertikal",
+    "flipHorizontal": "Flip: Horizontal",
+    "exitHud": "Keluar HUD",
+    "tripCardTitle": "Ringkasan Trip",
+    "shareImg": "Bagikan Gambar",
+    "downloadPng": "Unduh PNG",
+    "newTrip": "Trip Baru",
+    "errDenied": "Izin lokasi ditolak. Aktifkan Precise Location di pengaturan browser atau coba Demo Drive.",
+    "errUnavailable": "Sinyal GPS tidak tersedia di dalam. Pindah ke near window atau luar ruangan, atau coba Demo Drive.",
+    "errTimeout": "Kunci satelit GPS habis waktu. Coba lagi secara otomatis...",
+    "errUnsupported": "Browser Anda tidak mendukung API Geolocation. Gunakan Demo Drive untuk mempreview alat ini.",
+    "noTripsYet": "Belum ada trip GPS real yang tersimpan. Mulai GPS Langsung dan tap Stop & Card untuk menyimpan statistik perjalanan secara lokal."
+  },
+  "shortIntro": "Vehicle Speed Test adalah speedometer GPS online 100% gratis dan prioritas privasi yang dibangun untuk pengemudi, pengendara motor, pelari sepeda, dan penumpang kereta yang ingin membaca kecepatan tanah instan tanpa menginstal aplikasi yang berat. Menggunakan chip GPS bawaan perangkat dan API Geolocation HTML5, ia melacak kecepatan real-time dalam km/h, mph, m/s, atau knots saat menyaring GPS jitter saat diam. Pindahkan instan antara Mode Analog dan Mode Digital yang bersih, aktifkan Windshield HUD untuk mengemudi malam, waktu percepatan 0-60 atau 0-100 km/h, dan ekspor ringkasan PNG yang bisa dibagikan—semua diproses secara lokal di dalam browser Anda.",
+  "guideHeading": "Panduan Lengkap tentang Test Kecepatan GPS Online & Akurasi GPS",
+  "guideSections": [
+    {
+      "heading": "1. Cara Kerja Pengukuran Kecepatan GPS Browser & Filter Drift Modern",
+      "paragraphs": [
+        "Smartphone modern berisi chip GNSS multi-konstellasi (GPS, GLONASS, Galileo, BeiDou). Ketika Anda tap Start Live GPS, Vehicle Speed Test menggunakan satelit akurasi tinggi Geolocation daripada estimasi menara seluler yang kasar.",
+        "Untuk mencegah lonjakan 4-8 km/h palsu saat berhenti di lampu merah, kita menerapkan fallback Haversine berbasis akurasi, deadband drift stationary di bawah 0.45 m/s, dan interpolasi halus hanya saat bergerak."
+      ]
+    },
+    {
+      "heading": "2. Mengapa GPS Menunjukkan Kecepatan 3%-7% Lebih Rendah Dari Dashboard Mobil",
+      "paragraphs": [
+        "Pemandu yang memeriksa speedometer mobil online sering menemukan dashboard menunjukkan 105 km/h sedangkan GPS menunjukkan 100 km/h. Under UN ECE Regulation 39, speedometer pabrik disetel 3% hingga 7% lebih tinggi untuk mengakui perubahan pakai ban dan tekanan.",
+        "Dengan pemandangan langit yang jelas, GPS mengukur kecepatan tanah sejati lebih akurat daripada cluster mekanis atau sensor roda mayoritas."
+      ]
+    },
+    {
+      "heading": "3. Mode Analog, Digital Murni & HUD Windshield Dua-Axis",
+      "paragraphs": [
+        "Geser antara dial Analog + Digital klasik dan Mode Digital bersih yang visibilitas tinggi untuk pemeriksaan instan saat perjalanan highway. Di malam hari, Mode HUD mengubah layar menjadi hitam OLED murni dengan flip Vertikal (dashboard datar) dan Horizontal mirror sehingga pantulan kaca windshield terbaca tegak lurus."
+      ]
+    },
+    {
+      "heading": "4. Memeriksa Kecepatan Kereta, Perjalanan Motor & Percepatan 0-100",
+      "paragraphs": [
+        "Pada kereta cepat, duduk di near window memberikan lock satelit jernih di atas 130 km/h, dan offline PWA caching menjaga tool berjalan saat kuota mobile turun. Timer percepatan 0-60 dan 0-100 km/h bengkok secara otomatis di bawah 2 km/h untuk pengujian track tertutup."
+      ]
+    }
+  ],
+  "featuresTitle": "Fitur Utama untuk Jalan Nyata",
+  "features": [
+    {
+      "title": "Mode Analog & Digital",
+      "desc": "Geser seamlessly antara needle dial klasik dan mode Digital tebal yang bebas gangguan."
+    },
+    {
+      "title": "Filter Drift Stationary",
+      "desc": "Fallback Haversine berbasis akurasi dan logika zero-clamp menghilangkan lonjakan palsu saat parkir."
+    },
+    {
+      "title": "Dual-Axis Windshield HUD",
+      "desc": "Tampilan OLED hitam murni dengan flip Vertikal (dashboard datar) dan Horizontal mirror untuk mengemudi malam."
+    },
+    {
+      "title": "Timer Peluncuran 0-60 & 0-100 + Offline PWA",
+      "desc": "Bengkok secara otomatis di standstill, bekerja offline setelah di-cache, dan mengekspor kartu trip PNG 1080x1200."
+    }
+  ],
+  "howTitle": "Cara Kerja Test Kecepatan GPS Online",
+  "howSteps": [
+    "Tap Start Live GPS saat diam dan izinkan akses Lokasi Tepat waktu saat diminta.",
+    "Telepon Anda mengunci ke satelit GPS dan mengalirkan kecepatan tanah berlabel waktu dan jarak Haversine.",
+    "Pilih Mode Analog atau Digital, bewakati kecepatan maksimal dan rata-rata bergerak, dan dapatkan peringatan jika melebihi batas kecepatan Anda."
+  ],
+  "benefitsTitle": "Mengapa Pengemudi & Pendatang Biasanya Memilih Vehicle Speed Test",
+  "benefits": [
+    "Zero app downloads, zero account walls, dan zero server-side location tracking.",
+    "Instan beralih antara km/h, mph, m/s, dan knots untuk perjalanan jalan, kereta, sepeda, dan trip marine.",
+    "Demo Drive bawaan memungkinkan pengunjung desktop dan dalam membuji setiap mode gauge secara aman.",
+    "Hari mode kontras tinggi tetap terbaca di bawah sinar matahari sementara Mode Night dan HUD mencegah glare."
+  ],
+  "whyTitle": "Mengapa Memilih Vehicle Speed Test?",
+  "whyPoints": [
+    "HTML5 murnu, CSS3, dan Vanilla JavaScript yang ringan—muat di bawah 2 detik dengan CPU idle nol.",
+    "Insinyur yang jujur yang menjelaskan toleransi kalibrasi dashboard ECE R39 secara transparan.",
+    "Privasi 100% on-device dengan riwayat trip lokal yang bisa Anda hapus dengan satu tap."
+  ],
+  "faqTitle": "Pertanyaan yang Sering Diajukan",
+  "faqs": [
+    {
+      "q": "Mengapa kecepatan GPS sedikit lebih rendah daripada speedometer mobil atau sepeda saya?",
+      "a": "Pabrikan menyesuaikan gauge dashboard 3% hingga 7% lebih tinggi dari kecepatan sebenarnya untuk mematuhi regulasi seperti UN ECE R39 dan toleransi ban. GPS mengukur kecepatan tanah sejati."
+    },
+    {
+      "q": "Bisakah saya cek kecepatan kereta live tanpa menginstal aplikasi?",
+      "a": "Ya. Buka Vehicle Speed Test di browser mobile near window kereta dan tap Start Live GPS untuk memantau kecepatan live dalam km/h atau mph."
+    },
+    {
+      "q": "Mengapa tetap nol di komputer desktop atau laptop?",
+      "a": "Desktop PC dan mayoritas laptop tidak memiliki hardware GPS dan tidak bergerak. Klik Demo Drive untuk menguji mode Analog, Digital, dan HUD secara dalam ruangan."
+    },
+    {
+      "q": "Apakah Vehicle Speed Test mengupload lokasi saya ke server manapun?",
+      "a": "Tidak. Setiap koordinat GPS, pembacaan kecepatan, dan trip yang disimpan tetap sepenuhnya di dalam memori lokal browser."
+    }
+  ],
+  "safetyNotice": "Road Safety Notice: Untuk tujuan informasi saja. Patuhi hukum lalu lintas lokal, pasang telefon Anda dengan aman sebelum mengendarai atau mendrive, dan jangan operasikan layar saat dalam pergerakan."
+}

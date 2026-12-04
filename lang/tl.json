@@ -1,0 +1,144 @@
+{
+  "code": "tl",
+  "hreflang": "fil",
+  "name": "Filipino",
+  "nativeName": "Filipino",
+  "dir": "ltr",
+  "metaTitle": "Vehicle Speed Test — Mabilis na GPS Speedometer Online (Hindi App)",
+  "metaDescription": "I-check ang buhay na speed ng sasakyan, bisikleta, tren, at dyip—100% libreng libreng, walang app. Kasama ang Analog at Digital mode, HUD mode, timer 0–100, km/h at mph. Offline GPS available.",
+  "kicker": "100% Libre • Walang App • Walang Pag-track",
+  "h1": "Libreng Online Vehicle Speed Test at Live GPS Speedometer",
+  "subtitle": "Masure ang real-time ground speed para sa sasakyan, motorsiklo, tren, o bisikleta gamit ang Analog at Digital mode, drift filtering, HUD ng windshield, at timing 0–100.",
+  "ui": {
+    "navHome": "Home",
+    "navTools": "Iba Pa",
+    "navBlog": "Blog",
+    "navContact": "Contacto",
+    "analogMode": "Analog",
+    "digitalMode": "Digital",
+    "gpsReady": "Ready GPS",
+    "gpsSearching": "Searching GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Malakas ±{m}m",
+    "gpsStale": "Tunnel / Malakas Signal",
+    "gpsDenied": "Ipinagbabawal GPS",
+    "gpsUnsupported": "GPS Hindi Supported",
+    "demoMode": "Demo Simulation",
+    "startGps": "Start Live GPS",
+    "runningGps": "Tracking Live",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stopSave": "Stop & Card",
+    "hudMode": "HUD Mode",
+    "demoDrive": "Demo Drive",
+    "topSpeed": "Top Speed",
+    "avgSpeed": "Avg Speed (Moving)",
+    "distance": "Distance",
+    "duration": "Duration",
+    "gpsAccuracy": "GPS Accuracy",
+    "speedAlert": "Speed Limit Alert",
+    "recentTrips": "Recent Trips (Sa Device)",
+    "clearAll": "Clear All",
+    "hudBanner": "HUD Mode Active — Ilet ang phone malapit sa windshield",
+    "flipVertical": "Flip: Vertical",
+    "flipHorizontal": "Flip: Horizontal",
+    "exitHud": "Exit HUD",
+    "tripCardTitle": "Trip Summary Card",
+    "shareImg": "Share Image",
+    "downloadPng": "Download PNG",
+    "newTrip": "Start Fresh Trip",
+    "errDenied": "Ipinagbabawal ang permission GPS. I-enable ang Precise Location sa settings ng browser o subukang Demo Drive.",
+    "errUnavailable": "GPS signal unavailable indoors. Lumipat malapit sa window o outdoors, o subukang Demo Drive.",
+    "errTimeout": "GPS satellite lock timed out. Retrying automatically...",
+    "errUnsupported": "Your browser does not support Geolocation API. Use Demo Drive to preview the tool.",
+    "noTripsYet": "Hindi pa may real GPS trips na saved. Start Live GPS at tap Stop & Card upang save ride stats locally."
+  },
+  "shortIntro": "Vehicle Speed Test ay isang 100% libreng, privacy-first online GPS speedometer para sa drivers, motorcyclists, cyclists, at train commuters na gustong makakuha ng instant ground-speed readings nang walang kailangang i-download ng mababang app o gumawa ng account. Gamit ang HTML5 Geolocation API at built-in GPS chip ng device, ito ay track ng real-time velocity sa km/h, mph, m/s, o knots habang pinapalit ang stationary GPS jitter. Piliin nang agad ang Analog Dial at Digital Mode, mag-activate ng Windshield HUD para sa night driving, timer ang 0–60 o 0–100 km/h acceleration, at export ang shareable PNG summary card—all processed locally sa browser mo.",
+  "guideHeading": "Complete Guide to Online Vehicle Speed Testing & GPS Accuracy",
+  "guideSections": [
+    {
+      "heading": "1. How Browser GPS Speed Measurement & Drift Filtering Work",
+      "paragraphs": [
+        "Modern smartphones contain multi-constellation GNSS chips (GPS, GLONASS, Galileo, BeiDou). Kapag tinatakda ang Start Live GPS, Vehicle Speed Test ay gumagamit ng high-accuracy Geolocation satellites kaysa sa rough cell-tower estimates.",
+        "Upang maiwasan ang mga fake 4–8 km/h jumps habang parked sa red light, ginagamit natin ang accuracy-gated Haversine fallback, stationary drift deadband below 0.45 m/s, at smooth interpolation habang moving."
+      ]
+    },
+    {
+      "heading": "2. Why GPS Speed Reads 3%–7% Lower Than Your Car Dashboard",
+      "paragraphs": [
+        "Drivers checking a car speedometer online often notice the dashboard reads 105 km/h while GPS shows 100 km/h. Under UN ECE Regulation 39, factory speedometers are intentionally calibrated 3% to 7% higher to account for tire wear and pressure changes.",
+        "With a clear sky view, GPS measures true ground velocity more accurately than most mechanical or wheel-sensor clusters."
+      ]
+    },
+    {
+      "heading": "3. Analog Mode, Pure Digital Mode & Dual-Axis Windshield HUD",
+      "paragraphs": [
+        "Switch between the classic Analog + Digital dial and high-visibility Pure Digital Mode for instant glanceability on highway rides. At night, HUD Mode turns the screen pure OLED black with both Vertical (dashboard flat) and Horizontal mirror flips so windshield reflections read right-side up."
+      ]
+    },
+    {
+      "heading": "4. Checking Train Speed, Bike Rides & 0–100 Acceleration",
+      "paragraphs": [
+        "On express trains, sitting near a window gives clean satellite lock above 130 km/h, and offline PWA caching keeps the tool running when mobile data drops. The built-in 0–60 and 0–100 km/h timer arms automatically below 2 km/h for closed-track testing."
+      ]
+    }
+  ],
+  "featuresTitle": "Key Features Built for Real Roads",
+  "features": [
+    {
+      "title": "Analog & Digital Modes",
+      "desc": "Switch seamlessly between a classic needle dial and a bold, distraction-free Digital Mode speed bar."
+    },
+    {
+      "title": "Stationary Drift Filter",
+      "desc": "Accuracy-gated Haversine fallback and zero-clamp logic eliminate fake jumps when parked."
+    },
+    {
+      "title": "Dual-Axis Windshield HUD",
+      "desc": "Pure OLED black display with Vertical (flat dashboard) and Horizontal mirror flips for night driving."
+    },
+    {
+      "title": "0–60 & 0–100 Launch Timer + Offline PWA",
+      "desc": "Arms automatically at standstill, works offline once cached, and exports a 1080×1200 PNG trip card."
+    }
+  ],
+  "howTitle": "How the Online GPS Speed Test Works",
+  "howSteps": [
+    "Tap Start Live GPS while parked and allow Precise Location access when prompted.",
+    "Your phone locks onto GPS satellites and streams timestamped ground speed and Haversine distance.",
+    "Pick Analog or Digital Mode, monitor top speed and moving average, and get alerts if you exceed your speed limit."
+  ],
+  "benefitsTitle": "Why Drivers & Commuters Prefer Vehicle Speed Test",
+  "benefits": [
+    "Zero app downloads, zero account walls, and zero server-side location tracking.",
+    "Instant switching between km/h, mph, m/s, and knots for road, rail, cycling, and marine trips.",
+    "Built-in Demo Drive simulation lets desktop and indoor visitors preview every gauge mode safely.",
+    "High-contrast Day mode stays legible in bright sunlight while Night and HUD modes prevent glare."
+  ],
+  "whyTitle": "Why Choose Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-lightweight pure HTML5, CSS3, and Vanilla JavaScript—loads under 2 seconds with zero idle CPU drain.",
+    "Honest engineering that explains ECE R39 dashboard calibration tolerances transparently.",
+    "100% on-device privacy with local trip history you can wipe in a single tap."
+  ],
+  "faqTitle": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "q": "Why is GPS speed slightly lower than my car or bike speedometer?",
+      "a": "Manufacturers calibrate dashboard gauges 3% to 7% higher than true speed to comply with regulations like UN ECE R39 and tire tolerances. GPS measures actual ground velocity."
+    },
+    {
+      "q": "Can I check live train speed online without installing an app?",
+      "a": "Yes. Open Vehicle Speed Test in your mobile browser near a train window and tap Start Live GPS to monitor live speed in km/h or mph."
+    },
+    {
+      "q": "Why does it stay at 0 on a desktop computer or laptop?",
+      "a": "Desktop PCs and most laptops lack GPS hardware and do not move. Click Demo Drive to test Analog, Digital, and HUD modes indoors."
+    },
+    {
+      "q": "Does Vehicle Speed Test upload my location to any server?",
+      "a": "No. Every GPS coordinate, speed reading, and saved trip stays strictly inside your browser's local memory."
+    }
+  ],
+  "safetyNotice": "Road Safety Notice: Para sa impormasyon lang. I-obey ang local traffic laws, i-mount ang phone securely bago mag-ride o mag-drive, at huwag operahin ang screen habang in motion."
+}

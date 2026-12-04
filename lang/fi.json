@@ -1,0 +1,144 @@
+{
+  "code": "fi",
+  "hreflang": "fi",
+  "name": "Finnish",
+  "nativeName": "Suomi",
+  "dir": "ltr",
+  "metaTitle": "Nopeusmittari — Ilmainen Live-GPS nopeusmittari (Ei sovellusta)",
+  "metaDescription": "Tarkista nopeus auto-, moottoripyör-, juna- ja pyöräilyyn – 100 % ilmainen, ei sovellusta. Mukana Analogi- ja Digimoodit, HUD-tila, 0–100 -mittari, km/h & mph & offline-GPS.",
+  "kicker": "100 % Ilmainen • Ei Sovellusta • Nollatarkkailu",
+  "h1": "Ilmainen Online Nopeusmittari & Live-GPS Nopeusmittari",
+  "subtitle": "Mitä reaaliaikaista maanopeutta auto, moottoripyörä, juna tai polkupyörä suoraan selaimessa. Analogi- ja Digimoodit, drift-suodatus, tuulilasohjaus ja 0–100 -aikaus.",
+  "ui": {
+    "navHome": "Etusivu",
+    "navTools": "Muut Työkalut",
+    "navBlog": "Blogi",
+    "navContact": "Yhteydenotto",
+    "analogMode": "Analogi",
+    "digitalMode": "Digitaalinen",
+    "gpsReady": "GPS Valmis",
+    "gpsSearching": "Etsitään GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Heikko GPS ±{m}m",
+    "gpsStale": "Tunnelissa / heikko signaali",
+    "gpsDenied": "GPS-luvan evätty",
+    "gpsUnsupported": "GPS-tuettava ei käytössä",
+    "demoMode": "Simulaatio",
+    "startGps": "Aloita Live-GPS",
+    "runningGps": "Seuranta päällä",
+    "pause": "Pysäytä",
+    "resume": "Jatka",
+    "stopSave": "Lopeta & Kortti",
+    "hudMode": "HUD-tila",
+    "demoDrive": "Demoajo",
+    "topSpeed": "Huippunopeus",
+    "avgSpeed": "Keskinopeus (Käynnissä)",
+    "distance": "Matka",
+    "duration": "Kesto",
+    "gpsAccuracy": "GPS-tarkkuus",
+    "speedAlert": "Nopeusrajoitusilmoitus",
+    "recentTrips": "Viimeisimmät Kiertomat (Tässä Laite)",
+    "clearAll": "Tyhjennä Kaikki",
+    "hudBanner": "HUD-tila aktivoitu — Aseta puhelin tasaisesti tuulilasi alle",
+    "flipVertical": "Käännä: Pystysuora",
+    "flipHorizontal": "Käännä: Vaakasuora",
+    "exitHud": "Poistu HUD:stä",
+    "tripCardTitle": "Kiertomatkauksen Yhteenveto",
+    "shareImg": "Jaa Kuva",
+    "downloadPng": "Lataa PNG",
+    "newTrip": "Uusi Matka",
+    "errDenied": "Sijainti-lupa evätty. Ota tarkka sijainti käyttöön selaimen asetuksista tai kokeile Demoajoa.",
+    "errUnavailable": "GPS-signaali ei saatavilla sisätiloissa. Liiku ikkunan lähelle tai ulos, tai kokeile Demoajoa.",
+    "errTimeout": "GPS-satelliittien lukitus oli aikakatkaistu. Yritetään uudelleen automaattisesti...",
+    "errUnsupported": "Selaimesi ei tue Geolocation-API:ta. Kokeile Demoajaa työkalun esikatselussa.",
+    "noTripsYet": "Ei tallennettuja reaaliaikaisia GPS-kiertoja vielä. Aloita Live-GPS ja paina Lopeta & Kortti tallentaaksesi matkan tiedot laitteelle."
+  },
+  "shortIntro": "Vehicle Speed Test on 100 % ilmainen, yksityisyyttä kunnioittava online-GPS-nopeusmittari autoilijoille, moottoripyöräilijöille, pyöräilijöille ja juna-aikataulujen käyttäjille, jotka haluavat välittömät maanopeuslukemat ilman raskaiden sovellusten asentamista tai tilin luomista. Käytettäessä laitteesi sisäistä GPS-piiriä ja HTML5 Geolocation API -rajapintaa se seuraa reaaliaikaista nopeutta km/h, mph, m/s tai knots, suodattaen samalla paikallaan olevaa GPS-värinää. Vaihda välittömästi Analogi- ja Digimoodien välillä, aktivoi tuulilasohjaus (HUD) yöajoa varten, aikaa 0–100 km/h -kiihdytystä ja vie jaettava PNG-korttitiedosto – kaikki käsitellään paikallisesti selaimessa.",
+  "guideHeading": "Täydellinen Opas Online GPS-Nopeuden Mittaamiseen & GPS-tarkkuuteen",
+  "guideSections": [
+    {
+      "heading": "1. Miten Selaimen GPS-nopeuden Mittaus & Drift-suodatus Toimii",
+      "paragraphs": [
+        "Nykyisissä älypuhelimissa on monikonstellaatio GNSS-piirit (GPS, GLONASS, Galileo, BeiDou). Kun painat Start Live GPS -nappia, Vehicle Speed Test käyttää tarkkaa Geolocation-satelliittipaikannusta eikä karkeita matkapuhelintornien sijaintiarvioita.",
+        "Estääksemme feiktiä 4–8 km/h hyppyä kun punaisessa valossa seisotaan, käytämme accuracy-gated Haversine -varantoa, staattista drift-kuollemaa alle 0,45 m/s ja suodatinta vain liikkuessa."
+      ]
+    },
+    {
+      "heading": "2. Miksi GPS-nopeus lukee 3 %–7 % alemmin kuin auton mittari",
+      "paragraphs": [
+        "Autoa tarkistettaessa verkosta huomataan usein, että auton mittari näyttää 105 km/h kun GPS näyttää 100 km/h. UN ECE-asetuksen 39 mukaisesti tehdasmittarit on kalibroitu 3 %–7 % korkeammalle ottaen huomioon renkaan kulumus ja paineen vaihtelut.",
+        "Selkeällä taivaalla GPS mittaa todellista maanopeutta tarkemmin kuin useimmilla mekaanisilla tai pyöräanturien anturiklustereilla."
+      ]
+    },
+    {
+      "heading": "3. Analogi-tila, Pelkkä Digimoodi & Kaksoisakselinen Tuulilasohjaus (HUD)",
+      "paragraphs": [
+        "Vaihda klassisen neulamittarin ja vaalean Digimoodin välillä nopeaa silmämukavuutta varten moottoripyöräretkillä. Yöllä HUD-tila muuttaa näytön täysin mustaksi OLED-näytöllä sekä Pystysuora (tasainen mittaristo) että Vaakasuora peilijäntilanne, jotta tuulilasijäljet lukevat oikein päin."
+      ]
+    },
+    {
+      "heading": "4. Junan nopeuden tarkistus, pyöräily & 0–100 kiihdytys",
+      "paragraphs": [
+        "Express-junissa, istuessa ikkunassa, saat puhtaan satelliittilukon yli 130 km/h nopeuden ja offline-PWA-välimuisti pitää työkalun käynnissä, kun mobiilidata lakkaa. Sisäinen 0–60 ja 0–100 km/h -aikuri aktivoituu automaattisesti alle 2 km/h nopeudella suljetun radan testaukseen."
+      ]
+    }
+  ],
+  "featuresTitle": "Tärkeimmät Ominaisuudet Todelle Teille",
+  "features": [
+    {
+      "title": "Analogi & Digimoodi",
+      "desc": "Vaihda sujuvasti klassisen neulamittarin ja vaalean Digimoodin nopeusbarren välillä."
+    },
+    {
+      "title": "Staattinen Drift-suodatus",
+      "desc": "Accuracy-gated Haversine -varanto ja nollapainalluslogiikka poistavat feikit hyppyyn seisonnassa."
+    },
+    {
+      "title": "Kaksoisakselinen Tuulilasohjaus (HUD)",
+      "desc": "Täysin musta OLED-näyttö pystysuorassa (tasainen mittaristo) ja vaakasuorassa peilijäntilanteessa yöajon estämiseksi heijastelulta."
+    },
+    {
+      "title": "0–60 & 0–100 Starttimeri & Offline PWA",
+      "desc": "Aktivoituu automaattisesti seisovassa tilassa, toimii offline-tilassa kun välimuisti on ladattu, ja vie 1080×1200 PNG-korttitiedoston."
+    }
+  ],
+  "howTitle": "Miten Online GPS Nopeustesti Toimii",
+  "howSteps": [
+    "Paina Start Live GPS -nappia seisonnassa ja salli Tarkka sijainti -lupa, kun kehotetaan.",
+    "Puhelin lukittuu GPS-satelliitteihin ja lähettää ajastamattua maanopeutta ja Haversine-etäisyyttä.",
+    "Vali Analogi tai Digimoodi, seuraa huippunopeutta ja keskimääräistä nopeutta sekä saa ilmoituksia, jos ylität nopeusrajan."
+  ],
+  "benefitsTitle": "Miksi Kuljettajat & Pendelöijät Suosivat Vehicle Speed Testiä",
+  "benefits": [
+    "Nollan sovelluskulutuksia, nollaa tilipohjaa ja nollaa serveripuoleista sijaintiseurantaa.",
+    "Välitön vaihto km/h, mph, m/s ja knots välillä teitä, raiteita, pyöräilyä ja merimatkoja varten.",
+    "Sisäinen Demoajo-simulaatio mahdollistaa työkalun jokaisen mittarin tilan selaimessa ja sisätiloissa turvallisesti.",
+    "Vastapäiväisen Päivätilan korkea kontrasti on luettavissa kirkkaassa auringossa kun yö- ja HUD-tilat estävät häikäisyn."
+  ],
+  "whyTitle": "Miksi Valita Vehicle Speed Test?",
+  "whyPoints": [
+    "Ultra-keveä pelkkä HTML5, CSS3 ja Vanilla JavaScript – latautuu alle 2 sekunnissa ja nolla seisova CPU-painetta.",
+    "Rehellinen insööritiede, joka selittää läpinäkyvästi UN ECE R39 mittarikalibrointien sallitut toleranssit.",
+    "100 % laitteessa tapahtuva yksityisyys paikallisen kiertohistorian kanssa, jonka voi pyyhkäistä yhdellä napautuksella."
+  ],
+  "faqTitle": "Usein Kysytyt Kysymykset",
+  "faqs": [
+    {
+      "q": "Miksi GPS-nopeus on hieman alempi kuin auton tai pyörän mittari?",
+      "a": "Valmistajat kalibroivat dashboardmittarit 3 %–7 % todellista nopeampaan suuntaan noudattaakseen sääntöjä kuten UN ECE R39 ja rengastoleransseja. GPS mittaa todellista maanopeutta."
+    },
+    {
+      "q": "Voinko tarkistaa live-junan nopeuden verkosta asentamatta sovellusta?",
+      "a": "Kyllä. Avaa Vehicle Speed Test mobiiliselaimessa juna-aseman ikkunan lähellä ja paina Start Live GPS seuraamaan live-nopeutta km/h tai mph muodossa."
+    },
+    {
+      "q": "Miksi se jää 0:aan pöytäkoneella tai kannettavalla tietokoneella?",
+      "a": "Pöytäkoneet ja useimmat kannettavat tietokoneet eivät sisällä GPS-laitteistoa ja eivät liiku. Klikkaa Demoajaa testaamaan Analogi, Digimoodi ja HUD-tila sisätiloissa."
+    },
+    {
+      "q": "Lataako Vehicle Speed Test sijaintitietoni mihinkään palvelimelle?",
+      "a": "Ei. Jokainen GPS-koordinaatti, nopeusluku ja tallennettu reitti pysyvät tiukasti selaimen paikallisessa muistissa."
+    }
+  ],
+  "safetyNotice": "Tievarustusilmoitus: Vain tietoa varten. Noudata paikallisia liikennesääntöjä, kiinnitä puhelin turvallisesti ennen ajoa tai pyöräilyä, älä koskaan käytä näyttöä liikkuessa."
+}

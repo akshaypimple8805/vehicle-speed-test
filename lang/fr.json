@@ -1,0 +1,144 @@
+{
+  "code": "fr",
+  "hreflang": "fr",
+  "name": "French",
+  "nativeName": "Français",
+  "dir": "ltr",
+  "metaTitle": "Essai de vitesse du véhicule - Vitesse GPS en direct gratuite (Pas d'application)",
+  "metaDescription": "Vérifiez la vitesse en direct pour voiture, moto, train & vélo—100% gratuit, sans application. Modes Analogique & Numérique, mode HUD, minuterie 0-100 km/h, km/h & mph & GPS hors ligne.",
+  "kicker": "100% Gratuit • Pas d'application • Aucun suivi",
+  "h1": "Essai en ligne gratuit de vitesse du véhicule & Vitesse GPS en direct",
+  "subtitle": "Mesurez la vitesse au sol en temps réel pour votre voiture, moto, train ou vélo directement dans votre navigateur avec modes Analogique & Numérique, filtrage de dérive, HUD sur pare-brise et chronométrage 0-100.",
+  "ui": {
+    "navHome": "Accueil",
+    "navTools": "Autres outils",
+    "navBlog": "Blog",
+    "navContact": "Contact",
+    "analogMode": "Analogique",
+    "digitalMode": "Numérique",
+    "gpsReady": "GPS Prêt",
+    "gpsSearching": "Recherche GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Faible ±{m}m",
+    "gpsStale": "Tunnel / Signal faible",
+    "gpsDenied": "Autorisation GPS refusée",
+    "gpsUnsupported": "GPS Non supporté",
+    "demoMode": "Simulation",
+    "startGps": "Démarrer GPS en direct",
+    "runningGps": "Suivi en direct",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "stopSave": "Arrêter & Carte",
+    "hudMode": "Mode HUD",
+    "demoDrive": "Essai de conduite",
+    "topSpeed": "Vitesse max",
+    "avgSpeed": "Vitesse moyenne (en mouvement)",
+    "distance": "Distance",
+    "duration": "Durée",
+    "gpsAccuracy": "Précision GPS",
+    "speedAlert": "Alerte limite de vitesse",
+    "recentTrips": "Derniers trajets (Sur cet appareil)",
+    "clearAll": "Tout effacer",
+    "hudBanner": "Mode HUD actif — Placez le téléphone à plat sous le pare-brise",
+    "flipVertical": "Flip : Vertical",
+    "flipHorizontal": "Flip : Horizontal",
+    "exitHud": "Quitter HUD",
+    "tripCardTitle": "Résumé du trajet",
+    "shareImg": "Partager l'image",
+    "downloadPng": "Télécharger PNG",
+    "newTrip": "Nouveau trajet",
+    "errDenied": "L'autorisation de position a été refusée. Activez la Position précise dans les paramètres du navigateur ou essayez Mode démo.",
+    "errUnavailable": "Signal GPS indisponible à l'intérieur. Approchez d'une fenêtre ou allez dehors, ou essayez Mode démo.",
+    "errTimeout": "Verrouillage des satellites GPS timed out. Nouvelle tentative automatique...",
+    "errUnsupported": "Votre navigateur ne prend pas en charge l'API Geolocation. Utilisez Mode démo pour prévisualiser l'outil.",
+    "noTripsYet": "Aucun trajet GPS réel sauvegardé pour l'instant. Démarrez GPS en direct et appuyez sur Arrêter & Carte pour enregistrer les statistiques du trajet localement."
+  },
+  "shortIntro": "Vehicle Speed Test est un GPS vitesse mètre en ligne 100% gratuit, axé sur la vie privée, conçu pour les conducteurs, motards, cyclistes et usagers du train qui veulent des lectures de vitesse au sol instantanées sans installer d'applications lourdes ou créer de compte. En utilisant le puce GPS intégré de votre appareil et l'API HTML5 Geolocation, il suit la vitesse en temps réel en km/h, mph, m/s ou nœuds tout en filtrant les sauts GPS stationnaires. Basculez instantanément entre le Cadran Analogique et le mode Digital épuré, activez le HUD sur pare-brise pour la conduite de nuit, chronométrez votre accélération 0-60 ou 0-100 km/h, et exportez un résumé PNG partageable—tout traité localement dans votre navigateur.",
+  "guideHeading": "Guide complet du test de vitesse GPS en ligne & Précision GPS",
+  "guideSections": [
+    {
+      "heading": "1. Comment fonctionne la vitesse GPS du navigateur & le filtrage de dérive",
+      "paragraphs": [
+        "Les smartphones modernes contiennent des puces GNSS multi-constellation (GPS, GLONASS, Galileo, BeiDou). Lorsque vous appuyez sur Démarrer GPS en direct, Vehicle Speed Test utilise des satellites de géolocalisation haute précision plutôt que des estimations approximatives de cellules relais.",
+        "Pour empêcher de faux sauts de 4–8 km/h pendant que vous êtes arrêté à un feu rouge, nous appliquons un fallback Haversine sensible à la précision, une deadband de dérive stationnaire en dessous de 0,45 m/s, et une interpolation fluide uniquement pendant la mouvement."
+      ]
+    },
+    {
+      "heading": "2. Pourquoi la vitesse GPS affiche 3%–7% de moins que le tableau de bord de votre voiture",
+      "paragraphs": [
+        "Les conducteurs vérifiant une vitesse en ligne remarquent souvent que le tableau de bord indique 105 km/h tandis que le GPS montre 100 km/h. Sous la réglementation UN ECE R39, les speedometers d'usine sont intentionnellement calibrés 3% à 7% plus élevés pour tenir compte de l'usure des pneus et des changements de pression.",
+        "Avec une vue dégagée du ciel, GPS mesure la vitesse au sol vraie plus précisément que la plupart des clusters mécaniques ou des capteurs de roue."
+      ]
+    },
+    {
+      "heading": "3. Mode Analogique, Mode Digital Pur & HUD Windshield Dual-Axis",
+      "paragraphs": [
+        "Basculez entre le cadran analogique classique + numérique et le mode Digital haute visibilité pour un coup d'œil instantané sur les trajets autoroutiers. La nuit, le mode HUD transforme l'écran en noir OLED pur avec des flips Vertical (tableau de bord plat) et Horizontal pour que les réflexions sur le pare-brise soient droits."
+      ]
+    },
+    {
+      "heading": "4. Vérifier la vitesse du train, les balades à vélo & Accélération 0-100",
+      "paragraphs": [
+        "Sur les trains express, s'asseoir près d'une fenêtre offre une bonne prise satellite au-dessus de 130 km/h, et le cache PWA hors ligne maintient l'outil en marche lorsque les données mobiles baissent. Le minuteur intégré 0-60 et 0-100 km/h s'arme automatiquement en dessous de 2 km/h pour les tests sur circuit fermé."
+      ]
+    }
+  ],
+  "featuresTitle": "Caractéristiques clés conçues pour les vraies routes",
+  "features": [
+    {
+      "title": "Modes Analogique & Numérique",
+      "desc": "Basculez transparence entre un cadran classique à aiguille et une barre de vitesse Digital audacieuse et sans distraction."
+    },
+    {
+      "title": "Filtrage de dérive stationnaire",
+      "desc": "Fallback Haversine sensible à la précision et logique zéro-clamp éliminent de faux sauts lorsque le véhicule est stationnaire."
+    },
+    {
+      "title": "HUD Windshield Dual-Axis",
+      "desc": "Affichage OLED noir pur avec flips Vertical (tableau de bord plat) et Horizontal pour la conduite de nuit."
+    },
+    {
+      "title": "Chronomage 0-60 & 0-100 Lancement + PWA hors ligne",
+      "desc": "S'arme automatiquement à l'arrêt, fonctionne hors ligne une fois mis en cache, et exporte une carte PNG de trajet 1080×1200."
+    }
+  ],
+  "howTitle": "Comment fonctionne le test de vitesse GPS en ligne",
+  "howSteps": [
+    "Appuyez sur Démarrer GPS en direct tandis que vous êtes stationné et autorisez l'accès à la Position précise lorsqu'on vous le demande.",
+    "Votre téléphone se verrouille sur les satellites GPS et diffuse la vitesse au sol horodatée et la distance Haversine.",
+    "Choisissez Mode Analogique ou Digital, surveillez la vitesse max et la moyenne en mouvement, et recevez des alertes si vous dépassez votre limite de vitesse."
+  ],
+  "benefitsTitle": "Pourquoi les conducteurs & usagers préfèrent Vehicle Speed Test",
+  "benefits": [
+    "Zéro téléchargement d'application, zéro mur de compte, et zéro suivi côté serveur de position.",
+    "Basculement instantané entre km/h, mph, m/s et nœuds pour les trajets route, rail, vélo et marine.",
+    "Démonstration de conduite intégrée permet aux visiteurs desktop et indoor de prévisualiser chaque mode de jauge en toute sécurité.",
+    "Mode Day haute contraste reste lisible sous la lumière directe du soleil tandis que les modes Night et HUD empêchent l'éblouissement."
+  ],
+  "whyTitle": "Pourquoi choisir Vehicle Speed Test ?",
+  "whyPoints": [
+    "Pure HTML5, CSS3 et Vanilla JavaScript ultra-léger—se charge en moins de 2 secondes avec zéro consommation CPU au repos.",
+    "Ingénierie honnête qui explique les tolérances de calibration du tableau de bord ECE R39 de manière transparente.",
+    "Confidentialité à 100% sur appareil avec historique de trajet local que vous pouvez effacer d'un seul tap."
+  ],
+  "faqTitle": "Questions fréquemment posées",
+  "faqs": [
+    {
+      "q": "Pourquoi la vitesse GPS est-elle légèrement inférieure à mon speedometer de voiture ou de vélo ?",
+      "a": "Les constructeurs calibrent les jauges du tableau de bord 3% à 7% plus élevées que la vitesse réelle pour se conformer à des réglementations comme UN ECE R39 et les tolérances des pneus. GPS mesure la vitesse au sol réelle."
+    },
+    {
+      "q": "Puis-je vérifier la vitesse en direct d'un train en ligne sans installer d'application ?",
+      "a": "Oui. Ouvrez Vehicle Speed Test dans votre navigateur mobile près d'une fenêtre de train et appuyez sur Démarrer GPS pour surveiller la vitesse en direct en km/h ou mph."
+    },
+    {
+      "q": "Pourquoi reste-t-il à 0 sur un ordinateur de bureau ou un laptop ?",
+      "a": "Les PC de bureau et la plupart des laptops manquent de matériel GPS et ne bougent pas. Cliquez sur Mode démo pour tester Analog, Digital et HUD modes intérieurement."
+    },
+    {
+      "q": "Vehicle Speed Test télécharge-t-il ma position sur un serveur ?",
+      "a": "Non. Chaque coordonnée GPS, lecture de vitesse et trajet sauvegardé restent strictement dans la mémoire locale de votre navigateur."
+    }
+  ],
+  "safetyNotice": "Avis de sécurité routière : À usage informatif uniquement. Respectez les lois de circulation locales, fixez solidement votre téléphone avant de conduire ou de rouler, et ne jamais opérer l'écran pendant que vous êtes en mouvement."
+}

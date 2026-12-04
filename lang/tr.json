@@ -1,0 +1,144 @@
+{
+  "code": "tr",
+  "hreflang": "tr",
+  "name": "Turkish",
+  "nativeName": "Türkçe",
+  "dir": "ltr",
+  "metaTitle": "Araç Hız Testi — Ücretsiz Canlı GPS Hızometer (Uygulama Yok)",
+  "metaDescription": "Arabanız, bisikletiniz, treniniz ya da bisikletiniz için canlı hız kontrolü. %100 ücretsiz, uygulama gerektirmez. Analog ve dijital modlar, HUD modu, 0-100 timer, km/h ve mph offline GPS.",
+  "kicker": "100% Ücretsiz • Uygulama Yok • İzleme Yok",
+  "h1": "Ücretsiz Online Araç Hız Testi & Canlı GPS Hızometer",
+  "subtitle": "Analog & dijital modlar, kayma filtreleme, rüzgar şeridi HUD ve 0-100 zamanlama özellikleriyle, tarayıcı doğrudan arabanız, motocrosenüzünüz, treniniz ya da bisikletiniz için gerçek zamanlı zemin hızını ölçün.",
+  "ui": {
+    "navHome": "Ana Sayfa",
+    "navTools": "Diğer Araçlar",
+    "navBlog": "Blog",
+    "navContact": "İletişim",
+    "analogMode": "Analog",
+    "digitalMode": "Dijital",
+    "gpsReady": "GPS Hazır",
+    "gpsSearching": "GPS Aranıyor...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "Zayıf ±{m}m",
+    "gpsStale": "Tünel / Zayıf Sinyal",
+    "gpsDenied": "GPS İzni Reddedildi",
+    "gpsUnsupported": "GPS Desteklenmiyor",
+    "demoMode": "Demo Simülasyonu",
+    "startGps": "Canlı GPS Başlat",
+    "runningGps": "Canlı Takip Ediliyor",
+    "pause": "Duraklat",
+    "resume": "Devam Et",
+    "stopSave": "Durdur & Kart",
+    "hudMode": "HUD Modu",
+    "demoDrive": "Demo Sürüş",
+    "topSpeed": "En Yüksek Hız",
+    "avgSpeed": "Ortalama Hız (Hareketli)",
+    "distance": "Mesafe",
+    "duration": "Süre",
+    "gpsAccuracy": "GPS Hassasiyeti",
+    "speedAlert": "Hız Limit Uyarısı",
+    "recentTrips": "Son Seferler (Bu Cihazda)",
+    "clearAll": "Temizle",
+    "hudBanner": "HUD Modu Aktif — Telefonu rüzgar şeridinin altında düz yerleştirin",
+    "flipVertical": "Dön: Dikey",
+    "flipHorizontal": "Dön: Yatay",
+    "exitHud": "HUD'yi Çıkar",
+    "tripCardTitle": "Sefer Özeti Kartı",
+    "shareImg": "Gönderim Görseli",
+    "downloadPng": "PNG İndir",
+    "newTrip": "Yeni Sefer Başlat",
+    "errDenied": "Konum izni reddedildi. Tarayıcı ayarlarından Hassas Konumu etkinleştirin ya da Demo Sürüş'ü deneyin.",
+    "errUnavailable": "GPS sinyali içde mevcut değil. Pencerenin yakınına gidin veya dışarı çıkın, ya da Demo Sürüş'ü deneyin.",
+    "errTimeout": "GPS uydu kilidi zaman aşıyor. Otomatik olarak tekrar deneniyor...",
+    "errUnsupported": "Tarayıcınız Geolocation API'yi desteklemiyor. Araçları önizlemek için Demo Sürüş'ü kullanın.",
+    "noTripsYet": "Henüz kaydedilmiş gerçek GPS seferiniz yok. Canlı GPS'yi başlatın ve istatistikleri kaydetmek için Durdur & Kart'a dokunun."
+  },
+  "shortIntro": "Vehicle Speed Test, uygulamalarınızı zwaar yüklemek veya hesap oluşturmak istemeyen sürücüler, motocyclistler, bisikletçiler ve tren yolcuları için %100 ücretsiz, gizlilik öncelikli bir çevrimiçi GPS hızometer. Cihazınızın yerleşik GPS çipi ve HTML5 Geolocation API'sini kullanarak, km/h, mph, m/s veya knots'ta gerçek zamanlı hız izlerken duraklatılmış GPS gürültüsünü filtreler. Analog ve Temiz Dijital Mod arasında anlık geçiş yapın, gece sürüşü için Rüzgar Şeridi HUD'yi etkinleştirin, 0-60 veya 0-100 km/h ivmeyi zamanlayın ve yerel tarayıcı depolamasında saklanabilecek paylaşılabilir PNG özet kartı dışa aktarın.",
+  "guideHeading": "Online Araç Hız Testi ve GPS Hassasiyeti için Kapsamlı Kılavuz",
+  "guideSections": [
+    {
+      "heading": "1. Tarayıcı GPS Hız Ölçümü ve Kayma Filtresi Nasıl Çalışır?",
+      "paragraphs": [
+        "Modern akıllı telefonlar çok konumlandırma GNSS çiplerini (GPS, GLONASS, Galileo, BeiDou) içerir. Canlı GPS'yi dokunduğunuzda, Vehicle Speed Test yüksek-precision uydu istasyonlarından yararlanır, yerine telefon çantası tahmini kullanmaz.",
+        "Duraklarken 4-8 km/h sahte zıplamalara önlemek için, doğruluğa bağlı Haversine geri dönüşümü, 0.45 m/s'in altındaki duraklatma deadband'ı ve hareket ederken sadece yumuşak interpolasyon uygularız."
+      ]
+    },
+    {
+      "heading": "2. Neden GPS Hızı Araç Panosundan %3-%7 Düşük Görünüyor?",
+      "paragraphs": [
+        "Araç hızometresini kontrol eden sürücüler genellikle panosu 105 km/h iken GPS 100 km/h gösterdiğini fark eder. UN ECE R39 düzenlemesi gereğince, fabrika hızometreleri tekerlek aşınması ve basınç değişikliklerini hesaba katmak için kasıtlı olarak %3-%7 daha yükseğe ayarlanır.",
+        "Açık gökyüzü görünüründe, GPS, çoğu mekanik veya tekerlek sensör kümesinden daha doğru gerçek zemin hızını ölçer."
+      ]
+    },
+    {
+      "heading": "3. Analog Mod, Sıfır Dijital Mod & Çift Eksen Rüzgar Şeridi HUD",
+      "paragraphs": [
+        "Klasik analog + dijital tekerle ve anlık bakışabilirlik için temiz dijital mod arasında sorunsuz geçiş yapın. Gece yarışı için, HUD modu ekranı mükemmel OLED siyaha dönüştürür ve hem Dikey (dashboard düz) hem Yatay yansıma çevirileri sayesinde rüzgar şeridindeki okumalar düz olarak görünür."
+      ]
+    },
+    {
+      "heading": "4. Tren Hızı Kontrolü, Bisiklet Rotaları & 0-100 İvme Zamanlama",
+      "paragraphs": [
+        "Hızlı trenlerde, pencerenin yanında oturmak 130 km/h üzerindeki temiz uydu kilidini sağlar ve mobil veri düşürüldüğünde offline PWA önbelleği aracılığıyla araç çalışmaya devam eder. Dahili 0-60 ve 0-100 km/h zamanlayıcı, kapalı takip testleri için otomatik olarak 2 km/h'nin altında gidiğinde silah olur."
+      ]
+    }
+  ],
+  "featuresTitle": "Gerçek Yollar için Yapılandırılmış Ana Özellikler",
+  "features": [
+    {
+      "title": "Analog & Dijital Modlar",
+      "desc": "Klasik tekerle modundan hoş bir, dikkat dağıtan olmayan dijital hız barına sorunsuz geçiş yapın."
+    },
+    {
+      "title": "Duraklatma Kayma Filtresi",
+      "desc": "Doğruluk-gated Haversine geri dönüşümü ve sıfır clamp mantığı, duraklarken sahte zıplamaları elimine eder."
+    },
+    {
+      "title": "Çift Eksen Rüzgar Şeridi HUD",
+      "desc": "Mükemmel OLED siyah ekran ile Dikey (dashboard düz) ve Yatay yansıma çevirileri sayesinde gece sürüşü için."
+    },
+    {
+      "title": "0-60 & 0-100 Başlangıç Zamanlayıcısı + Offline PWA",
+      "desc": "Otonom olarak duraklarken silahlanır, offline olarak çalışır (önbellekleme sonrası) ve 1080×1200 PNG sefer kartı dışa aktarır."
+    }
+  ],
+  "howTitle": "Online GPS Hız Testi Nasıl Çalışır?",
+  "howSteps": [
+    "Duraklarken ve istenildiğinde \"Start Live GPS\"'i dokunarak konum erişimini izin verin.",
+    "Telefon GPS uydu'larına kilitlenir ve timestamp'lenmiş zemin hız ve Haversine mesafesi akışını akıtır.",
+    "Analog veya Dijital Mod'u seçin, en yüksek hız ve ortalama hız'ı izleyin, hız limiti aşıldığında uyarılar alınız."
+  ],
+  "benefitsTitle": "Araç Sürücüleri ve Günlük Yolcular Tarafından Tercih Neden Yapılır?",
+  "benefits": [
+    "Uygulama indirmesi, hesap duvarları ve sunucu tarafı konum izlemesinin tamamen yok olması.",
+    "Yol, demiryolu, bisiklet ve deniz seyahatleri için km/h, mph, m/s ve knots'ta anlık switching.",
+    "Desktop ve iç mekan ziyaretçileri için her gauze modu güvenliçe préview yapabileceği Demo Sürüş simülasyonu.",
+    "Güneş ışığında okunabilir olan yüksek kontrast Gün modu, Griye ve HUD modları glare'ı önler."
+  ],
+  "whyTitle": "Neden Vehicle Speed Test'i Seçmelisiniz?",
+  "whyPoints": [
+    "Sıfırt HTML5, CSS3 ve Vanilla JavaScript'ten oluşan çok hafif—sıfır idle CPU tüketimiyle alt 2 saniye içinde yüklenir.",
+    "ECE R39 tolerans toleransları aracılığıyla şeffaf olarak açıklanan dürstah mühendislik.",
+    "Tek tıkla silebileceğiniz yerel sefer geçmişiyle %100 cihaz içi gizlilik."
+  ],
+  "faqTitle": "Sık Sorulan Sorular",
+  "faqs": [
+    {
+      "q": "Neden GPS hızı, arabanız veya bisikletinizin hızometresinden biraz daha düşük görünüyor?",
+      "a": "Fabrikalar, UN ECE R39 gibi düzenlemeler ve tekerlek toleransları uyarınca, panometre ölçerlerini gerçek hızın %3-%7 daha yüksek olarak ayarlar. GPS gerçek zemin hızını ölçer."
+    },
+    {
+      "q": "Uygulama kurmadan tren hızını canlı olarak kontrol edebilir miyim?",
+      "a": "Evet. Tren penceresinin yakınında mobil tarayıcınızı Vehicle Speed Test'e açın ve Canlı GPS'yi başlatarak km/h veya mph'de canlı hızı izleyin."
+    },
+    {
+      "q": "Neden masaüstü bilgisayar veya laptop'ta 0'da kalıyor?",
+      "a": " Masaüstü PC'ler ve çoğu laptop GPS donanımına sahip değildir ve hareket etmez. İç mekan testleri için Analog, Dijital ve HUD modlarını test etmek üzere Demo Sürüş'ü tıklayın."
+    },
+    {
+      "q": "Vehicle Speed Test konum verilerimi herhangi bir sunucuya yükler mi?",
+      "a": "Hayır. Her GPS koordinatı, hız okuması ve kaydedilen sefer kesinlikle tarayıcının yerel belleğinde kalır."
+    }
+  ],
+  "safetyNotice": "Yol Güvenliği Uyarısı: Sadece bilgilendirme amaçlıdır. Yerel trafik yasalarını uyarın, telefonu sürüş veya driving önceden güvenli bir şekilde monte edin, ve hareket ederken ekranı işletmeyin."
+}

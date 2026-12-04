@@ -1,0 +1,144 @@
+{
+  "code": "fa",
+  "hreflang": "fa",
+  "name": "Persian",
+  "nativeName": "فارسی",
+  "dir": "rtl",
+  "metaTitle": "آزمون سرعت خودرو -.speedometer GPS زنده رایگان (بدون برنامه)",
+  "metaDescription": "سرعت لحظه‌ای خودرو، موتورسیکلت، قطار و دوچرخه را چک کنید - ۱۰۰٪ رایگان، بدون برنامه. شامل حالت آنالوگ و دیجیتال، حالت HUD، тайمر ۰–۱۰۰ و km/h، mph، آفلاین GPS.",
+  "kicker": "۱۰۰٪ رایگان • هیچ برنامه‌ای نیست • ردیابی صفر",
+  "h1": "آزمون سرعت آنلاین خودرو و.speedometer GPS زنده",
+  "subtitle": "سنجش سرعت زمین واقعی برای خودرو، موتورسیکلت، قطار یا دوچرخه را مستقیماً در مرورگر خود با حالت آنالوگ، دیجیتال، فیلتر جابجایی و زمان‌بندی ۰–۱۰۰ انجام دهید.",
+  "ui": {
+    "navHome": "خانه",
+    "navTools": "ابزارهای دیگر",
+    "navBlog": "وبلاگ",
+    "navContact": "تماس",
+    "analogMode": "آنالوگ",
+    "digitalMode": "دیجیتال",
+    "gpsReady": "GPS آماده",
+    "gpsSearching": "جستجوی GPS...",
+    "gpsGood": "GPS ±{m}m",
+    "gpsWeak": "ضعیف ±{m}m",
+    "gpsStale": "تونل / سیگنال ضعیف",
+    "gpsDenied": "دسترسی GPS ممنوع شده",
+    "gpsUnsupported": "GPS پشتیبانی نمی‌شود",
+    "demoMode": "شبیه‌سازی",
+    "startGps": "شروع GPS زنده",
+    "runningGps": "در حال ردیابی زنده",
+    "pause": "وقف",
+    "resume": "ادامه",
+    "stopSave": "وقف و کارت",
+    "hudMode": "حالت HUD",
+    "demoDrive": "سواری شبیه",
+    "topSpeed": "سرعت بالا",
+    "avgSpeed": "میانگین سرعت (در حال حرکت)",
+    "distance": "مسافت",
+    "duration": "مدت زمان",
+    "gpsAccuracy": "دقت GPS",
+    "speedAlert": "هشدار سرعت",
+    "recentTrips": "سوابق viagem (در این دستگاه)",
+    "clearAll": "全部清除",
+    "hudBanner": "حالت HUD فعال — گوشی را صاف و زیر شیشه ماشین بگذارید",
+    "flipVertical": "چرخاندن: عمودی",
+    "flipHorizontal": "چرخاندن: افقی",
+    "exitHud": "خروج از HUD",
+    "tripCardTitle": "کارت خلاصه سفر",
+    "shareImg": "تصویر اشتراک",
+    "downloadPng": "دانلود PNG",
+    "newTrip": "شروع سفر جدید",
+    "errDenied": "دسترسی موقعیتbrowser لغو شد. دقیق کردن موقعیت در تنظیمات مرورگر یا تلاش کنید Demo Drive.",
+    "errUnavailable": "شارة GPS در داخل ساختمان موجود نیست. به پنجره یا بیرون بروید یا Demo Drive را امتحان کنید.",
+    "errTimeout": "قفل گپشتاب GPS تمام شده است. تلاش مجدد خودکار...",
+    "errUnsupported": "مرورگر شما از API Geolocation پشتیبانی نمی‌کند. از Demo Drive برای پیش‌نمایش ابزار استفاده کنید.",
+    "noTripsYet": "هنوز سفر GPS واقعی ذخیره نشده است. Live GPS را شروع کنید و Stop & Card را فشار دهید تا إحصائيات را ذخیره کنید."
+  },
+  "shortIntro": "Vehicle Speed Test یک.speedometer GPS آنلاین ۱۰۰٪ رایگان و اولویت حریم خصوصی برای رانندگان، motocyclists، cyclists و مسافران قطار ساخته شده است که می‌خواهند سرعت زمین لحظه‌ای را بدون نصب برنامه‌های سنگین و ایجاد حساب کاربری دریافت کنند. با استفاده از Chip GPS داخلی دستگاه و API Geolocation HTML5، سرعت واقعی را در km/h، mph، m/s یا knots دنبال می‌کند و جابجایی GPS ایستا را فیلتر می‌کند. میان‌ان switching بین حالت Analog Dial و حالت دیجیتال تمیز، فعال کردن HUD رقیب برای رانندگی شب، زمان Đo ۰–60 یا ۰–۱۰۰ km/h سرعت را ثبت کرده و یک کارت خلاصه PNG اشتراکی صادر کنید - همه پردازش در مرورگر شما انجام می‌شود.",
+  "guideHeading": "رشدنامه کامل آزمون سرعت GPS آنلاین و دقت GPS",
+  "guideSections": [
+    {
+      "heading": "۱. نحوه کار سنجش سرعت GPS مرورگر و فیلتر جابجایی",
+      "paragraphs": [
+        "موبایل‌های مدرن Chips GNSS چندگانه (GPS, GLONASS, Galileo, BeiDou) دارند. وقتی Live GPS را شروع کنید، Vehicle Speed Test از گپشتاب‌های دقت بالا卫星 (GPS) به جای تخمین‌های برجeller استفاده می‌کند.",
+        "برای جلوگیری از پرش‌های ۴–۸ km/hfake هنگام توقف در یک sinalight، از fallback Haversine گاب-filter دقت، منطق zero-clamp زیرخط ۰.۴۵ m/s جابجایی و تعویض suave فقط در حال حرکت است."
+      ]
+    },
+    {
+      "heading": "۲. چرا سرعت GPS ۳٪–۷٪ کمتر از دیashboard خودرو می‌خواند",
+      "paragraphs": [
+        "رانندگان که سرعتometer خودرو آنلاین را چک می‌کنند اغلب می‌بینند که دیashboard ۱۰۵ km/h نشان می‌دهد در حالی که GPS ۱۰۰ km/h را نشان می‌دهد. تحت UN ECE Regulation 39، speedometerهای工厂 عمداً ۳٪ تا ۷٪ بالاتر از سرعت واقعی تنظیم می‌شوند تا از چابک شدن pneumatic و تغییر فشار pneumatic جبران شود.",
+        "با دید آسمان صاف، GPS سرعت زمین واقعی را دقیق‌تر از_clusterهای مکانیکی یا sensing سرعت چرخه نشان می‌دهد."
+      ]
+    },
+    {
+      "heading": "۳. حالت Analog, حالت دیجیتال صرف & HUD دو محور رقیب شیشه",
+      "paragraphs": [
+        "بین حالت Analog + Digital dial و حالت دیجیتال تمیز و بدون حوصله برای خوانایی بالا در مسیرهای highway جابجا کنید. در شب، حالت HUD صفحه سیاه OLED خالص را با چرخش عمودی (دیسک داشبورد صاف) و چرخش افقی نشان می‌دهد تا بازتاب شیشه بخواند راست‌چین."
+      ]
+    },
+    {
+      "heading": "۴. بررسی سرعت قطار، سواری موتورسیکلت و سرعت ۰–۱۰۰",
+      "paragraphs": [
+        "قطارها سریع، در نزدیکی پنجره و بالای ۱۳۰ km/h قفل卫星 تمیز می‌دهند و PWA offline caching باعث می‌شود وقتی داده‌های موبایل افت می‌کند ابزار در حال کار باشد. timer ۰–۶۰ و ۰–۱۰۰ km/h داخلی خودکار زیر ۲ km/h برای تست بسته شد."
+      ]
+    }
+  ],
+  "featuresTitle": "ویژگی‌های کلیدی برای جاده‌های واقعی",
+  "features": [
+    {
+      "title": "حالت Analog & Digital",
+      "desc": "بین جابجایی seamless بین dial needle و bold، distraction-free Digital Mode speed bar."
+    },
+    {
+      "title": "فیلتر جابجایی ایستا",
+      "desc": "fallback Haversine گاب-filter دقت و منطق zero-clamp باعث حذف پرش‌های fake هنگام پارک کردن می‌شود."
+    },
+    {
+      "title": "HUD دو محور رقیب شیشه",
+      "desc": "صفحه نمایش OLED سیاه صرف با Vertical (دیسک داشبورد صاف) و Horizontal mirror flips برای رانندگی شب."
+    },
+    {
+      "title": "Timer ۰–۶۰ & ۰–۱۰۰ شروع + PWA offline",
+      "desc": "آutomatically arms at standstill, offline once cached, and exports a 1080×1200 PNG trip card."
+    }
+  ],
+  "howTitle": "چگونه.speedometer GPS آنلاین کار می‌کند",
+  "howSteps": [
+    "Start Live GPS در حالی که پارک شده باشید و دسترسی دقیق موقعیت را هنگام درخواست اجازه دهید.",
+    "گپشتاب گوشی به卫星 GPS قفل می‌گیرد و سرعت زمین و فاصله Haversine timestamped را streaming می‌کند.",
+    "Analog یا Digital Mode را انتخاب کنید، سرعت بالا و میانگین متحرک را ناظر بگیرید و اگر سرعت محدود خود را فراتر کنید هشدار دریافت کنید."
+  ],
+  "benefitsTitle": "چرا رانندگان و کاربران روزمره Vehicle Speed Test را ترجیح می‌دهند",
+  "benefits": [
+    "بدون دانلود برنامه، بدون دیوار حساب کاربری و بدون ردیابی سرور موقعیت.",
+    "جابه‌جایی لحظه‌ای بین km/h، mph، m/s و knots برای جاده، قطار، دوچرخه و سفرهای دریایی.",
+    "Demo Drive شبیه‌سازی داخلی اجازه می‌دهدdesktop و بازدیدکنندگان داخلی هر_mode گauge را امنpreview کنند.",
+    "حوضه روشن روز در روشنایی روشن باقی می‌ماند در حالی که Night و حالت HUD باعث چشم‌انداز می‌شوند."
+  ],
+  "whyTitle": "چرا Vehicle Speed Test را انتخاب کنید؟",
+  "whyPoints": [
+    "HTML5، CSS3 و Vanilla JavaScript ultra-lightweight absolutely pure - بارگذاری زیر ۲ ثانیه و خسته‌کننده CPU idle صفر.",
+    "مهندسی صادق که ECE R39 tolerances دیashboard calibration را شفاف توضیح می‌دهد.",
+    "حریم خصوصی ۱۰۰٪ روی دستگاه با تاریخچه سفر محلی که می‌توانید در یک فشار کلیک پاک کنید."
+  ],
+  "faqTitle": "سوالات متداول",
+  "faqs": [
+    {
+      "q": "چرا سرعت GPS کمی کمتر از speedometer خودرو یا موتورسیکلت من می‌خواند؟",
+      "a": "تولیدکنندگان gauge‌های dashboard را ۳٪ تا ۷٪ بالاتر از سرعت واقعی تنظیم می‌کنند تا با مقررات مانند UN ECE R39 و tolerances pneumatic Jabr شود. GPS سرعت زمین واقعی را نشان می‌دهد."
+    },
+    {
+      "q": "می‌توانم بدون نصب برنامه سرعت قطار آنلاین را چک کنم؟",
+      "a": "بله. Vehicle Speed Test را در مرورگر موبایل خود vicino پنجره قطار باز کنید و Live GPS را شروع کنید تا سرعت لحظه‌ای را در km/h یا mph نشان دهد."
+    },
+    {
+      "q": "چرا در کامپیوتر دسکتاپ یا لپ‌تاپ ثابت می‌ماند؟",
+      "a": "دسکتاپ‌های PC و اکثر لپ‌تاپ‌ها lacking GPS hardware و حرکت ندارند. Demo Drive را تست کنید تا Analog، Digital و حالت HUD داخلی را امتحان کنید."
+    },
+    {
+      "q": "آیا Vehicle Speed Test موقعیت من را به هر سروری آپلود می‌کند؟",
+      "a": "خیر. هر مختصره GPS، سرعت خوانش و سفر ذخیره شده صرفاً حافظه محلی مرورگر شما است."
+    }
+  ],
+  "safetyNotice": "اخطار ایمنی جاده: صرفاً اطلاعاتی. قوانین traffics محلی را obey کنید، گوشی خود را قبل از رiding یا درایving امن کنید و در حال حرکت صفحه را Operate نکنید."
+}
