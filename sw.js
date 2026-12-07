@@ -1,4 +1,4 @@
-const CACHE_NAME = "vehicle-speed-test-v4";
+const CACHE_NAME = "vehicle-speed-test-v5";
 const CORE_ASSETS = [
   "/",
   "/assets/css/styles.css",

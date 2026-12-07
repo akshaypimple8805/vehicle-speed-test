@@ -953,6 +953,83 @@ html[data-theme="hud"][data-hud-flip="horizontal"] .cockpit-card {
   color: var(--text);
 }
 
+.aeo-capsule {
+  margin: 10px 0 14px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--accent-2);
+  color: var(--text);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.privacy-sla {
+  margin: 10px auto 0;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+html[data-theme="hud"] .privacy-sla,
+html[data-theme="hud"] .hero-pills {
+  display: none;
+}
+
+.hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.hero-pill:hover,
+.hero-pill.active {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.preset-strip {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.preset-chip {
+  background: var(--bg-soft);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.preset-chip:hover,
+.preset-chip.active {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .pill-links {
   display: flex;
   flex-wrap: wrap;
