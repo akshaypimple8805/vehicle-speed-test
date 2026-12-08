@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const THEME_KEY = "speedmeter_theme_v1";
+  const THEME_KEY = "speedmeter_theme_v2";
   const html = document.documentElement;
   const themeBtn = document.getElementById("themeToggleBtn");
   const sunIcon = document.getElementById("themeSunIcon");
@@ -28,7 +28,7 @@
     }
   }
 
-  const savedTheme = localStorage.getItem(THEME_KEY) || "night";
+  const savedTheme = localStorage.getItem(THEME_KEY) || "day";
   applyTheme(savedTheme);
 
   if (themeBtn) {
